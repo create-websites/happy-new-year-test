@@ -42,11 +42,11 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/festivals/Tulips festivals/blue-tulips.html" class="hover:text-white hover:underline transition-colors duration-200">Blue Tulips</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/Tulips festivals/pink-tulips.html" class="hover:text-white hover:underline transition-colors duration-200">Pink Tulips</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/Tulips festivals/purple-tulips.html" class="hover:text-white hover:underline transition-colors duration-200">Purple Tulips</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/Tulips festivals/red-tulips.html" class="hover:text-white hover:underline transition-colors duration-200">Red Tulips</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/Tulips festivals/yellow-tulips.html" class="hover:text-white hover:underline transition-colors duration-200">Yellow Tulips</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/Tulips festivals/blue-tulips.html" class="hover:text-white hover:underline transition-colors duration-200">Blue Tulips</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/Tulips festivals/pink-tulips.html" class="hover:text-white hover:underline transition-colors duration-200">Pink Tulips</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/Tulips festivals/purple-tulips.html" class="hover:text-white hover:underline transition-colors duration-200">Purple Tulips</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/Tulips festivals/red-tulips.html" class="hover:text-white hover:underline transition-colors duration-200">Red Tulips</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/Tulips festivals/yellow-tulips.html" class="hover:text-white hover:underline transition-colors duration-200">Yellow Tulips</a></li>
         </ul>
       </div>
 

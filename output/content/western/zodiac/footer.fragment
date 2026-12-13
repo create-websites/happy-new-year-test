@@ -42,26 +42,26 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/western/zodiac/all.html" class="hover:text-white hover:underline transition-colors duration-200">All</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/aquarius.html" class="hover:text-white hover:underline transition-colors duration-200">Aquarius</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/aries.html" class="hover:text-white hover:underline transition-colors duration-200">Aries</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/cancer.html" class="hover:text-white hover:underline transition-colors duration-200">Cancer</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/capricorn.html" class="hover:text-white hover:underline transition-colors duration-200">Capricorn</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/fixed-stars.html" class="hover:text-white hover:underline transition-colors duration-200">Fixed Stars</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/gemini.html" class="hover:text-white hover:underline transition-colors duration-200">Gemini</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/leo.html" class="hover:text-white hover:underline transition-colors duration-200">Leo</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/libra.html" class="hover:text-white hover:underline transition-colors duration-200">Libra</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/pisces.html" class="hover:text-white hover:underline transition-colors duration-200">Pisces</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/planetry-aspects.html" class="hover:text-white hover:underline transition-colors duration-200">Planetry Aspects</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/predictive-techniques.html" class="hover:text-white hover:underline transition-colors duration-200">Predictive Techniques</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/rising-sign.html" class="hover:text-white hover:underline transition-colors duration-200">Rising Sign</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/sagittarius.html" class="hover:text-white hover:underline transition-colors duration-200">Sagittarius</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/scorpio.html" class="hover:text-white hover:underline transition-colors duration-200">Scorpio</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/shaow-transformation.html" class="hover:text-white hover:underline transition-colors duration-200">Shaow Transformation</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/sign-combinations.html" class="hover:text-white hover:underline transition-colors duration-200">Sign Combinations</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/taurus.html" class="hover:text-white hover:underline transition-colors duration-200">Taurus</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/virgo.html" class="hover:text-white hover:underline transition-colors duration-200">Virgo</a></li>
-          <li><a href="https://www.dataknobs.com/western/zodiac/zodiac-greek-roman.html" class="hover:text-white hover:underline transition-colors duration-200">Zodiac Greek Roman</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/all.html" class="hover:text-white hover:underline transition-colors duration-200">All</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/aquarius.html" class="hover:text-white hover:underline transition-colors duration-200">Aquarius</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/aries.html" class="hover:text-white hover:underline transition-colors duration-200">Aries</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/cancer.html" class="hover:text-white hover:underline transition-colors duration-200">Cancer</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/capricorn.html" class="hover:text-white hover:underline transition-colors duration-200">Capricorn</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/fixed-stars.html" class="hover:text-white hover:underline transition-colors duration-200">Fixed Stars</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/gemini.html" class="hover:text-white hover:underline transition-colors duration-200">Gemini</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/leo.html" class="hover:text-white hover:underline transition-colors duration-200">Leo</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/libra.html" class="hover:text-white hover:underline transition-colors duration-200">Libra</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/pisces.html" class="hover:text-white hover:underline transition-colors duration-200">Pisces</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/planetry-aspects.html" class="hover:text-white hover:underline transition-colors duration-200">Planetry Aspects</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/predictive-techniques.html" class="hover:text-white hover:underline transition-colors duration-200">Predictive Techniques</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/rising-sign.html" class="hover:text-white hover:underline transition-colors duration-200">Rising Sign</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/sagittarius.html" class="hover:text-white hover:underline transition-colors duration-200">Sagittarius</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/scorpio.html" class="hover:text-white hover:underline transition-colors duration-200">Scorpio</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/shaow-transformation.html" class="hover:text-white hover:underline transition-colors duration-200">Shaow Transformation</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/sign-combinations.html" class="hover:text-white hover:underline transition-colors duration-200">Sign Combinations</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/taurus.html" class="hover:text-white hover:underline transition-colors duration-200">Taurus</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/virgo.html" class="hover:text-white hover:underline transition-colors duration-200">Virgo</a></li>
+          <li><a href="https://www.happy-new-year.org/western/zodiac/zodiac-greek-roman.html" class="hover:text-white hover:underline transition-colors duration-200">Zodiac Greek Roman</a></li>
         </ul>
       </div>
 

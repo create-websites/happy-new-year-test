@@ -42,27 +42,27 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/2016/olympics/10th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">10Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/11-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">11 Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/12-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">12 Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/13th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">13Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/14th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">14Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/15th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">15Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/16th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">16Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/17th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">17Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/18th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">18Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/19th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">19Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/20th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">20Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/21st-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">21St Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/6th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">6Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/7th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">7Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/8th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">8Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/9th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">9Th Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/day-by-day-schedule.html" class="hover:text-white hover:underline transition-colors duration-200">Day By Day Schedule</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/index-2.html" class="hover:text-white hover:underline transition-colors duration-200">Index 2</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/index-3.html" class="hover:text-white hover:underline transition-colors duration-200">Index 3</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/index-4.html" class="hover:text-white hover:underline transition-colors duration-200">Index 4</a></li>
-          <li><a href="https://www.dataknobs.com/2016/olympics/teams.html" class="hover:text-white hover:underline transition-colors duration-200">Teams</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/10th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">10Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/11-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">11 Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/12-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">12 Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/13th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">13Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/14th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">14Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/15th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">15Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/16th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">16Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/17th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">17Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/18th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">18Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/19th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">19Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/20th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">20Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/21st-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">21St Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/6th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">6Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/7th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">7Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/8th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">8Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/9th-Aug.html" class="hover:text-white hover:underline transition-colors duration-200">9Th Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/day-by-day-schedule.html" class="hover:text-white hover:underline transition-colors duration-200">Day By Day Schedule</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/index-2.html" class="hover:text-white hover:underline transition-colors duration-200">Index 2</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/index-3.html" class="hover:text-white hover:underline transition-colors duration-200">Index 3</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/index-4.html" class="hover:text-white hover:underline transition-colors duration-200">Index 4</a></li>
+          <li><a href="https://www.happy-new-year.org/2016/olympics/teams.html" class="hover:text-white hover:underline transition-colors duration-200">Teams</a></li>
         </ul>
       </div>
 

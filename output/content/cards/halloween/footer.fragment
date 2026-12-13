@@ -42,14 +42,14 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/cards/halloween/photos/" class="hover:text-white hover:underline transition-colors duration-200">Photos</a></li>
+          <li><a href="https://www.happy-new-year.org/cards/halloween/photos/" class="hover:text-white hover:underline transition-colors duration-200">Photos</a></li>
         </ul>
       </div>
 
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/cards/halloween/cards.html" class="hover:text-white hover:underline transition-colors duration-200">Cards</a></li>
+          <li><a href="https://www.happy-new-year.org/cards/halloween/cards.html" class="hover:text-white hover:underline transition-colors duration-200">Cards</a></li>
         </ul>
       </div>
 

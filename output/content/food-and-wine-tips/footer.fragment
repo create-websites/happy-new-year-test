@@ -42,9 +42,9 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/food-and-wine-tips/cupcake-vs-muffin.html" class="hover:text-white hover:underline transition-colors duration-200">Cupcake Vs Muffin</a></li>
-          <li><a href="https://www.dataknobs.com/food-and-wine-tips/happy-food.html" class="hover:text-white hover:underline transition-colors duration-200">Happy Food</a></li>
-          <li><a href="https://www.dataknobs.com/food-and-wine-tips/wine-tips.html" class="hover:text-white hover:underline transition-colors duration-200">Wine Tips</a></li>
+          <li><a href="https://www.happy-new-year.org/food-and-wine-tips/cupcake-vs-muffin.html" class="hover:text-white hover:underline transition-colors duration-200">Cupcake Vs Muffin</a></li>
+          <li><a href="https://www.happy-new-year.org/food-and-wine-tips/happy-food.html" class="hover:text-white hover:underline transition-colors duration-200">Happy Food</a></li>
+          <li><a href="https://www.happy-new-year.org/food-and-wine-tips/wine-tips.html" class="hover:text-white hover:underline transition-colors duration-200">Wine Tips</a></li>
         </ul>
       </div>
 

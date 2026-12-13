@@ -42,11 +42,11 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/festivals/karwa-chauth/karwa-chauth-around-world/asia-pacific-global/" class="hover:text-white hover:underline transition-colors duration-200">Asia Pacific Global</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/karwa-chauth/karwa-chauth-around-world/north-america-europe/" class="hover:text-white hover:underline transition-colors duration-200">North America Europe</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/karwa-chauth/karwa-chauth-around-world/north-india/" class="hover:text-white hover:underline transition-colors duration-200">North India</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/karwa-chauth/karwa-chauth-around-world/southern-and-eastern-india/" class="hover:text-white hover:underline transition-colors duration-200">Southern And Eastern India</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/karwa-chauth/karwa-chauth-around-world/western-and-central-india/" class="hover:text-white hover:underline transition-colors duration-200">Western And Central India</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/karwa-chauth/karwa-chauth-around-world/asia-pacific-global/" class="hover:text-white hover:underline transition-colors duration-200">Asia Pacific Global</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/karwa-chauth/karwa-chauth-around-world/north-america-europe/" class="hover:text-white hover:underline transition-colors duration-200">North America Europe</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/karwa-chauth/karwa-chauth-around-world/north-india/" class="hover:text-white hover:underline transition-colors duration-200">North India</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/karwa-chauth/karwa-chauth-around-world/southern-and-eastern-india/" class="hover:text-white hover:underline transition-colors duration-200">Southern And Eastern India</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/karwa-chauth/karwa-chauth-around-world/western-and-central-india/" class="hover:text-white hover:underline transition-colors duration-200">Western And Central India</a></li>
         </ul>
       </div>
 

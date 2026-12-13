@@ -42,31 +42,31 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/2023/Apr/" class="hover:text-white hover:underline transition-colors duration-200">Apr</a></li>
-          <li><a href="https://www.dataknobs.com/2023/Aug/" class="hover:text-white hover:underline transition-colors duration-200">Aug</a></li>
-          <li><a href="https://www.dataknobs.com/2023/Dec/" class="hover:text-white hover:underline transition-colors duration-200">Dec</a></li>
-          <li><a href="https://www.dataknobs.com/2023/Feb/" class="hover:text-white hover:underline transition-colors duration-200">Feb</a></li>
-          <li><a href="https://www.dataknobs.com/2023/Jan/" class="hover:text-white hover:underline transition-colors duration-200">Jan</a></li>
-          <li><a href="https://www.dataknobs.com/2023/Jul/" class="hover:text-white hover:underline transition-colors duration-200">Jul</a></li>
-          <li><a href="https://www.dataknobs.com/2023/Jun/" class="hover:text-white hover:underline transition-colors duration-200">Jun</a></li>
-          <li><a href="https://www.dataknobs.com/2023/Mar/" class="hover:text-white hover:underline transition-colors duration-200">Mar</a></li>
-          <li><a href="https://www.dataknobs.com/2023/May/" class="hover:text-white hover:underline transition-colors duration-200">May</a></li>
-          <li><a href="https://www.dataknobs.com/2023/Nov/" class="hover:text-white hover:underline transition-colors duration-200">Nov</a></li>
-          <li><a href="https://www.dataknobs.com/2023/Oct/" class="hover:text-white hover:underline transition-colors duration-200">Oct</a></li>
-          <li><a href="https://www.dataknobs.com/2023/Sep/" class="hover:text-white hover:underline transition-colors duration-200">Sep</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/Apr/" class="hover:text-white hover:underline transition-colors duration-200">Apr</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/Aug/" class="hover:text-white hover:underline transition-colors duration-200">Aug</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/Dec/" class="hover:text-white hover:underline transition-colors duration-200">Dec</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/Feb/" class="hover:text-white hover:underline transition-colors duration-200">Feb</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/Jan/" class="hover:text-white hover:underline transition-colors duration-200">Jan</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/Jul/" class="hover:text-white hover:underline transition-colors duration-200">Jul</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/Jun/" class="hover:text-white hover:underline transition-colors duration-200">Jun</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/Mar/" class="hover:text-white hover:underline transition-colors duration-200">Mar</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/May/" class="hover:text-white hover:underline transition-colors duration-200">May</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/Nov/" class="hover:text-white hover:underline transition-colors duration-200">Nov</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/Oct/" class="hover:text-white hover:underline transition-colors duration-200">Oct</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/Sep/" class="hover:text-white hover:underline transition-colors duration-200">Sep</a></li>
         </ul>
       </div>
 
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/2023/2023-movies.html" class="hover:text-white hover:underline transition-colors duration-200">2023 Movies</a></li>
-          <li><a href="https://www.dataknobs.com/2023/most-search-queries.html" class="hover:text-white hover:underline transition-colors duration-200">Most Search Queries</a></li>
-          <li><a href="https://www.dataknobs.com/2023/movies.html" class="hover:text-white hover:underline transition-colors duration-200">Movies</a></li>
-          <li><a href="https://www.dataknobs.com/2023/nobel-prize.html" class="hover:text-white hover:underline transition-colors duration-200">Nobel Prize</a></li>
-          <li><a href="https://www.dataknobs.com/2023/oscar-award-movies.html" class="hover:text-white hover:underline transition-colors duration-200">Oscar Award Movies</a></li>
-          <li><a href="https://www.dataknobs.com/2023/oscar-award.html" class="hover:text-white hover:underline transition-colors duration-200">Oscar Award</a></li>
-          <li><a href="https://www.dataknobs.com/2023/political-news.html" class="hover:text-white hover:underline transition-colors duration-200">Political News</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/2023-movies.html" class="hover:text-white hover:underline transition-colors duration-200">2023 Movies</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/most-search-queries.html" class="hover:text-white hover:underline transition-colors duration-200">Most Search Queries</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/movies.html" class="hover:text-white hover:underline transition-colors duration-200">Movies</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/nobel-prize.html" class="hover:text-white hover:underline transition-colors duration-200">Nobel Prize</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/oscar-award-movies.html" class="hover:text-white hover:underline transition-colors duration-200">Oscar Award Movies</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/oscar-award.html" class="hover:text-white hover:underline transition-colors duration-200">Oscar Award</a></li>
+          <li><a href="https://www.happy-new-year.org/2023/political-news.html" class="hover:text-white hover:underline transition-colors duration-200">Political News</a></li>
         </ul>
       </div>
 

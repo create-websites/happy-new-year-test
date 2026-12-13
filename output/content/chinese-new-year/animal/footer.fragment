@@ -42,26 +42,26 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/animal-zodiac-sign/" class="hover:text-white hover:underline transition-colors duration-200">Animal Zodiac Sign</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/animal-zodiac-sign/" class="hover:text-white hover:underline transition-colors duration-200">Animal Zodiac Sign</a></li>
         </ul>
       </div>
 
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/all.html" class="hover:text-white hover:underline transition-colors duration-200">All</a></li>
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/dog.html" class="hover:text-white hover:underline transition-colors duration-200">Dog</a></li>
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/dragon.html" class="hover:text-white hover:underline transition-colors duration-200">Dragon</a></li>
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/goat.html" class="hover:text-white hover:underline transition-colors duration-200">Goat</a></li>
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/horse.html" class="hover:text-white hover:underline transition-colors duration-200">Horse</a></li>
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/monkey.html" class="hover:text-white hover:underline transition-colors duration-200">Monkey</a></li>
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/ox.html" class="hover:text-white hover:underline transition-colors duration-200">Ox</a></li>
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/pig.html" class="hover:text-white hover:underline transition-colors duration-200">Pig</a></li>
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/rabbit.html" class="hover:text-white hover:underline transition-colors duration-200">Rabbit</a></li>
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/rat.html" class="hover:text-white hover:underline transition-colors duration-200">Rat</a></li>
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/rooster.html" class="hover:text-white hover:underline transition-colors duration-200">Rooster</a></li>
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/snake.html" class="hover:text-white hover:underline transition-colors duration-200">Snake</a></li>
-          <li><a href="https://www.dataknobs.com/chinese-new-year/animal/tiger.html" class="hover:text-white hover:underline transition-colors duration-200">Tiger</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/all.html" class="hover:text-white hover:underline transition-colors duration-200">All</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/dog.html" class="hover:text-white hover:underline transition-colors duration-200">Dog</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/dragon.html" class="hover:text-white hover:underline transition-colors duration-200">Dragon</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/goat.html" class="hover:text-white hover:underline transition-colors duration-200">Goat</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/horse.html" class="hover:text-white hover:underline transition-colors duration-200">Horse</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/monkey.html" class="hover:text-white hover:underline transition-colors duration-200">Monkey</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/ox.html" class="hover:text-white hover:underline transition-colors duration-200">Ox</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/pig.html" class="hover:text-white hover:underline transition-colors duration-200">Pig</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/rabbit.html" class="hover:text-white hover:underline transition-colors duration-200">Rabbit</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/rat.html" class="hover:text-white hover:underline transition-colors duration-200">Rat</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/rooster.html" class="hover:text-white hover:underline transition-colors duration-200">Rooster</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/snake.html" class="hover:text-white hover:underline transition-colors duration-200">Snake</a></li>
+          <li><a href="https://www.happy-new-year.org/chinese-new-year/animal/tiger.html" class="hover:text-white hover:underline transition-colors duration-200">Tiger</a></li>
         </ul>
       </div>
 

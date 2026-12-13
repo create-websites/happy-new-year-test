@@ -1,291 +1,98 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-    <meta charset="utf-8"/>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <meta content="A comprehensive interactive infographic on Uttarayan (Makar Sankranti), exploring the economic, ecological, and cultural dimensions of India's Kite Festival." name="description"/>
-    <meta content="Uttarayan, Makar Sankranti, Kite Festival, India, Economy, Culture, Infographic, Data Visualization" name="keywords"/>
-    <title>Uttarayan: The Sky Carnival - Interactive Infographic</title>
-
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Chart.js -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-
-    <!-- Google Fonts: Roboto for Material Design feel -->
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
-
-    <style>
-        body {
-            font-family: 'Roboto', sans-serif;
-            background-color: #F5F5F5; /* Material Design Light Gray Background */
-            color: #212121;
-        }
-
-        /* Chosen Palette: Energetic & Playful
-           Primary: #FF6D00 (Vibrant Orange - Sun/Kites)
-           Secondary: #2962FF (Brilliant Blue - Sky)
-           Accent: #00C853 (Green - Harvest/Success)
-           Surface: #FFFFFF (White)
-        */
-
-        .bg-primary { background-color: #FF6D00; }
-        .text-primary { color: #FF6D00; }
-        .bg-secondary { background-color: #2962FF; }
-        .text-secondary { color: #2962FF; }
-        .bg-accent { background-color: #00C853; }
-        
-        .material-card {
-            background-color: #FFFFFF;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-            transition: box-shadow 0.3s ease;
-        }
-        .material-card:hover {
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-        }
-
-        /* Chart Container Styling - MANDATORY COMPLIANCE */
-        .chart-container {
-            position: relative;
-            width: 100%;
-            max-width: 100%; /* Parent controls width */
-            margin-left: auto;
-            margin-right: auto;
-            height: 300px;
-            max-height: 400px;
-        }
-        @media (min-width: 768px) {
-            .chart-container {
-                height: 350px;
-            }
-        }
-
-        /* CSS-based visual elements (Replacing SVG) */
-        .kite-box {
-            width: 40px;
-            height: 40px;
-            background: linear-gradient(135deg, #FF6D00 50%, #2962FF 50%);
-            transform: rotate(45deg);
-            margin: 10px;
-            box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
-        }
-        
-        /* Animated Kite Visual */
-        @keyframes float {
-            0% { transform: translateY(0px) rotate(45deg); }
-            50% { transform: translateY(-10px) rotate(48deg); }
-            100% { transform: translateY(0px) rotate(45deg); }
-        }
-        .kite-animated {
-            animation: float 4s ease-in-out infinite;
-        }
-    </style>
-
-    <!-- 
-    Chosen Palette: "Energetic & Playful"
-    Rationale: Uttarayan is a festival of high energy, bright skies, and colorful kites. 
-    The contrast between vibrant orange and deep blue ensures visual engagement and readability.
-    -->
-
-    <!-- 
-    Application Structure Plan:
-    1. Hero: High-energy intro with "Inform" goal (Big Numbers).
-    2. Economy Section: "Change" and "Compare" goals showing industry growth.
-    3. Ecology Section: "Change" goal showing impact of rescue missions.
-    4. Regional Analysis: "Compare" goal using Radar chart for attribute comparison.
-    5. Science Section: "Relationships" goal connecting dates to solar cycles.
-    Narrative: Starts with the spectacle, moves to the business behind it, addresses the cost (birds), 
-    explores the diversity, and ends with the scientific root cause.
-    -->
-
-    <!-- 
-    Visualization & Content Choices:
-    1. Industry Growth -> Change -> Bar Chart -> Chart.js (Canvas).
-    2. Bird Rescues -> Change -> Line Chart -> Chart.js (Canvas).
-    3. Regional Attributes -> Compare -> Radar Chart -> Chart.js (Canvas).
-    4. Daylight Cycle -> Relationships -> Scatter/Line -> Chart.js (Canvas).
-    CONFIRMATION: NO SVG graphics used. NO Mermaid JS used.
-    -->
-<link href="https://storage.googleapis.com/css-designs/purple/kreatewebsites.production.css" rel="stylesheet"/><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JJ6LGZB34T"></script><script>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>Uttarayan in Numbers: Kite Industry, Bird Rescue and Longer Days</title><meta content="Facts and figures about Uttarayan: Gujarat's ₹600 crore kite trade, Karuna Abhiyan bird rescue results for 2026, the International Kite Festival and calculated daylight." name="description"/>
+<link href="https://www.happy-new-year.org/festivals/uttarayan/uttarayan-info.html" rel="canonical"/>
+<meta content="Uttarayan in numbers: Gujarat's kite trade is worth about ₹600 to 650 crore a year (Gujarat Samachar, 2024); Karuna Abhiyan saved 14,690 of 16,380 injured birds in 2026; 1,071 flyers joined the 2026 Ahmedabad kite festival; daylight in Ahmedabad grows to about 10 h 51 min by January 14." name="ai-summary"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="https://www.happy-new-year.org/festivals/uttarayan/uttarayan-info.html" property="og:url"/>
+<meta content="article" property="og:type"/>
+<meta content="Happy New Year" property="og:site_name"/>
+<meta content="Uttarayan in Numbers: Kite Industry, Bird Rescue and Longer Days" property="og:title"/>
+<meta content="Facts and figures about Uttarayan: Gujarat's ₹600 crore kite trade, Karuna Abhiyan bird rescue results for 2026, the International Kite Festival and calculated daylight." property="og:description"/>
+<meta content="https://storage.googleapis.com/imagesg/festivals/makarsankranti/1000w/makarsankranti-beautiful-kites.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Uttarayan in Numbers: Kite Industry, Bird Rescue and Longer Days" name="twitter:title"/>
+<meta content="Facts and figures about Uttarayan: Gujarat's ₹600 crore kite trade, Karuna Abhiyan bird rescue results for 2026, the International Kite Festival and calculated daylight." name="twitter:description"/>
+<meta content="https://storage.googleapis.com/imagesg/festivals/makarsankranti/1000w/makarsankranti-beautiful-kites.png" name="twitter:image"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Uttarayan in Numbers: Kite Industry, Bird Rescue and Longer Days", "description": "Facts and figures about Uttarayan: Gujarat's ₹600 crore kite trade, Karuna Abhiyan bird rescue results for 2026, the International Kite Festival and calculated daylight.", "url": "https://www.happy-new-year.org/festivals/uttarayan/uttarayan-info.html", "mainEntityOfPage": "https://www.happy-new-year.org/festivals/uttarayan/uttarayan-info.html", "image": "https://storage.googleapis.com/imagesg/festivals/makarsankranti/1000w/makarsankranti-beautiful-kites.png", "inLanguage": "en", "dateModified": "2026-12-13", "about": {"@type": "Event", "name": "Uttarayan 2027", "startDate": "2027-01-14", "endDate": "2027-01-15", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Gujarat, India"}}, "publisher": {"@type": "Organization", "name": "New Year Network", "url": "https://www.happy-new-year.org/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.happy-new-year.org/"}, {"@type": "ListItem", "position": 2, "name": "Festivals", "item": "https://www.happy-new-year.org/festivals/religious-new-years/"}, {"@type": "ListItem", "position": 3, "name": "Uttarayan", "item": "https://www.happy-new-year.org/festivals/uttarayan/"}, {"@type": "ListItem", "position": 4, "name": "Uttarayan in Numbers", "item": "https://www.happy-new-year.org/festivals/uttarayan/uttarayan-info.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How big is Gujarat's kite industry?", "acceptedAnswer": {"@type": "Answer", "text": "Gujarat Samachar reported in 2024 that Gujarat produces kites worth about ₹600 to 650 crore a year, with around 1.5 lakh seasonal artisans."}}, {"@type": "Question", "name": "How many birds were saved during Uttarayan 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Gujarat's Karuna Abhiyan treated 16,380 injured birds and saved 14,690 between January 10 and 20, 2026."}}, {"@type": "Question", "name": "Do days really get longer at Uttarayan?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In Ahmedabad daylight grows from about 10 hours 43 minutes in late December to about 10 hours 51 minutes on January 14, though the lengthening starts at the December solstice."}}]}]}</script>
+<script src="https://cdn.tailwindcss.com"></script><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/><link href="https://storage.googleapis.com/css-designs/purple/kreatewebsites.production.css" rel="stylesheet"/><style>
+    :root{--rose-900:#881337;--rose-800:#9f1239;--rose-700:#be123c;--amber:#b45309;--orange:#c2410c;--green:#166534;--violet:#6d28d9;--stone:#57534e;}
+    body{font-family:'Vollkorn',serif;color:#292524;background-color:#fff7ed;background-image:linear-gradient(rgba(255,247,237,.91),rgba(255,241,242,.92));background-size:cover;background-position:center;background-attachment:fixed;}
+    h1,h2,h3,h4{font-weight:700;}
+    a:focus-visible,button:focus-visible{outline:3px solid #fb7185;outline-offset:3px;border-radius:.5rem;}
+    .theme-card{background:rgba(255,255,255,.88);border:1px solid #ffe4e6;border-radius:1rem;box-shadow:0 6px 20px rgba(68,21,39,.08);backdrop-filter:blur(10px);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease,background-color .25s ease;}
+    .card-hover:hover{transform:translateY(-5px);box-shadow:0 18px 34px rgba(190,18,60,.14);border-color:#fda4af;background:rgba(255,255,255,.98);}
+    .nav-link{color:#57534e;transition:color .2s ease,background-color .2s ease;}
+    .nav-link:hover{color:var(--rose-800);background:rgba(255,241,242,.8);}
+    .hero-image{width:100%;height:100%;min-height:230px;object-fit:cover;}
+    .feature-image{aspect-ratio:16/10;width:100%;object-fit:cover;}
+    .square-image{aspect-ratio:1/1;width:100%;object-fit:cover;}
+    .eyebrow{letter-spacing:.18em;text-transform:uppercase;}
+    .date-chip{display:inline-flex;align-items:center;gap:.35rem;padding:.35rem .7rem;border-radius:999px;font-size:.75rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;background:#fff7ed;color:#9a3412;border:1px solid #fed7aa;}
+    .countdown-cell{background:rgba(255,255,255,.96);border:1px solid #fed7aa;border-radius:.8rem;padding:.8rem;text-align:center;}
+    .countdown-number{display:block;font-size:1.65rem;line-height:1;font-weight:700;color:#9a3412;}
+    .ganesh-band{background:linear-gradient(120deg,rgba(255,251,235,.97),rgba(255,247,237,.97),rgba(255,255,255,.98));}
+    .onam-band{background:linear-gradient(120deg,rgba(240,253,244,.97),rgba(254,252,232,.97),rgba(255,255,255,.98));}
+    .pitru-band{background:linear-gradient(120deg,rgba(250,250,249,.97),rgba(255,247,237,.96),rgba(255,255,255,.98));}
+    .navratri-band{background:linear-gradient(120deg,rgba(250,245,255,.97),rgba(255,241,242,.96),rgba(255,255,255,.98));}
+    .goal-band{background:linear-gradient(120deg,rgba(240,253,250,.96),rgba(255,255,255,.97),rgba(255,241,242,.95));}
+    @media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important;}}
+  </style><style>.ny-sun{background:linear-gradient(130deg,#881337 0%,#be123c 48%,#ea580c 100%)!important;}</style><script src="https://cdn.jsdelivr.net/npm/chart.js"></script><style id="ny-theme">
+:root{--accent:#be123c;--ny-rose-900:#881337;--ny-rose-800:#9f1239;--ny-rose-700:#be123c;--ny-orange:#c2410c;--ny-stone:#57534e;}
+html body{font-family:'Vollkorn', serif;color:#292524;background-color:#fff7ed!important;background-image:linear-gradient(rgba(255,247,237,.94),rgba(255,241,242,.94))!important;background-attachment:fixed;}
+html body *:not(i):not(.fa):not(.fas):not(.far):not(.fab):not(.fa-solid):not(.fa-regular):not(.fa-brands):not(code):not(pre){font-family:'Vollkorn', serif!important;}
+html body h1,html body h2,html body h3,html body h4{font-weight:700;letter-spacing:-.01em;}
+html body .sun-gradient{background:linear-gradient(130deg,#881337 0%,#be123c 48%,#ea580c 100%)!important;}
+html body .hero-overlay{background:linear-gradient(to right,rgba(136,19,55,.93),rgba(194,65,12,.62))!important;}
+html body .title h1{color:#881337;}
+html body .gold-gradient{background:linear-gradient(135deg,#fff1f2 0%,#fed7aa 50%,#fda4af 100%)!important;}
+html body .bg-white.rounded-2xl,html body .bg-white.rounded-xl,html body .bg-white.rounded-lg,html body .bg-white.rounded-3xl{background:rgba(255,255,255,.9);border-color:#ffe4e6;box-shadow:0 6px 20px rgba(68,21,39,.08);}
+html body .bg-white.rounded-2xl:not([class*="border"]),html body .bg-white.rounded-xl:not([class*="border"]),html body .bg-white.rounded-lg:not([class*="border"]){border:1px solid #ffe4e6;}
+html body .card-hover:hover{box-shadow:0 18px 34px rgba(190,18,60,.14);border-color:#fda4af;}
+html body a:focus-visible,html body button:focus-visible{outline:3px solid #fb7185;outline-offset:3px;border-radius:.5rem;}
+.ny-wrap{max-width:80rem;margin:0 auto;padding:0 1.25rem;}
+.ny-topbar{background:#fff1f2;border-bottom:1px solid #ffe4e6;color:#881337;text-align:center;font-size:15px;padding:8px 12px;}
+.ny-topbar a{color:#be123c;font-weight:700;text-decoration:underline;}
+.ny-chip{display:inline-block;margin-right:.4rem;padding:.15rem .6rem;border-radius:999px;background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;}
+.ny-nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border-bottom:1px solid #ffe4e6;}
+.ny-navrow{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem;}
+.ny-brand{display:flex;align-items:center;gap:.6rem;font-size:1.2rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#881337;text-decoration:none;white-space:nowrap;}
+.ny-links{display:flex;flex-wrap:wrap;gap:.15rem;justify-content:flex-end;}
+.ny-link{color:#57534e;font-weight:600;font-size:.95rem;padding:.45rem .7rem;border-radius:.4rem;text-decoration:none;}
+.ny-link:hover{color:#9f1239;background:rgba(255,241,242,.9);}
+.ny-menu-btn{display:none;background:none;border:0;color:#57534e;font-size:1.4rem;padding:.4rem;cursor:pointer;}
+.ny-mobile{border-top:1px solid #ffe4e6;background:rgba(255,255,255,.97);padding:.5rem 1rem;}
+.ny-mobile .ny-link{display:block;}
+@media (max-width:900px){.ny-links{display:none;}.ny-menu-btn{display:block;}}
+@media (min-width:901px){.ny-mobile{display:none!important;}}
+.ny-foot{background:rgba(255,255,255,.72);backdrop-filter:blur(10px);border-top:1px solid #ffe4e6;margin-top:3rem;padding:3rem 0 1.5rem;color:#57534e;}
+.ny-footgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;margin-bottom:2rem;}
+.ny-footbrand{font-size:1.5rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#881337;margin-bottom:.8rem;}
+.ny-foot h2{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:#881337;margin:0 0 .9rem;}
+.ny-foot ul{list-style:none;padding:0;margin:0;}.ny-foot li{margin:.45rem 0;}
+.ny-foot a{color:#57534e;text-decoration:none;}.ny-foot a:hover{color:#be123c;}
+.ny-footbase{border-top:1px solid #ffe4e6;padding-top:1.4rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.9rem;color:#78716c;}
+.ny-footbase p{margin:0;}
+</style><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JJ6LGZB34T"></script><script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-7P1WS6BM5K');</script><script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9804321536688475"></script><script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-7P1WS6BM5K');
-</script><script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9804321536688475"></script></head>
-<body class="antialiased">
-
-    <!-- Header Section -->
-    <header class="bg-gradient-to-r from-orange-600 to-orange-500 text-white py-12 px-4 shadow-lg overflow-hidden relative">
-        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between relative z-10">
-            <div class="mb-6 md:mb-0 text-center md:text-left">
-                <h1 class="text-4xl md:text-6xl font-black tracking-tight mb-2">UTTARAYAN</h1>
-                <p class="text-xl md:text-2xl font-light opacity-90">The Economy &amp; Culture of the Sky Carnival</p>
-            </div>
-            <!-- CSS Kite Visual (No SVG) -->
-            <div class="relative w-32 h-32 kite-animated">
-                <div class="absolute inset-0 bg-white transform rotate-45 shadow-xl opacity-20"></div>
-                <div class="absolute inset-4 bg-yellow-400 transform rotate-45 shadow-lg"></div>
-                <div class="absolute inset-8 bg-blue-600 transform rotate-45"></div>
-                <!-- Tail -->
-                <div class="absolute bottom-0 right-0 w-1 h-20 bg-white opacity-60 transform rotate-45 origin-top-left translate-y-16 translate-x-16"></div>
-            </div>
-        </div>
-    </header>
-
-    <main class="max-w-6xl mx-auto px-4 py-8 space-y-12">
-
-        <!-- Introduction Section -->
-        <section>
-            <div class="material-card p-8 border-l-8 border-blue-600">
-                <h2 class="text-2xl font-bold text-gray-800 mb-4">A Festival of High Spirits</h2>
-                <p class="text-gray-600 leading-relaxed text-lg">
-                    Uttarayan, or Makar Sankranti, is not just a harvest festival; it is a unique socio-economic phenomenon. 
-                    While it marks the sun's entry into Capricorn, in Gujarat, it transforms the sky into a battlefield of kites. 
-                    This infographic report breaks down the massive cottage industry fueling the fun, the environmental cost, 
-                    and the diverse ways India celebrates this solar transition.
-                </p>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
-                    <div class="text-center p-4 bg-gray-50 rounded-lg shadow-sm">
-                        <div class="text-4xl font-black text-primary mb-2">Jan 14</div>
-                        <div class="text-sm uppercase tracking-wide text-gray-500 font-bold">Solar Date</div>
-                    </div>
-                    <div class="text-center p-4 bg-gray-50 rounded-lg shadow-sm">
-                        <div class="text-4xl font-black text-secondary mb-2">₹625Cr</div>
-                        <div class="text-sm uppercase tracking-wide text-gray-500 font-bold">Est. Turnover</div>
-                    </div>
-                    <div class="text-center p-4 bg-gray-50 rounded-lg shadow-sm">
-                        <div class="text-4xl font-black text-green-600 mb-2">1.2L+</div>
-                        <div class="text-sm uppercase tracking-wide text-gray-500 font-bold">Artisans</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Economy Section -->
-        <section>
-            <div class="mb-6">
-                <h2 class="text-3xl font-bold text-gray-800 border-b-4 border-orange-500 inline-block pb-2">The Kite Economy</h2>
-                <p class="mt-4 text-gray-600">
-                    The production of kites (patang) and string (manjha) is a labor-intensive cottage industry. 
-                    Starting months in advance, millions of kites are handcrafted. The chart below illustrates the explosive 
-                    growth of this seasonal market turnover in Gujarat.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Market Growth Chart -->
-                <div class="material-card p-6">
-                    <h3 class="text-lg font-bold text-gray-700 mb-4 flex items-center">
-                        <span class="w-2 h-8 bg-blue-600 mr-2 rounded"></span>
-                        Industry Turnover Growth
-                    </h3>
-                    <div class="chart-container">
-                        <canvas id="marketChart"></canvas>
-                    </div>
-                    <p class="text-xs text-gray-400 mt-2 text-center">Source: Industry Estimates &amp; News Reports</p>
-                </div>
-
-                <!-- Workforce Composition -->
-                <div class="material-card p-6">
-                    <h3 class="text-lg font-bold text-gray-700 mb-4 flex items-center">
-                        <span class="w-2 h-8 bg-orange-500 mr-2 rounded"></span>
-                        Artisan Workforce Distribution
-                    </h3>
-                    <p class="text-sm text-gray-500 mb-4">
-                        The industry mainly operates from home, offering substantial job opportunities to women and semi-skilled artisans residing in urban slums.
-                    </p>
-                    <div class="chart-container">
-                        <canvas id="workforceChart"></canvas>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Ecological Impact Section -->
-        <section>
-            <div class="mb-6">
-                <h2 class="text-3xl font-bold text-gray-800 border-b-4 border-green-500 inline-block pb-2">Ecological Cost &amp; Redemption</h2>
-                <p class="mt-4 text-gray-600">
-                    The festival has a shadow side: the glass-coated manjha (string) poses a severe threat to avian life. 
-                    However, awareness is rising. The "Karuna Abhiyan" (Compassion Campaign) has mobilized thousands of volunteers 
-                    to treat injured birds.
-                </p>
-            </div>
-
-            <div class="material-card p-6 border-t-4 border-green-500">
-                <div class="flex flex-col md:flex-row justify-between items-center mb-6">
-                    <h3 class="text-xl font-bold text-gray-700">Bird Rescue Operations (Karuna Abhiyan)</h3>
-                    <div class="flex items-center space-x-2 mt-2 md:mt-0">
-                        <span class="inline-block w-3 h-3 bg-green-500 rounded-full"></span>
-                        <span class="text-sm text-gray-600">Successful Treatments</span>
-                    </div>
-                </div>
-                <div class="chart-container" style="height: 350px;"> <!-- Custom override for line chart height -->
-                    <canvas id="ecologyChart"></canvas>
-                </div>
-                <p class="mt-4 text-sm text-gray-500 italic text-center">
-                    Please note that higher numbers indicate better reporting and rescue infrastructure rather than higher numbers of injuries.
-                </p>
-            </div>
-        </section>
-
-        <!-- Regional Comparison Section -->
-        <section>
-            <div class="mb-6">
-                <h2 class="text-3xl font-bold text-gray-800 border-b-4 border-purple-600 inline-block pb-2">One Sun, Many Traditions</h2>
-                <p class="mt-4 text-gray-600">
-                    While the astronomical event is the same, the method of celebration varies wildly across India. 
-                    From the fiery bonfires of Punjab to the sweet overflowing pots of Tamil Nadu, local customs dictate the day.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-                <!-- Text Cards -->
-                <div class="lg:col-span-1 space-y-4">
-                    <div class="bg-orange-50 p-4 rounded-lg border-l-4 border-orange-500 shadow-sm">
-                        <h4 class="font-bold text-orange-800 text-lg">Gujarat (Uttarayan)</h4>
-                        <p class="text-sm text-gray-600 mt-1">High energy, competitive kite flying, terrace parties, Undhiyu (spicy veg).</p>
-                    </div>
-                    <div class="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-500 shadow-sm">
-                        <h4 class="font-bold text-yellow-800 text-lg">Punjab (Lohri)</h4>
-                        <p class="text-sm text-gray-600 mt-1">Bonfires, folk dance (Bhangra), popcorn, peanuts, and sugarcane.</p>
-                    </div>
-                    <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-600 shadow-sm">
-                        <h4 class="font-bold text-blue-800 text-lg">Tamil Nadu (Pongal)</h4>
-                        <p class="text-sm text-gray-600 mt-1">Thanksgiving to nature, boiling rice/milk, cattle worship (Mattu Pongal).</p>
-                    </div>
-                </div>
-
-                <!-- Radar Chart -->
-                <div class="lg:col-span-2 material-card p-6">
-                    <h3 class="text-lg font-bold text-gray-700 mb-4 text-center">Cultural Attribute Comparison</h3>
-                    <div class="chart-container">
-                        <canvas id="cultureRadar"></canvas>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Science Section -->
-        <section>
-            <div class="mb-6">
-                <h2 class="text-3xl font-bold text-gray-800 border-b-4 border-blue-400 inline-block pb-2">The Science of Solstice</h2>
-                <p class="mt-4 text-gray-600">
-                    Makar Sankranti marks the end of the winter solstice. Scientifically, it is the point where the days start getting longer 
-                    and warmer in the Northern Hemisphere, essential for the Rabi harvest.
-                </p>
-            </div>
-
-            <div class="material-card p-6 bg-gray-900 text-white">
-                <h3 class="text-lg font-bold text-white mb-4">Minutes of Daylight (January)</h3>
-                <div class="chart-container">
-                    <canvas id="scienceChart"></canvas>
-                </div>
-            </div>
-        </section>
-
-        <!-- Footer -->
-        <footer class="bg-gray-800 text-gray-300">
+</script></head>
+<body class="text-stone-800 min-h-screen flex flex-col"><div class="ny-topbar"><span class="ny-chip">🪁 Uttarayan 2027</span> Uttarayan is Thursday, January 14, 2027, and Vasi Uttarayan is Friday, January 15. <a href="/festivals/uttarayan/2027-date-time-muhurat.html">See dates and punya kaal</a></div><nav aria-label="Main navigation" class="ny-nav"><div class="ny-wrap ny-navrow"><a aria-label="Happy New Year home" class="ny-brand" href="/"><span aria-hidden="true">✨</span>Happy New Year</a><div class="ny-links"><a class="ny-link" href="/festivals/uttarayan/">Uttarayan</a><a class="ny-link" href="/festivals/uttarayan/2027-date-time-muhurat.html">2027 Date</a><a class="ny-link" href="/festivals/uttarayan/uttarayan-kite-festival.html">Kite Festival</a><a class="ny-link" href="/festivals/uttarayan/uttarayan-kite-flying-rules-safety.html">Safety</a><a class="ny-link" href="/festivals/uttarayan/uttarayan-special-food-what-is-eaten-why.html">Food</a><a class="ny-link" href="/festivals/uttarayan/recipes-undhiyu-til-chikki.html">Recipes</a><a class="ny-link" href="/festivals/uttarayan/uttarayan-wishes-quotes-messages-social-content.html">Wishes</a><a class="ny-link" href="/festivals/uttarayan/uttarayan-shu-chhe-gujarati.html">ગુજરાતી</a><a class="ny-link" href="/festivals/makarsankranti/">Makar Sankranti</a></div><button aria-controls="ny-mobile-menu" aria-expanded="false" aria-label="Open navigation menu" class="ny-menu-btn" id="ny-menu-button" type="button"><i aria-hidden="true" class="fa-solid fa-bars"></i></button></div><div class="ny-mobile" hidden="" id="ny-mobile-menu"><a class="ny-link" href="/festivals/uttarayan/">Uttarayan</a><a class="ny-link" href="/festivals/uttarayan/2027-date-time-muhurat.html">2027 Date</a><a class="ny-link" href="/festivals/uttarayan/uttarayan-kite-festival.html">Kite Festival</a><a class="ny-link" href="/festivals/uttarayan/uttarayan-kite-flying-rules-safety.html">Safety</a><a class="ny-link" href="/festivals/uttarayan/uttarayan-special-food-what-is-eaten-why.html">Food</a><a class="ny-link" href="/festivals/uttarayan/recipes-undhiyu-til-chikki.html">Recipes</a><a class="ny-link" href="/festivals/uttarayan/uttarayan-wishes-quotes-messages-social-content.html">Wishes</a><a class="ny-link" href="/festivals/uttarayan/uttarayan-shu-chhe-gujarati.html">ગુજરાતી</a><a class="ny-link" href="/festivals/makarsankranti/">Makar Sankranti</a></div></nav><script>(function(){var b=document.getElementById("ny-menu-button"),m=document.getElementById("ny-mobile-menu");if(b&&m)b.addEventListener("click",function(){m.hidden=!m.hidden;b.setAttribute("aria-expanded",String(!m.hidden));});})();</script>
+<header class="relative py-12 md:py-16"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center"><div><div class="inline-flex items-center gap-2 px-4 py-1 rounded-full border border-rose-200 bg-white/85 text-rose-800 text-xs font-bold eyebrow mb-6"><span aria-hidden="true">🪁</span> Facts and figures</div><h1 class="text-4xl md:text-6xl text-rose-900 tracking-tight leading-[1.05] mb-5">Uttarayan in numbers</h1><p class="text-xl md:text-2xl text-stone-700 leading-relaxed max-w-2xl">The kite industry behind the festival, the birds it puts at risk, and the longer days it celebrates.</p></div><div class="grid grid-cols-2 gap-4"><figure class="theme-card overflow-hidden col-span-2"><img alt="Colourful kites flying in a blue sky above tiled rooftops with festive bunting" class="hero-image h-[260px] w-full object-cover" loading="eager" src="https://storage.googleapis.com/imagesg/festivals/makarsankranti/1000w/makarsankranti-beautiful-kites.png"/></figure><figure class="theme-card overflow-hidden"><img alt="Family flying kites from village rooftops at sunrise" class="hero-image h-[170px] w-full object-cover" loading="lazy" src="https://storage.googleapis.com/imagesg/festivals/makarsankranti/500w/makrsankranti-village.png"/></figure><figure class="theme-card overflow-hidden"><img alt="A kite over a golden harvest field at sunrise" class="hero-image h-[170px] w-full object-cover" loading="lazy" src="https://storage.googleapis.com/imagesg/festivals/makarsankranti/500w/makarsankranti-kite.png"/></figure></div></div></div></header><main class="flex-grow max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 space-y-8 w-full"><section class="theme-card p-6" id="glance"><h2 class="text-3xl md:text-4xl text-rose-900">At a glance</h2><div class="mt-4 grid sm:grid-cols-2 lg:grid-cols-4 gap-4"><div class="rounded-xl bg-rose-50 border border-rose-100 p-5"><div class="text-3xl font-bold text-rose-900">Jan 14</div><div class="mt-1 text-sm text-stone-700">Uttarayan 2027 (Thursday); Vasi Uttarayan January 15</div></div><div class="rounded-xl bg-rose-50 border border-rose-100 p-5"><div class="text-3xl font-bold text-rose-900">₹600 to 650 cr</div><div class="mt-1 text-sm text-stone-700">Gujarat's yearly kite trade (Gujarat Samachar, 2024)</div></div><div class="rounded-xl bg-rose-50 border border-rose-100 p-5"><div class="text-3xl font-bold text-rose-900">14,690</div><div class="mt-1 text-sm text-stone-700">Birds saved by Karuna Abhiyan in 2026</div></div><div class="rounded-xl bg-rose-50 border border-rose-100 p-5"><div class="text-3xl font-bold text-rose-900">1,071</div><div class="mt-1 text-sm text-stone-700">Kite flyers at the 2026 Ahmedabad festival</div></div></div></section><section class="theme-card p-6" id="economy"><h2 class="text-3xl md:text-4xl text-rose-900">The kite economy</h2><p class="mt-3 text-stone-700 leading-relaxed">Gujarat Samachar reported in December 2024 that the state produces kites worth about ₹600 crore a year (₹650 crore in the article body). Around 1.5 lakh artisans from northern India travel to Ahmedabad and Surat for the season, and production is concentrated in Ahmedabad's Jamalpur, Kalupur, Narol and Odhav, with markets in Khambhat and Nadiad. The report also says Gujarat supplies most of India's kite market.</p><div class="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-stone-700">These figures are news estimates, not official statistics.</div></section><section class="theme-card p-6" id="birds"><h2 class="text-3xl md:text-4xl text-rose-900">The cost to birds</h2><p class="mt-3 text-stone-700 leading-relaxed">Kite string injures thousands of birds every season. Gujarat's Karuna Abhiyan, started in 2017, set up treatment centres for the 2026 festival from January 10 to 20: 16,380 birds were treated and 14,690 saved. Over a decade the campaign has treated more than 1.29 lakh birds.</p><p class="mt-3"><a class="text-rose-800 underline font-semibold" href="/festivals/uttarayan/uttarayan-kite-flying-rules-safety.html">Bird hours and helplines</a></p></section><section class="theme-card p-6" id="daylight"><h2 class="text-3xl md:text-4xl text-rose-900">Longer days</h2><p class="mt-3 text-stone-700 leading-relaxed">Uttarayan celebrates the Sun's northward journey. In Ahmedabad, daylight grows from about 10 hours 43 minutes at the December solstice to about 10 hours 51 minutes on January 14, and passes 11 hours by the end of January. Strictly, the days start lengthening at the solstice around December 21; Makar Sankranti follows the Sun's entry into sidereal Makara, which now falls about three weeks later.</p><div class="mt-5"><canvas aria-label="Line chart of daylight in Ahmedabad in January, rising from 645 minutes on January 1 to 663 minutes on January 28" height="220" id="daylightChart" role="img"></canvas></div>
+<script>
+(function(){
+  var el = document.getElementById('daylightChart');
+  if (!el || typeof Chart === 'undefined') return;
+  new Chart(el, {
+    type: 'line',
+    data: { labels: ['Jan 1', 'Jan 7', 'Jan 14', 'Jan 21', 'Jan 28'],
+      datasets: [{ label: 'Minutes of daylight, Ahmedabad (calculated)', data: [645, 647, 651, 656, 663], borderColor: '#be123c', backgroundColor: 'rgba(190,18,60,0.12)', fill: true, tension: 0.3 }] },
+    options: { responsive: true, plugins: { legend: { display: true } }, scales: { y: { title: { display: true, text: 'Minutes' } } } }
+  });
+})();
+</script><p class="mt-2 text-xs text-stone-500">Calculated for Ahmedabad (23.02° N) from the standard sunrise equation.</p></section><section class="theme-card p-6"><h2 class="text-3xl md:text-4xl text-rose-900">One Sun, many festivals</h2><ul class="mt-3 space-y-2 text-stone-700"><li class="flex gap-2"><span aria-hidden="true" class="text-rose-600">✦</span><span><strong>Gujarat, Uttarayan:</strong> rooftop kite flying, undhiyu and til-gud.</span></li><li class="flex gap-2"><span aria-hidden="true" class="text-rose-600">✦</span><span><strong>Punjab, <a class="underline text-rose-800" href="/festivals/makarsankranti/lohri.html">Lohri</a>:</strong> bonfires the evening before, with peanuts, popcorn and rewri.</span></li><li class="flex gap-2"><span aria-hidden="true" class="text-rose-600">✦</span><span><strong>Tamil Nadu, <a class="underline text-rose-800" href="/festivals/pongal/">Pongal</a>:</strong> rice boiled in milk until it overflows, and cattle honoured on Mattu Pongal.</span></li><li class="flex gap-2"><span aria-hidden="true" class="text-rose-600">✦</span><span><strong>Assam, <a class="underline text-rose-800" href="/festivals/makarsankranti/magh-bihu.html">Magh Bihu</a>:</strong> community feasts and bonfires.</span></li></ul></section><section><h2 class="text-3xl text-rose-900">Keep exploring</h2><div class="mt-4 grid sm:grid-cols-2 lg:grid-cols-4 gap-4"><a class="theme-card p-5 card-hover block" href="/festivals/uttarayan/"><div class="font-semibold text-rose-900">Uttarayan home</div><div class="text-sm text-stone-600 mt-1">Every Uttarayan guide</div></a><a class="theme-card p-5 card-hover block" href="/festivals/uttarayan/international-kite-festival.html"><div class="font-semibold text-rose-900">International Kite Festival</div><div class="text-sm text-stone-600 mt-1">Ahmedabad's riverfront festival</div></a><a class="theme-card p-5 card-hover block" href="/festivals/uttarayan/uttarayan-kite-flying-rules-safety.html"><div class="font-semibold text-rose-900">Kite flying safety</div><div class="text-sm text-stone-600 mt-1">Banned manja, bird hours, helplines</div></a><a class="theme-card p-5 card-hover block" href="/festivals/uttarayan/2027-date-time-muhurat.html"><div class="font-semibold text-rose-900">Uttarayan 2027 date</div><div class="text-sm text-stone-600 mt-1">January 14 and 15, punya kaal</div></a></div></section><section class="theme-card p-6" id="sources"><h2 class="text-2xl text-rose-900">Sources (checked December 13, 2026)</h2><ul class="mt-3 list-disc list-inside text-sm text-stone-700 space-y-1"><li><a class="underline text-rose-800" href="https://english.gujaratsamachar.com/news/gujarat/kai-po-chhe-gujarat-produces-kites-worth-rs-600-cr-every-year" rel="noopener">Gujarat Samachar: Gujarat produces kites worth ₹600 crore every year (December 31, 2024)</a></li><li><a class="underline text-rose-800" href="https://deshgujarat.com/2026/02/02/14690-birds-injured-across-gujarat-during-uttarayan-saved-under-karuna-abhiyan-2026-minister/" rel="noopener">DeshGujarat: 14,690 injured birds saved under Karuna Abhiyan 2026</a></li><li><a class="underline text-rose-800" href="https://deshgujarat.com/2026/01/13/karuna-abhiyan-injured-bird-helpline-number-released-for-kite-flying-festival-in-gujarat/" rel="noopener">DeshGujarat: Karuna Abhiyan helpline numbers (January 13, 2026)</a></li><li><a class="underline text-rose-800" href="https://deshgujarat.com/2026/01/12/pm-modi-kicks-off-ahmedabad-kite-festival-2026-german-chancellor-merz-also-present" rel="noopener">DeshGujarat: Ahmedabad Kite Festival 2026 opens at Sabarmati Riverfront</a></li></ul></section></main>
+<footer class="bg-gray-800 text-gray-300">
 <div class="container mx-auto px-6 py-12 lg:px-8">
 <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
 <div>
@@ -325,19 +132,19 @@ gtag('config', 'G-7P1WS6BM5K');
 <div>
 <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
 <ul class="space-y-2">
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/2026-date-time-muhurat.html">2026 Date Time Muhurat</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/best-kites-manja-guide.html">Best Kites Manja Guide</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/date-significance.html">Date Significance</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/greetings-messages.html">Greetings Messages</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/recipes-undhiyu-til-chikki.html">Recipes Undhiyu Til Chikki</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/uttarayan-festival-in-various-gujarat-cities.html">Uttarayan Festival In Various Gujarat Cities</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/uttarayan-info.html">Uttarayan Info</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/uttarayan-kite-festival.html">Uttarayan Kite Festival</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/uttarayan-shu-chhe-gujarati.html">Uttarayan Shu Chhe Gujarati</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/uttarayan-special-food-what-is-eaten-why.html">Uttarayan Special Food What Is Eaten Why</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/uttarayan-vs-makar-sankranti-whats-the-difference.html">Uttarayan Vs Makar Sankranti Whats The Difference</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/uttarayan-wishes-quotes-messages-social-content.html">Uttarayan Wishes Quotes Messages Social Content</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.dataknobs.com/festivals/uttaryan/why-is-uttarayan-celebrated-mythology-science.html">Why Is Uttarayan Celebrated Mythology Science</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/2026-date-time-muhurat.html">2026 Date Time Muhurat</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/best-kites-manja-guide.html">Best Kites Manja Guide</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/date-significance.html">Date Significance</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/greetings-messages.html">Greetings Messages</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/recipes-undhiyu-til-chikki.html">Recipes Undhiyu Til Chikki</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/uttarayan-festival-in-various-gujarat-cities.html">Uttarayan Festival In Various Gujarat Cities</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/uttarayan-info.html">Uttarayan Info</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/uttarayan-kite-festival.html">Uttarayan Kite Festival</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/uttarayan-shu-chhe-gujarati.html">Uttarayan Shu Chhe Gujarati</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/uttarayan-special-food-what-is-eaten-why.html">Uttarayan Special Food What Is Eaten Why</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/uttarayan-vs-makar-sankranti-whats-the-difference.html">Uttarayan Vs Makar Sankranti Whats The Difference</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/uttarayan-wishes-quotes-messages-social-content.html">Uttarayan Wishes Quotes Messages Social Content</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/uttaryan/why-is-uttarayan-celebrated-mythology-science.html">Why Is Uttarayan Celebrated Mythology Science</a></li>
 </ul>
 </div>
 <div>
@@ -355,254 +162,4 @@ gtag('config', 'G-7P1WS6BM5K');
 <p class="text-sm text-gray-400">© 2026 Happy New Year. All rights reserved.</p>
 </div>
 </div>
-</footer>
-
-    </main>
-
-    <script>
-        // --- 16-Character Label Wrapping Helper (MANDATORY) ---
-        function formatLabels(labels) {
-            return labels.map(label => {
-                if (label.length > 16) {
-                    const words = label.split(' ');
-                    const lines = [];
-                    let currentLine = words[0];
-
-                    for (let i = 1; i < words.length; i++) {
-                        if ((currentLine + " " + words[i]).length <= 16) {
-                            currentLine += " " + words[i];
-                        } else {
-                            lines.push(currentLine);
-                            currentLine = words[i];
-                        }
-                    }
-                    lines.push(currentLine);
-                    return lines;
-                }
-                return label;
-            });
-        }
-
-        // --- Common Tooltip Config (MANDATORY) ---
-        const commonTooltipOptions = {
-            callbacks: {
-                title: function(tooltipItems) {
-                    const item = tooltipItems[0];
-                    let label = item.chart.data.labels[item.dataIndex];
-                    if (Array.isArray(label)) {
-                        return label.join(' ');
-                    } else {
-                        return label;
-                    }
-                }
-            },
-            backgroundColor: 'rgba(33, 33, 33, 0.95)',
-            titleFont: { size: 14, family: 'Roboto' },
-            bodyFont: { size: 13, family: 'Roboto' },
-            padding: 12,
-            cornerRadius: 4,
-            displayColors: true
-        };
-
-        // --- Chart 1: Market Growth (Bar) ---
-        const ctxMarket = document.getElementById('marketChart').getContext('2d');
-        const rawMarketLabels = ['2016 Turnover', '2018 Turnover', '2020 Turnover', '2022 Turnover', '2024 Estimate'];
-        new Chart(ctxMarket, {
-            type: 'bar',
-            data: {
-                labels: formatLabels(rawMarketLabels),
-                datasets: [{
-                    label: 'Turnover (INR Crores)',
-                    data: [175, 300, 450, 500, 625],
-                    backgroundColor: '#FF6D00',
-                    hoverBackgroundColor: '#E65100',
-                    borderRadius: 4,
-                    barPercentage: 0.6
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: { display: false },
-                    tooltip: commonTooltipOptions
-                },
-                scales: {
-                    y: {
-                        beginAtZero: true,
-                        grid: { color: '#EEEEEE' },
-                        ticks: { font: { family: 'Roboto' }, color: '#616161' }
-                    },
-                    x: {
-                        grid: { display: false },
-                        ticks: { font: { family: 'Roboto' }, color: '#616161' }
-                    }
-                }
-            }
-        });
-
-        // --- Chart 2: Workforce (Doughnut) ---
-        const ctxWorkforce = document.getElementById('workforceChart').getContext('2d');
-        const rawWorkLabels = ['Home-based Women Artisans', 'Male Artisans', 'Seasonal Helpers', 'Support Staff'];
-        new Chart(ctxWorkforce, {
-            type: 'doughnut',
-            data: {
-                labels: formatLabels(rawWorkLabels),
-                datasets: [{
-                    data: [65, 20, 10, 5],
-                    backgroundColor: ['#2962FF', '#FF6D00', '#00C853', '#FFD600'],
-                    borderWidth: 0,
-                    hoverOffset: 4
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: { position: 'right', labels: { font: { family: 'Roboto' }, boxWidth: 12 } },
-                    tooltip: commonTooltipOptions
-                },
-                layout: { padding: 10 }
-            }
-        });
-
-        // --- Chart 3: Ecology (Line) ---
-        const ctxEcology = document.getElementById('ecologyChart').getContext('2d');
-        const rawEcoLabels = ['2017 Campaign', '2018 Campaign', '2019 Campaign', '2020 Campaign', '2021 Campaign', '2022 Campaign'];
-        new Chart(ctxEcology, {
-            type: 'line',
-            data: {
-                labels: formatLabels(rawEcoLabels),
-                datasets: [{
-                    label: 'Birds Treated',
-                    data: [3500, 5000, 7200, 8500, 9200, 12000],
-                    borderColor: '#00C853',
-                    backgroundColor: 'rgba(0, 200, 83, 0.1)',
-                    borderWidth: 3,
-                    tension: 0.4,
-                    fill: true,
-                    pointBackgroundColor: '#FFFFFF',
-                    pointBorderColor: '#00C853',
-                    pointRadius: 6,
-                    pointHoverRadius: 8
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: { display: false },
-                    tooltip: commonTooltipOptions
-                },
-                scales: {
-                    y: {
-                        grid: { color: '#EEEEEE' },
-                        ticks: { color: '#616161' }
-                    },
-                    x: {
-                        grid: { display: false },
-                        ticks: { color: '#616161' }
-                    }
-                }
-            }
-        });
-
-        // --- Chart 4: Cultural Radar (Radar) ---
-        const ctxRadar = document.getElementById('cultureRadar').getContext('2d');
-        const rawRadarLabels = ['Community Gathering', 'Religious Rituals', 'Competitive Spirit', 'Food Preparation', 'Outdoor Activity'];
-        new Chart(ctxRadar, {
-            type: 'radar',
-            data: {
-                labels: formatLabels(rawRadarLabels),
-                datasets: [
-                    {
-                        label: 'Gujarat (Uttarayan)',
-                        data: [80, 50, 95, 70, 100],
-                        borderColor: '#FF6D00',
-                        backgroundColor: 'rgba(255, 109, 0, 0.1)',
-                        pointBackgroundColor: '#FF6D00',
-                        pointBorderColor: '#fff',
-                        pointHoverBackgroundColor: '#fff',
-                        pointHoverBorderColor: '#FF6D00'
-                    },
-                    {
-                        label: 'Punjab (Lohri)',
-                        data: [90, 60, 40, 80, 70],
-                        borderColor: '#FFD600',
-                        backgroundColor: 'rgba(255, 214, 0, 0.1)',
-                        pointBackgroundColor: '#FFD600',
-                        pointBorderColor: '#fff',
-                        pointHoverBackgroundColor: '#fff',
-                        pointHoverBorderColor: '#FFD600'
-                    },
-                    {
-                        label: 'South (Pongal)',
-                        data: [85, 95, 20, 100, 40],
-                        borderColor: '#2962FF',
-                        backgroundColor: 'rgba(41, 98, 255, 0.1)',
-                        pointBackgroundColor: '#2962FF',
-                        pointBorderColor: '#fff',
-                        pointHoverBackgroundColor: '#fff',
-                        pointHoverBorderColor: '#2962FF'
-                    }
-                ]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: { position: 'bottom', labels: { usePointStyle: true, font: { family: 'Roboto' } } },
-                    tooltip: commonTooltipOptions
-                },
-                scales: {
-                    r: {
-                        angleLines: { color: '#E0E0E0' },
-                        grid: { color: '#E0E0E0' },
-                        pointLabels: { font: { size: 12, family: 'Roboto', weight: '500' }, color: '#424242' },
-                        ticks: { display: false }
-                    }
-                }
-            }
-        });
-
-        // --- Chart 5: Science (Scatter/Line) ---
-        const ctxScience = document.getElementById('scienceChart').getContext('2d');
-        // Generating some data points for daylight minutes
-        const days = ['Jan 5', 'Jan 10', 'Jan 14 (Uttarayan)', 'Jan 20', 'Jan 25'];
-        new Chart(ctxScience, {
-            type: 'line',
-            data: {
-                labels: formatLabels(days),
-                datasets: [{
-                    label: 'Minutes of Daylight',
-                    data: [650, 654, 658, 665, 672],
-                    borderColor: '#4FC3F7', // Light Blue
-                    backgroundColor: '#FFFFFF',
-                    borderWidth: 2,
-                    pointRadius: 5,
-                    pointHoverRadius: 8
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: { display: false },
-                    tooltip: commonTooltipOptions
-                },
-                scales: {
-                    y: {
-                        grid: { color: '#424242' },
-                        ticks: { color: '#BDBDBD' },
-                        title: { display: true, text: 'Daylight (Minutes)', color: '#9E9E9E' }
-                    },
-                    x: {
-                        grid: { color: '#424242' },
-                        ticks: { color: '#BDBDBD' }
-                    }
-                }
-            }
-        });
-    </script>
-
-</body></html>
+</footer></body></html>

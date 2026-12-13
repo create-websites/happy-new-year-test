@@ -42,15 +42,15 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/festivals/halloween/knowledge-base/topics/costumes-and-makeup.html" class="hover:text-white hover:underline transition-colors duration-200">Costumes And Makeup</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/halloween/knowledge-base/topics/decorating-and-pumpkins.html" class="hover:text-white hover:underline transition-colors duration-200">Decorating And Pumpkins</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/halloween/knowledge-base/topics/destinations-and-road-trips.html" class="hover:text-white hover:underline transition-colors duration-200">Destinations And Road Trips</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/halloween/knowledge-base/topics/halloween-guide.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Guide</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/halloween/knowledge-base/topics/history-and-traditions.html" class="hover:text-white hover:underline transition-colors duration-200">History And Traditions</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/halloween/knowledge-base/topics/neighborhood-celebrations.html" class="hover:text-white hover:underline transition-colors duration-200">Neighborhood Celebrations</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/halloween/knowledge-base/topics/parks-and-haunted-attractions.html" class="hover:text-white hover:underline transition-colors duration-200">Parks And Haunted Attractions</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/halloween/knowledge-base/topics/parties-food-and-family.html" class="hover:text-white hover:underline transition-colors duration-200">Parties Food And Family</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/halloween/knowledge-base/topics/pumpkin-patches-and-farms.html" class="hover:text-white hover:underline transition-colors duration-200">Pumpkin Patches And Farms</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/halloween/knowledge-base/topics/costumes-and-makeup.html" class="hover:text-white hover:underline transition-colors duration-200">Costumes And Makeup</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/halloween/knowledge-base/topics/decorating-and-pumpkins.html" class="hover:text-white hover:underline transition-colors duration-200">Decorating And Pumpkins</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/halloween/knowledge-base/topics/destinations-and-road-trips.html" class="hover:text-white hover:underline transition-colors duration-200">Destinations And Road Trips</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/halloween/knowledge-base/topics/halloween-guide.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Guide</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/halloween/knowledge-base/topics/history-and-traditions.html" class="hover:text-white hover:underline transition-colors duration-200">History And Traditions</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/halloween/knowledge-base/topics/neighborhood-celebrations.html" class="hover:text-white hover:underline transition-colors duration-200">Neighborhood Celebrations</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/halloween/knowledge-base/topics/parks-and-haunted-attractions.html" class="hover:text-white hover:underline transition-colors duration-200">Parks And Haunted Attractions</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/halloween/knowledge-base/topics/parties-food-and-family.html" class="hover:text-white hover:underline transition-colors duration-200">Parties Food And Family</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/halloween/knowledge-base/topics/pumpkin-patches-and-farms.html" class="hover:text-white hover:underline transition-colors duration-200">Pumpkin Patches And Farms</a></li>
         </ul>
       </div>
 

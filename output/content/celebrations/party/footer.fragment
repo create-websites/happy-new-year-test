@@ -42,8 +42,8 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/celebrations/party/decorations.html" class="hover:text-white hover:underline transition-colors duration-200">Decorations</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/party/party-ideas.html" class="hover:text-white hover:underline transition-colors duration-200">Party Ideas</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/party/decorations.html" class="hover:text-white hover:underline transition-colors duration-200">Decorations</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/party/party-ideas.html" class="hover:text-white hover:underline transition-colors duration-200">Party Ideas</a></li>
         </ul>
       </div>
 

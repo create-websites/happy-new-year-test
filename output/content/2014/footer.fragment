@@ -42,12 +42,12 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/2014/2014-best-movies.html" class="hover:text-white hover:underline transition-colors duration-200">2014 Best Movies</a></li>
-          <li><a href="https://www.dataknobs.com/2014/2014-movies.html" class="hover:text-white hover:underline transition-colors duration-200">2014 Movies</a></li>
-          <li><a href="https://www.dataknobs.com/2014/2014-news.html" class="hover:text-white hover:underline transition-colors duration-200">2014 News</a></li>
-          <li><a href="https://www.dataknobs.com/2014/2014-oscar-awards.html" class="hover:text-white hover:underline transition-colors duration-200">2014 Oscar Awards</a></li>
-          <li><a href="https://www.dataknobs.com/2014/July-4-Fireworks.html" class="hover:text-white hover:underline transition-colors duration-200">July 4 Fireworks</a></li>
-          <li><a href="https://www.dataknobs.com/2014/top-movies.html" class="hover:text-white hover:underline transition-colors duration-200">Top Movies</a></li>
+          <li><a href="https://www.happy-new-year.org/2014/2014-best-movies.html" class="hover:text-white hover:underline transition-colors duration-200">2014 Best Movies</a></li>
+          <li><a href="https://www.happy-new-year.org/2014/2014-movies.html" class="hover:text-white hover:underline transition-colors duration-200">2014 Movies</a></li>
+          <li><a href="https://www.happy-new-year.org/2014/2014-news.html" class="hover:text-white hover:underline transition-colors duration-200">2014 News</a></li>
+          <li><a href="https://www.happy-new-year.org/2014/2014-oscar-awards.html" class="hover:text-white hover:underline transition-colors duration-200">2014 Oscar Awards</a></li>
+          <li><a href="https://www.happy-new-year.org/2014/July-4-Fireworks.html" class="hover:text-white hover:underline transition-colors duration-200">July 4 Fireworks</a></li>
+          <li><a href="https://www.happy-new-year.org/2014/top-movies.html" class="hover:text-white hover:underline transition-colors duration-200">Top Movies</a></li>
         </ul>
       </div>
 

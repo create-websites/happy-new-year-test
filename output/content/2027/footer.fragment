@@ -42,33 +42,35 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/2027/2027-festival-countdown.html" class="hover:text-white hover:underline transition-colors duration-200">2027 Festival Countdown</a></li>
-          <li><a href="https://www.dataknobs.com/2027/2027-festivals-countdown.html" class="hover:text-white hover:underline transition-colors duration-200">2027 Festivals Countdown</a></li>
-          <li><a href="https://www.dataknobs.com/2027/april-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">April Festivals</a></li>
-          <li><a href="https://www.dataknobs.com/2027/august-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">August Festivals</a></li>
-          <li><a href="https://www.dataknobs.com/2027/december-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">December Festivals</a></li>
-          <li><a href="https://www.dataknobs.com/2027/february-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">February Festivals</a></li>
-          <li><a href="https://www.dataknobs.com/2027/index-2027-festival-countdown.html" class="hover:text-white hover:underline transition-colors duration-200">Index 2027 Festival Countdown</a></li>
-          <li><a href="https://www.dataknobs.com/2027/index-australia-nz-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Australia Nz Holidays 2027</a></li>
-          <li><a href="https://www.dataknobs.com/2027/index-east-asia-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index East Asia Holidays 2027</a></li>
-          <li><a href="https://www.dataknobs.com/2027/index-europe-nordic-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Europe Nordic Holidays 2027</a></li>
-          <li><a href="https://www.dataknobs.com/2027/index-europe-southern-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Europe Southern Holidays 2027</a></li>
-          <li><a href="https://www.dataknobs.com/2027/index-europe-west-central-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Europe West Central Holidays 2027</a></li>
-          <li><a href="https://www.dataknobs.com/2027/index-future-jobs-and-college-majors.html" class="hover:text-white hover:underline transition-colors duration-200">Index Future Jobs And College Majors</a></li>
-          <li><a href="https://www.dataknobs.com/2027/index-india-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index India Holidays 2027</a></li>
-          <li><a href="https://www.dataknobs.com/2027/index-middle-east-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Middle East Holidays 2027</a></li>
-          <li><a href="https://www.dataknobs.com/2027/index-southeast-asia-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Southeast Asia Holidays 2027</a></li>
-          <li><a href="https://www.dataknobs.com/2027/index-uk-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Uk Holidays 2027</a></li>
-          <li><a href="https://www.dataknobs.com/2027/index-us-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Us Holidays 2027</a></li>
-          <li><a href="https://www.dataknobs.com/2027/january-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">January Festivals</a></li>
-          <li><a href="https://www.dataknobs.com/2027/july-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">July Festivals</a></li>
-          <li><a href="https://www.dataknobs.com/2027/june-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">June Festivals</a></li>
-          <li><a href="https://www.dataknobs.com/2027/march-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">March Festivals</a></li>
-          <li><a href="https://www.dataknobs.com/2027/may-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">May Festivals</a></li>
-          <li><a href="https://www.dataknobs.com/2027/next-year.html" class="hover:text-white hover:underline transition-colors duration-200">Next Year</a></li>
-          <li><a href="https://www.dataknobs.com/2027/october-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">October Festivals</a></li>
-          <li><a href="https://www.dataknobs.com/2027/september-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">September Festivals</a></li>
-          <li><a href="https://www.dataknobs.com/2027/year-around.html" class="hover:text-white hover:underline transition-colors duration-200">Year Around</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/2027-cards-in-41-languages.html" class="hover:text-white hover:underline transition-colors duration-200">2027 Cards In 41 Languages</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/2027-festival-countdown.html" class="hover:text-white hover:underline transition-colors duration-200">2027 Festival Countdown</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/2027-festivals-countdown.html" class="hover:text-white hover:underline transition-colors duration-200">2027 Festivals Countdown</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/april-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">April Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/august-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">August Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/december-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">December Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/february-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">February Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/index-2027-festival-countdown.html" class="hover:text-white hover:underline transition-colors duration-200">Index 2027 Festival Countdown</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/index-australia-nz-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Australia Nz Holidays 2027</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/index-east-asia-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index East Asia Holidays 2027</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/index-europe-nordic-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Europe Nordic Holidays 2027</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/index-europe-southern-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Europe Southern Holidays 2027</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/index-europe-west-central-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Europe West Central Holidays 2027</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/index-future-jobs-and-college-majors.html" class="hover:text-white hover:underline transition-colors duration-200">Index Future Jobs And College Majors</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/index-india-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index India Holidays 2027</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/index-middle-east-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Middle East Holidays 2027</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/index-southeast-asia-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Southeast Asia Holidays 2027</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/index-uk-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Uk Holidays 2027</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/index-us-holidays-2027.html" class="hover:text-white hover:underline transition-colors duration-200">Index Us Holidays 2027</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/january-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">January Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/july-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">July Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/june-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">June Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/march-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">March Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/may-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">May Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/next-year.html" class="hover:text-white hover:underline transition-colors duration-200">Next Year</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/november-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">November Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/october-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">October Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/september-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">September Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/2027/year-around.html" class="hover:text-white hover:underline transition-colors duration-200">Year Around</a></li>
         </ul>
       </div>
 

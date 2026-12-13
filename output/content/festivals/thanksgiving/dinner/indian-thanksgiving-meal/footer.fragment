@@ -42,21 +42,21 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/appetizers/" class="hover:text-white hover:underline transition-colors duration-200">Appetizers</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/biryani-instead-of-stuffing/" class="hover:text-white hover:underline transition-colors duration-200">Biryani Instead Of Stuffing</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/bread-basket/" class="hover:text-white hover:underline transition-colors duration-200">Bread Basket</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/complete-guide/" class="hover:text-white hover:underline transition-colors duration-200">Complete Guide</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/cooking-timeline/" class="hover:text-white hover:underline transition-colors duration-200">Cooking Timeline</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/cranberry-chutney/" class="hover:text-white hover:underline transition-colors duration-200">Cranberry Chutney</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/desserts/" class="hover:text-white hover:underline transition-colors duration-200">Desserts</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/leftovers/" class="hover:text-white hover:underline transition-colors duration-200">Leftovers</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/mixed-diet-guests/" class="hover:text-white hover:underline transition-colors duration-200">Mixed Diet Guests</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/party-quantities/" class="hover:text-white hover:underline transition-colors duration-200">Party Quantities</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/potluck-and-friendsgiving/" class="hover:text-white hover:underline transition-colors duration-200">Potluck And Friendsgiving</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/regional-menus/" class="hover:text-white hover:underline transition-colors duration-200">Regional Menus</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/side-dishes/" class="hover:text-white hover:underline transition-colors duration-200">Side Dishes</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/tandoori-turkey/" class="hover:text-white hover:underline transition-colors duration-200">Tandoori Turkey</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/dinner/indian-thanksgiving-meal/vegetarian-mains/" class="hover:text-white hover:underline transition-colors duration-200">Vegetarian Mains</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/appetizers/" class="hover:text-white hover:underline transition-colors duration-200">Appetizers</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/biryani-instead-of-stuffing/" class="hover:text-white hover:underline transition-colors duration-200">Biryani Instead Of Stuffing</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/bread-basket/" class="hover:text-white hover:underline transition-colors duration-200">Bread Basket</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/complete-guide/" class="hover:text-white hover:underline transition-colors duration-200">Complete Guide</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/cooking-timeline/" class="hover:text-white hover:underline transition-colors duration-200">Cooking Timeline</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/cranberry-chutney/" class="hover:text-white hover:underline transition-colors duration-200">Cranberry Chutney</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/desserts/" class="hover:text-white hover:underline transition-colors duration-200">Desserts</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/leftovers/" class="hover:text-white hover:underline transition-colors duration-200">Leftovers</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/mixed-diet-guests/" class="hover:text-white hover:underline transition-colors duration-200">Mixed Diet Guests</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/party-quantities/" class="hover:text-white hover:underline transition-colors duration-200">Party Quantities</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/potluck-and-friendsgiving/" class="hover:text-white hover:underline transition-colors duration-200">Potluck And Friendsgiving</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/regional-menus/" class="hover:text-white hover:underline transition-colors duration-200">Regional Menus</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/side-dishes/" class="hover:text-white hover:underline transition-colors duration-200">Side Dishes</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/tandoori-turkey/" class="hover:text-white hover:underline transition-colors duration-200">Tandoori Turkey</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/dinner/indian-thanksgiving-meal/vegetarian-mains/" class="hover:text-white hover:underline transition-colors duration-200">Vegetarian Mains</a></li>
         </ul>
       </div>
 

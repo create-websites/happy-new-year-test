@@ -42,9 +42,9 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/2010/2010-movies.html" class="hover:text-white hover:underline transition-colors duration-200">2010 Movies</a></li>
-          <li><a href="https://www.dataknobs.com/2010/2010-news.html" class="hover:text-white hover:underline transition-colors duration-200">2010 News</a></li>
-          <li><a href="https://www.dataknobs.com/2010/2010-oscar-awards.html" class="hover:text-white hover:underline transition-colors duration-200">2010 Oscar Awards</a></li>
+          <li><a href="https://www.happy-new-year.org/2010/2010-movies.html" class="hover:text-white hover:underline transition-colors duration-200">2010 Movies</a></li>
+          <li><a href="https://www.happy-new-year.org/2010/2010-news.html" class="hover:text-white hover:underline transition-colors duration-200">2010 News</a></li>
+          <li><a href="https://www.happy-new-year.org/2010/2010-oscar-awards.html" class="hover:text-white hover:underline transition-colors duration-200">2010 Oscar Awards</a></li>
         </ul>
       </div>
 

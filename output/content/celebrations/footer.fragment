@@ -42,42 +42,42 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/celebrations/africa-oceania/" class="hover:text-white hover:underline transition-colors duration-200">Africa Oceania</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/americas/" class="hover:text-white hover:underline transition-colors duration-200">Americas</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/europe/" class="hover:text-white hover:underline transition-colors duration-200">Europe</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/extraordinary-destinations/" class="hover:text-white hover:underline transition-colors duration-200">Extraordinary Destinations</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/africa-oceania/" class="hover:text-white hover:underline transition-colors duration-200">Africa Oceania</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/americas/" class="hover:text-white hover:underline transition-colors duration-200">Americas</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/europe/" class="hover:text-white hover:underline transition-colors duration-200">Europe</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/extraordinary-destinations/" class="hover:text-white hover:underline transition-colors duration-200">Extraordinary Destinations</a></li>
         </ul>
       </div>
 
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/celebrations/australia.html" class="hover:text-white hover:underline transition-colors duration-200">Australia</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/california.html" class="hover:text-white hover:underline transition-colors duration-200">California</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/canada.html" class="hover:text-white hover:underline transition-colors duration-200">Canada</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/china.html" class="hover:text-white hover:underline transition-colors duration-200">China</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/evolution-of-new-year.html" class="hover:text-white hover:underline transition-colors duration-200">Evolution Of New Year</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/florida.html" class="hover:text-white hover:underline transition-colors duration-200">Florida</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/france.html" class="hover:text-white hover:underline transition-colors duration-200">France</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/germany.html" class="hover:text-white hover:underline transition-colors duration-200">Germany</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/hong-kong.html" class="hover:text-white hover:underline transition-colors duration-200">Hong Kong</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/india.html" class="hover:text-white hover:underline transition-colors duration-200">India</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/las-vegas.html" class="hover:text-white hover:underline transition-colors duration-200">Las Vegas</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/london.html" class="hover:text-white hover:underline transition-colors duration-200">London</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/mexico.html" class="hover:text-white hover:underline transition-colors duration-200">Mexico</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/new-year-celebration.html" class="hover:text-white hover:underline transition-colors duration-200">New Year Celebration</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/newealand.html" class="hover:text-white hover:underline transition-colors duration-200">Newealand</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/newyork.html" class="hover:text-white hover:underline transition-colors duration-200">Newyork</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/north-carolina.html" class="hover:text-white hover:underline transition-colors duration-200">North Carolina</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/paris.html" class="hover:text-white hover:underline transition-colors duration-200">Paris</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/seattle.html" class="hover:text-white hover:underline transition-colors duration-200">Seattle</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/singapore.html" class="hover:text-white hover:underline transition-colors duration-200">Singapore</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/sydney.html" class="hover:text-white hover:underline transition-colors duration-200">Sydney</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/texas.html" class="hover:text-white hover:underline transition-colors duration-200">Texas</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/times-square-celebrations.html" class="hover:text-white hover:underline transition-colors duration-200">Times Square Celebrations</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/united-kingdom.html" class="hover:text-white hover:underline transition-colors duration-200">United Kingdom</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/usa.html" class="hover:text-white hover:underline transition-colors duration-200">Usa</a></li>
-          <li><a href="https://www.dataknobs.com/celebrations/washington-dc.html" class="hover:text-white hover:underline transition-colors duration-200">Washington Dc</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/australia.html" class="hover:text-white hover:underline transition-colors duration-200">Australia</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/california.html" class="hover:text-white hover:underline transition-colors duration-200">California</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/canada.html" class="hover:text-white hover:underline transition-colors duration-200">Canada</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/china.html" class="hover:text-white hover:underline transition-colors duration-200">China</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/evolution-of-new-year.html" class="hover:text-white hover:underline transition-colors duration-200">Evolution Of New Year</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/florida.html" class="hover:text-white hover:underline transition-colors duration-200">Florida</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/france.html" class="hover:text-white hover:underline transition-colors duration-200">France</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/germany.html" class="hover:text-white hover:underline transition-colors duration-200">Germany</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/hong-kong.html" class="hover:text-white hover:underline transition-colors duration-200">Hong Kong</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/india.html" class="hover:text-white hover:underline transition-colors duration-200">India</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/las-vegas.html" class="hover:text-white hover:underline transition-colors duration-200">Las Vegas</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/london.html" class="hover:text-white hover:underline transition-colors duration-200">London</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/mexico.html" class="hover:text-white hover:underline transition-colors duration-200">Mexico</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/new-year-celebration.html" class="hover:text-white hover:underline transition-colors duration-200">New Year Celebration</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/newealand.html" class="hover:text-white hover:underline transition-colors duration-200">Newealand</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/newyork.html" class="hover:text-white hover:underline transition-colors duration-200">Newyork</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/north-carolina.html" class="hover:text-white hover:underline transition-colors duration-200">North Carolina</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/paris.html" class="hover:text-white hover:underline transition-colors duration-200">Paris</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/seattle.html" class="hover:text-white hover:underline transition-colors duration-200">Seattle</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/singapore.html" class="hover:text-white hover:underline transition-colors duration-200">Singapore</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/sydney.html" class="hover:text-white hover:underline transition-colors duration-200">Sydney</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/texas.html" class="hover:text-white hover:underline transition-colors duration-200">Texas</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/times-square-celebrations.html" class="hover:text-white hover:underline transition-colors duration-200">Times Square Celebrations</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/united-kingdom.html" class="hover:text-white hover:underline transition-colors duration-200">United Kingdom</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/usa.html" class="hover:text-white hover:underline transition-colors duration-200">Usa</a></li>
+          <li><a href="https://www.happy-new-year.org/celebrations/washington-dc.html" class="hover:text-white hover:underline transition-colors duration-200">Washington Dc</a></li>
         </ul>
       </div>
 

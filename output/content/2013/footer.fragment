@@ -42,15 +42,15 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/2013/2013-movies.html" class="hover:text-white hover:underline transition-colors duration-200">2013 Movies</a></li>
-          <li><a href="https://www.dataknobs.com/2013/2013-news.html" class="hover:text-white hover:underline transition-colors duration-200">2013 News</a></li>
-          <li><a href="https://www.dataknobs.com/2013/2013-oscar-awards.html" class="hover:text-white hover:underline transition-colors duration-200">2013 Oscar Awards</a></li>
-          <li><a href="https://www.dataknobs.com/2013/delhi-chief-minister.html" class="hover:text-white hover:underline transition-colors duration-200">Delhi Chief Minister</a></li>
-          <li><a href="https://www.dataknobs.com/2013/hindi-movies.html" class="hover:text-white hover:underline transition-colors duration-200">Hindi Movies</a></li>
-          <li><a href="https://www.dataknobs.com/2013/main-search-of-2013.html" class="hover:text-white hover:underline transition-colors duration-200">Main Search Of 2013</a></li>
-          <li><a href="https://www.dataknobs.com/2013/miss-universe-2013-competition.html" class="hover:text-white hover:underline transition-colors duration-200">Miss Universe 2013 Competition</a></li>
-          <li><a href="https://www.dataknobs.com/2013/sachin-tendulkar-retired.html" class="hover:text-white hover:underline transition-colors duration-200">Sachin Tendulkar Retired</a></li>
-          <li><a href="https://www.dataknobs.com/2013/worst-gadget-of-2013.html" class="hover:text-white hover:underline transition-colors duration-200">Worst Gadget Of 2013</a></li>
+          <li><a href="https://www.happy-new-year.org/2013/2013-movies.html" class="hover:text-white hover:underline transition-colors duration-200">2013 Movies</a></li>
+          <li><a href="https://www.happy-new-year.org/2013/2013-news.html" class="hover:text-white hover:underline transition-colors duration-200">2013 News</a></li>
+          <li><a href="https://www.happy-new-year.org/2013/2013-oscar-awards.html" class="hover:text-white hover:underline transition-colors duration-200">2013 Oscar Awards</a></li>
+          <li><a href="https://www.happy-new-year.org/2013/delhi-chief-minister.html" class="hover:text-white hover:underline transition-colors duration-200">Delhi Chief Minister</a></li>
+          <li><a href="https://www.happy-new-year.org/2013/hindi-movies.html" class="hover:text-white hover:underline transition-colors duration-200">Hindi Movies</a></li>
+          <li><a href="https://www.happy-new-year.org/2013/main-search-of-2013.html" class="hover:text-white hover:underline transition-colors duration-200">Main Search Of 2013</a></li>
+          <li><a href="https://www.happy-new-year.org/2013/miss-universe-2013-competition.html" class="hover:text-white hover:underline transition-colors duration-200">Miss Universe 2013 Competition</a></li>
+          <li><a href="https://www.happy-new-year.org/2013/sachin-tendulkar-retired.html" class="hover:text-white hover:underline transition-colors duration-200">Sachin Tendulkar Retired</a></li>
+          <li><a href="https://www.happy-new-year.org/2013/worst-gadget-of-2013.html" class="hover:text-white hover:underline transition-colors duration-200">Worst Gadget Of 2013</a></li>
         </ul>
       </div>
 

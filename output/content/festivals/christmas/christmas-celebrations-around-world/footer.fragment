@@ -42,11 +42,11 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/caribbean-other/" class="hover:text-white hover:underline transition-colors duration-200">Caribbean Other</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/central-europe-to-america/" class="hover:text-white hover:underline transition-colors duration-200">Central Europe To America</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/" class="hover:text-white hover:underline transition-colors duration-200">Latin America Asia Middle East</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/summer-christmas-africa-pacific/" class="hover:text-white hover:underline transition-colors duration-200">Summer Christmas Africa Pacific</a></li>
-          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/western-northern-europe/" class="hover:text-white hover:underline transition-colors duration-200">Western Northern Europe</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/caribbean-other/" class="hover:text-white hover:underline transition-colors duration-200">Caribbean Other</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/central-europe-to-america/" class="hover:text-white hover:underline transition-colors duration-200">Central Europe To America</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/" class="hover:text-white hover:underline transition-colors duration-200">Latin America Asia Middle East</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/summer-christmas-africa-pacific/" class="hover:text-white hover:underline transition-colors duration-200">Summer Christmas Africa Pacific</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/western-northern-europe/" class="hover:text-white hover:underline transition-colors duration-200">Western Northern Europe</a></li>
         </ul>
       </div>
 

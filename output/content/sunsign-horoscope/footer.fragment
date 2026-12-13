@@ -42,19 +42,19 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/angel-numbers/" class="hover:text-white hover:underline transition-colors duration-200">Angel Numbers</a></li>
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/aura-colors/" class="hover:text-white hover:underline transition-colors duration-200">Aura Colors</a></li>
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/chinese-zodiac/" class="hover:text-white hover:underline transition-colors duration-200">Chinese Zodiac</a></li>
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/crystals-gemstones/" class="hover:text-white hover:underline transition-colors duration-200">Crystals Gemstones</a></li>
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/elder-futhark-runes/" class="hover:text-white hover:underline transition-colors duration-200">Elder Futhark Runes</a></li>
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/feng-shui-decoded/" class="hover:text-white hover:underline transition-colors duration-200">Feng Shui Decoded</a></li>
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/horoscope-concepts/" class="hover:text-white hover:underline transition-colors duration-200">Horoscope Concepts</a></li>
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/i-ching-decoded/" class="hover:text-white hover:underline transition-colors duration-200">I Ching Decoded</a></li>
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/numerology-decoded/" class="hover:text-white hover:underline transition-colors duration-200">Numerology Decoded</a></li>
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/palmistry-detailed/" class="hover:text-white hover:underline transition-colors duration-200">Palmistry Detailed</a></li>
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/sun-signs-detailed/" class="hover:text-white hover:underline transition-colors duration-200">Sun Signs Detailed</a></li>
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/tarot-major-arcana/" class="hover:text-white hover:underline transition-colors duration-200">Tarot Major Arcana</a></li>
-          <li><a href="https://www.dataknobs.com/sunsign-horoscope/vastu-shastra-decoded/" class="hover:text-white hover:underline transition-colors duration-200">Vastu Shastra Decoded</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/angel-numbers/" class="hover:text-white hover:underline transition-colors duration-200">Angel Numbers</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/aura-colors/" class="hover:text-white hover:underline transition-colors duration-200">Aura Colors</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/chinese-zodiac/" class="hover:text-white hover:underline transition-colors duration-200">Chinese Zodiac</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/crystals-gemstones/" class="hover:text-white hover:underline transition-colors duration-200">Crystals Gemstones</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/elder-futhark-runes/" class="hover:text-white hover:underline transition-colors duration-200">Elder Futhark Runes</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/feng-shui-decoded/" class="hover:text-white hover:underline transition-colors duration-200">Feng Shui Decoded</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/horoscope-concepts/" class="hover:text-white hover:underline transition-colors duration-200">Horoscope Concepts</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/i-ching-decoded/" class="hover:text-white hover:underline transition-colors duration-200">I Ching Decoded</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/numerology-decoded/" class="hover:text-white hover:underline transition-colors duration-200">Numerology Decoded</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/palmistry-detailed/" class="hover:text-white hover:underline transition-colors duration-200">Palmistry Detailed</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/sun-signs-detailed/" class="hover:text-white hover:underline transition-colors duration-200">Sun Signs Detailed</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/tarot-major-arcana/" class="hover:text-white hover:underline transition-colors duration-200">Tarot Major Arcana</a></li>
+          <li><a href="https://www.happy-new-year.org/sunsign-horoscope/vastu-shastra-decoded/" class="hover:text-white hover:underline transition-colors duration-200">Vastu Shastra Decoded</a></li>
         </ul>
       </div>
 

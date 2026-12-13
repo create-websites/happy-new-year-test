@@ -42,9 +42,9 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/2008/2008-movies.html" class="hover:text-white hover:underline transition-colors duration-200">2008 Movies</a></li>
-          <li><a href="https://www.happy-new-year.org/2008/2008-news.html" class="hover:text-white hover:underline transition-colors duration-200">2008 News</a></li>
-          <li><a href="https://www.happy-new-year.org/2008/2008-oscar-awards.html" class="hover:text-white hover:underline transition-colors duration-200">2008 Oscar Awards</a></li>
+          <li><a href="https://www.dataknobs.com/2008/2008-movies.html" class="hover:text-white hover:underline transition-colors duration-200">2008 Movies</a></li>
+          <li><a href="https://www.dataknobs.com/2008/2008-news.html" class="hover:text-white hover:underline transition-colors duration-200">2008 News</a></li>
+          <li><a href="https://www.dataknobs.com/2008/2008-oscar-awards.html" class="hover:text-white hover:underline transition-colors duration-200">2008 Oscar Awards</a></li>
         </ul>
       </div>
 
@@ -58,7 +58,7 @@
     </div>
 
     <div class="mt-8 text-center text-sm text-gray-400">
-      <p class="text-sm text-gray-400">Thanks Giving Dinner and Celebration</p>
+      <p class="text-sm text-gray-400">Welcome 2027 with intention</p>
     </div>
 
     <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">

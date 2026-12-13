@@ -42,12 +42,12 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/special-day/earth-day.html" class="hover:text-white hover:underline transition-colors duration-200">Earth Day</a></li>
-          <li><a href="https://www.happy-new-year.org/special-day/international-friendship-day.html" class="hover:text-white hover:underline transition-colors duration-200">International Friendship Day</a></li>
-          <li><a href="https://www.happy-new-year.org/special-day/international-women-day.html" class="hover:text-white hover:underline transition-colors duration-200">International Women Day</a></li>
-          <li><a href="https://www.happy-new-year.org/special-day/national-cat-day.html" class="hover:text-white hover:underline transition-colors duration-200">National Cat Day</a></li>
-          <li><a href="https://www.happy-new-year.org/special-day/national-dog-day.html" class="hover:text-white hover:underline transition-colors duration-200">National Dog Day</a></li>
-          <li><a href="https://www.happy-new-year.org/special-day/st-patrick-day.html" class="hover:text-white hover:underline transition-colors duration-200">St Patrick Day</a></li>
+          <li><a href="https://www.dataknobs.com/special-day/earth-day.html" class="hover:text-white hover:underline transition-colors duration-200">Earth Day</a></li>
+          <li><a href="https://www.dataknobs.com/special-day/international-friendship-day.html" class="hover:text-white hover:underline transition-colors duration-200">International Friendship Day</a></li>
+          <li><a href="https://www.dataknobs.com/special-day/international-women-day.html" class="hover:text-white hover:underline transition-colors duration-200">International Women Day</a></li>
+          <li><a href="https://www.dataknobs.com/special-day/national-cat-day.html" class="hover:text-white hover:underline transition-colors duration-200">National Cat Day</a></li>
+          <li><a href="https://www.dataknobs.com/special-day/national-dog-day.html" class="hover:text-white hover:underline transition-colors duration-200">National Dog Day</a></li>
+          <li><a href="https://www.dataknobs.com/special-day/st-patrick-day.html" class="hover:text-white hover:underline transition-colors duration-200">St Patrick Day</a></li>
         </ul>
       </div>
 
@@ -61,7 +61,7 @@
     </div>
 
     <div class="mt-8 text-center text-sm text-gray-400">
-      <p class="text-sm text-gray-400">Thanks Giving Dinner and Celebration</p>
+      <p class="text-sm text-gray-400">Welcome 2027 with intention</p>
     </div>
 
     <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">

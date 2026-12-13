@@ -42,18 +42,18 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/messages-old/chinese-new-year.html" class="hover:text-white hover:underline transition-colors duration-200">Chinese New Year</a></li>
-          <li><a href="https://www.happy-new-year.org/messages-old/christmas.html" class="hover:text-white hover:underline transition-colors duration-200">Christmas</a></li>
-          <li><a href="https://www.happy-new-year.org/messages-old/diwali.html" class="hover:text-white hover:underline transition-colors duration-200">Diwali</a></li>
-          <li><a href="https://www.happy-new-year.org/messages-old/easter.html" class="hover:text-white hover:underline transition-colors duration-200">Easter</a></li>
-          <li><a href="https://www.happy-new-year.org/messages-old/fathers-day.html" class="hover:text-white hover:underline transition-colors duration-200">Fathers Day</a></li>
-          <li><a href="https://www.happy-new-year.org/messages-old/halloween.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween</a></li>
-          <li><a href="https://www.happy-new-year.org/messages-old/happy-new-year-messages.html" class="hover:text-white hover:underline transition-colors duration-200">Happy New Year Messages</a></li>
-          <li><a href="https://www.happy-new-year.org/messages-old/holi.html" class="hover:text-white hover:underline transition-colors duration-200">Holi</a></li>
-          <li><a href="https://www.happy-new-year.org/messages-old/messages-for-happy-new-year.html" class="hover:text-white hover:underline transition-colors duration-200">Messages For Happy New Year</a></li>
-          <li><a href="https://www.happy-new-year.org/messages-old/mothers-day.html" class="hover:text-white hover:underline transition-colors duration-200">Mothers Day</a></li>
-          <li><a href="https://www.happy-new-year.org/messages-old/thanksgiving.html" class="hover:text-white hover:underline transition-colors duration-200">Thanksgiving</a></li>
-          <li><a href="https://www.happy-new-year.org/messages-old/valentine-day.html" class="hover:text-white hover:underline transition-colors duration-200">Valentine Day</a></li>
+          <li><a href="https://www.dataknobs.com/messages-old/chinese-new-year.html" class="hover:text-white hover:underline transition-colors duration-200">Chinese New Year</a></li>
+          <li><a href="https://www.dataknobs.com/messages-old/christmas.html" class="hover:text-white hover:underline transition-colors duration-200">Christmas</a></li>
+          <li><a href="https://www.dataknobs.com/messages-old/diwali.html" class="hover:text-white hover:underline transition-colors duration-200">Diwali</a></li>
+          <li><a href="https://www.dataknobs.com/messages-old/easter.html" class="hover:text-white hover:underline transition-colors duration-200">Easter</a></li>
+          <li><a href="https://www.dataknobs.com/messages-old/fathers-day.html" class="hover:text-white hover:underline transition-colors duration-200">Fathers Day</a></li>
+          <li><a href="https://www.dataknobs.com/messages-old/halloween.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween</a></li>
+          <li><a href="https://www.dataknobs.com/messages-old/happy-new-year-messages.html" class="hover:text-white hover:underline transition-colors duration-200">Happy New Year Messages</a></li>
+          <li><a href="https://www.dataknobs.com/messages-old/holi.html" class="hover:text-white hover:underline transition-colors duration-200">Holi</a></li>
+          <li><a href="https://www.dataknobs.com/messages-old/messages-for-happy-new-year.html" class="hover:text-white hover:underline transition-colors duration-200">Messages For Happy New Year</a></li>
+          <li><a href="https://www.dataknobs.com/messages-old/mothers-day.html" class="hover:text-white hover:underline transition-colors duration-200">Mothers Day</a></li>
+          <li><a href="https://www.dataknobs.com/messages-old/thanksgiving.html" class="hover:text-white hover:underline transition-colors duration-200">Thanksgiving</a></li>
+          <li><a href="https://www.dataknobs.com/messages-old/valentine-day.html" class="hover:text-white hover:underline transition-colors duration-200">Valentine Day</a></li>
         </ul>
       </div>
 
@@ -67,7 +67,7 @@
     </div>
 
     <div class="mt-8 text-center text-sm text-gray-400">
-      <p class="text-sm text-gray-400">Thanks Giving Dinner and Celebration</p>
+      <p class="text-sm text-gray-400">Welcome 2027 with intention</p>
     </div>
 
     <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">

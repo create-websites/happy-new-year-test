@@ -42,16 +42,16 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/celebrations/africa-oceania/31-australia-the-sydney-harbour-bridge-spectacle.html" class="hover:text-white hover:underline transition-colors duration-200">31 Australia The Sydney Harbour Bridge Spectacle</a></li>
-          <li><a href="https://www.happy-new-year.org/celebrations/africa-oceania/32-new-zealand-first-to-see-the-sun.html" class="hover:text-white hover:underline transition-colors duration-200">32 New Zealand First To See The Sun</a></li>
-          <li><a href="https://www.happy-new-year.org/celebrations/africa-oceania/33-south-africa-the-cape-town-minstrel-carnival.html" class="hover:text-white hover:underline transition-colors duration-200">33 South Africa The Cape Town Minstrel Carnival</a></li>
-          <li><a href="https://www.happy-new-year.org/celebrations/africa-oceania/34-fiji-multi-day-village-feasts-and-kava.html" class="hover:text-white hover:underline transition-colors duration-200">34 Fiji Multi Day Village Feasts And Kava</a></li>
-          <li><a href="https://www.happy-new-year.org/celebrations/africa-oceania/35-samoa-the-true-first-to-ring-it-in.html" class="hover:text-white hover:underline transition-colors duration-200">35 Samoa The True First To Ring It In</a></li>
-          <li><a href="https://www.happy-new-year.org/celebrations/africa-oceania/36-morocco-a-night-in-the-sahara.html" class="hover:text-white hover:underline transition-colors duration-200">36 Morocco A Night In The Sahara</a></li>
-          <li><a href="https://www.happy-new-year.org/celebrations/africa-oceania/37-kenya-safari-countdowns-and-beach-parties.html" class="hover:text-white hover:underline transition-colors duration-200">37 Kenya Safari Countdowns And Beach Parties</a></li>
-          <li><a href="https://www.happy-new-year.org/celebrations/africa-oceania/38-egypt-cruising-the-nile-and-the-pyramids.html" class="hover:text-white hover:underline transition-colors duration-200">38 Egypt Cruising The Nile And The Pyramids</a></li>
-          <li><a href="https://www.happy-new-year.org/celebrations/africa-oceania/39-mauritius-beach-resorts-and-sega-dancing.html" class="hover:text-white hover:underline transition-colors duration-200">39 Mauritius Beach Resorts And Sega Dancing</a></li>
-          <li><a href="https://www.happy-new-year.org/celebrations/africa-oceania/40-madagascar-pikniks-and-beach-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">40 Madagascar Pikniks And Beach Festivals</a></li>
+          <li><a href="https://www.dataknobs.com/celebrations/africa-oceania/31-australia-the-sydney-harbour-bridge-spectacle.html" class="hover:text-white hover:underline transition-colors duration-200">31 Australia The Sydney Harbour Bridge Spectacle</a></li>
+          <li><a href="https://www.dataknobs.com/celebrations/africa-oceania/32-new-zealand-first-to-see-the-sun.html" class="hover:text-white hover:underline transition-colors duration-200">32 New Zealand First To See The Sun</a></li>
+          <li><a href="https://www.dataknobs.com/celebrations/africa-oceania/33-south-africa-the-cape-town-minstrel-carnival.html" class="hover:text-white hover:underline transition-colors duration-200">33 South Africa The Cape Town Minstrel Carnival</a></li>
+          <li><a href="https://www.dataknobs.com/celebrations/africa-oceania/34-fiji-multi-day-village-feasts-and-kava.html" class="hover:text-white hover:underline transition-colors duration-200">34 Fiji Multi Day Village Feasts And Kava</a></li>
+          <li><a href="https://www.dataknobs.com/celebrations/africa-oceania/35-samoa-the-true-first-to-ring-it-in.html" class="hover:text-white hover:underline transition-colors duration-200">35 Samoa The True First To Ring It In</a></li>
+          <li><a href="https://www.dataknobs.com/celebrations/africa-oceania/36-morocco-a-night-in-the-sahara.html" class="hover:text-white hover:underline transition-colors duration-200">36 Morocco A Night In The Sahara</a></li>
+          <li><a href="https://www.dataknobs.com/celebrations/africa-oceania/37-kenya-safari-countdowns-and-beach-parties.html" class="hover:text-white hover:underline transition-colors duration-200">37 Kenya Safari Countdowns And Beach Parties</a></li>
+          <li><a href="https://www.dataknobs.com/celebrations/africa-oceania/38-egypt-cruising-the-nile-and-the-pyramids.html" class="hover:text-white hover:underline transition-colors duration-200">38 Egypt Cruising The Nile And The Pyramids</a></li>
+          <li><a href="https://www.dataknobs.com/celebrations/africa-oceania/39-mauritius-beach-resorts-and-sega-dancing.html" class="hover:text-white hover:underline transition-colors duration-200">39 Mauritius Beach Resorts And Sega Dancing</a></li>
+          <li><a href="https://www.dataknobs.com/celebrations/africa-oceania/40-madagascar-pikniks-and-beach-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">40 Madagascar Pikniks And Beach Festivals</a></li>
         </ul>
       </div>
 
@@ -65,7 +65,7 @@
     </div>
 
     <div class="mt-8 text-center text-sm text-gray-400">
-      <p class="text-sm text-gray-400">Thanks Giving Dinner and Celebration</p>
+      <p class="text-sm text-gray-400">Welcome 2027 with intention</p>
     </div>
 
     <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">

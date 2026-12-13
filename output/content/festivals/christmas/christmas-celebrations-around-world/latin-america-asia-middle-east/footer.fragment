@@ -42,16 +42,16 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/21-venezuela-roller-skating-to-christmas-mass.html" class="hover:text-white hover:underline transition-colors duration-200">21 Venezuela Roller Skating To Christmas Mass</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/22-peru-chocolatada-and-andean-retablos.html" class="hover:text-white hover:underline transition-colors duration-200">22 Peru Chocolatada And Andean Retablos</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/23-philippines-simbang-gabi-and-parol-lanterns.html" class="hover:text-white hover:underline transition-colors duration-200">23 Philippines Simbang Gabi And Parol Lanterns</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/24-japan-kfc-and-strawberry-shortcake.html" class="hover:text-white hover:underline transition-colors duration-200">24 Japan Kfc And Strawberry Shortcake</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/25-south-korea-a-holiday-for-couples.html" class="hover:text-white hover:underline transition-colors duration-200">25 South Korea A Holiday For Couples</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/26-india-plum-cakes-and-banana-trees.html" class="hover:text-white hover:underline transition-colors duration-200">26 India Plum Cakes And Banana Trees</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/27-singapore-tropical-glitz-and-orchard-road.html" class="hover:text-white hover:underline transition-colors duration-200">27 Singapore Tropical Glitz And Orchard Road</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/28-lebanon-dabke-dancing-and-sprouted-seeds.html" class="hover:text-white hover:underline transition-colors duration-200">28 Lebanon Dabke Dancing And Sprouted Seeds</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/29-bethlehem-palestine-the-birthplace-celebrations.html" class="hover:text-white hover:underline transition-colors duration-200">29 Bethlehem Palestine The Birthplace Celebrations</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/30-uae-luxury-winter-markets-in-the-desert.html" class="hover:text-white hover:underline transition-colors duration-200">30 Uae Luxury Winter Markets In The Desert</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/21-venezuela-roller-skating-to-christmas-mass.html" class="hover:text-white hover:underline transition-colors duration-200">21 Venezuela Roller Skating To Christmas Mass</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/22-peru-chocolatada-and-andean-retablos.html" class="hover:text-white hover:underline transition-colors duration-200">22 Peru Chocolatada And Andean Retablos</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/23-philippines-simbang-gabi-and-parol-lanterns.html" class="hover:text-white hover:underline transition-colors duration-200">23 Philippines Simbang Gabi And Parol Lanterns</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/24-japan-kfc-and-strawberry-shortcake.html" class="hover:text-white hover:underline transition-colors duration-200">24 Japan Kfc And Strawberry Shortcake</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/25-south-korea-a-holiday-for-couples.html" class="hover:text-white hover:underline transition-colors duration-200">25 South Korea A Holiday For Couples</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/26-india-plum-cakes-and-banana-trees.html" class="hover:text-white hover:underline transition-colors duration-200">26 India Plum Cakes And Banana Trees</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/27-singapore-tropical-glitz-and-orchard-road.html" class="hover:text-white hover:underline transition-colors duration-200">27 Singapore Tropical Glitz And Orchard Road</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/28-lebanon-dabke-dancing-and-sprouted-seeds.html" class="hover:text-white hover:underline transition-colors duration-200">28 Lebanon Dabke Dancing And Sprouted Seeds</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/29-bethlehem-palestine-the-birthplace-celebrations.html" class="hover:text-white hover:underline transition-colors duration-200">29 Bethlehem Palestine The Birthplace Celebrations</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/christmas/christmas-celebrations-around-world/latin-america-asia-middle-east/30-uae-luxury-winter-markets-in-the-desert.html" class="hover:text-white hover:underline transition-colors duration-200">30 Uae Luxury Winter Markets In The Desert</a></li>
         </ul>
       </div>
 
@@ -65,7 +65,7 @@
     </div>
 
     <div class="mt-8 text-center text-sm text-gray-400">
-      <p class="text-sm text-gray-400">Thanks Giving Dinner and Celebration</p>
+      <p class="text-sm text-gray-400">Welcome 2027 with intention</p>
     </div>
 
     <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">

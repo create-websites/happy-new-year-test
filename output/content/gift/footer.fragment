@@ -42,22 +42,22 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/gift/gift-bhi-dooj.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Bhi Dooj</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-dhanterasgovardhan-puja.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Dhanterasgovardhan Puja</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-dusshera.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Dusshera</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-fathers-day.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Fathers Day</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-govardhan-puja.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Govardhan Puja</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-holi.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Holi</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-karwa-chauth.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Karwa Chauth</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-lohri.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Lohri</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-maha-shivratri.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Maha Shivratri</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-mothers-day.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Mothers Day</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-onam.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Onam</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-pongal.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Pongal</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-ram-navami.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Ram Navami</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-sankranti.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Sankranti</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-ugadinavratri.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Ugadinavratri</a></li>
-          <li><a href="https://www.happy-new-year.org/gift/gift-valentine-day.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Valentine Day</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-bhi-dooj.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Bhi Dooj</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-dhanterasgovardhan-puja.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Dhanterasgovardhan Puja</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-dusshera.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Dusshera</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-fathers-day.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Fathers Day</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-govardhan-puja.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Govardhan Puja</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-holi.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Holi</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-karwa-chauth.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Karwa Chauth</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-lohri.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Lohri</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-maha-shivratri.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Maha Shivratri</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-mothers-day.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Mothers Day</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-onam.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Onam</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-pongal.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Pongal</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-ram-navami.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Ram Navami</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-sankranti.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Sankranti</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-ugadinavratri.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Ugadinavratri</a></li>
+          <li><a href="https://www.dataknobs.com/gift/gift-valentine-day.html" class="hover:text-white hover:underline transition-colors duration-200">Gift Valentine Day</a></li>
         </ul>
       </div>
 
@@ -71,7 +71,7 @@
     </div>
 
     <div class="mt-8 text-center text-sm text-gray-400">
-      <p class="text-sm text-gray-400">Thanks Giving Dinner and Celebration</p>
+      <p class="text-sm text-gray-400">Welcome 2027 with intention</p>
     </div>
 
     <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">

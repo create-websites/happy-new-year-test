@@ -42,20 +42,20 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/black-friday/Sale/Cameras/" class="hover:text-white hover:underline transition-colors duration-200">Cameras</a></li>
-          <li><a href="https://www.happy-new-year.org/black-friday/Sale/Clothes/" class="hover:text-white hover:underline transition-colors duration-200">Clothes</a></li>
-          <li><a href="https://www.happy-new-year.org/black-friday/Sale/Electronics/" class="hover:text-white hover:underline transition-colors duration-200">Electronics</a></li>
-          <li><a href="https://www.happy-new-year.org/black-friday/Sale/Home/" class="hover:text-white hover:underline transition-colors duration-200">Home</a></li>
-          <li><a href="https://www.happy-new-year.org/black-friday/Sale/Kitchen/" class="hover:text-white hover:underline transition-colors duration-200">Kitchen</a></li>
-          <li><a href="https://www.happy-new-year.org/black-friday/Sale/Phones/" class="hover:text-white hover:underline transition-colors duration-200">Phones</a></li>
-          <li><a href="https://www.happy-new-year.org/black-friday/Sale/Toys/" class="hover:text-white hover:underline transition-colors duration-200">Toys</a></li>
+          <li><a href="https://www.dataknobs.com/black-friday/Sale/Cameras/" class="hover:text-white hover:underline transition-colors duration-200">Cameras</a></li>
+          <li><a href="https://www.dataknobs.com/black-friday/Sale/Clothes/" class="hover:text-white hover:underline transition-colors duration-200">Clothes</a></li>
+          <li><a href="https://www.dataknobs.com/black-friday/Sale/Electronics/" class="hover:text-white hover:underline transition-colors duration-200">Electronics</a></li>
+          <li><a href="https://www.dataknobs.com/black-friday/Sale/Home/" class="hover:text-white hover:underline transition-colors duration-200">Home</a></li>
+          <li><a href="https://www.dataknobs.com/black-friday/Sale/Kitchen/" class="hover:text-white hover:underline transition-colors duration-200">Kitchen</a></li>
+          <li><a href="https://www.dataknobs.com/black-friday/Sale/Phones/" class="hover:text-white hover:underline transition-colors duration-200">Phones</a></li>
+          <li><a href="https://www.dataknobs.com/black-friday/Sale/Toys/" class="hover:text-white hover:underline transition-colors duration-200">Toys</a></li>
         </ul>
       </div>
 
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/black-friday/Sale/right-time-to-buy-on-sale.html" class="hover:text-white hover:underline transition-colors duration-200">Right Time To Buy On Sale</a></li>
+          <li><a href="https://www.dataknobs.com/black-friday/Sale/right-time-to-buy-on-sale.html" class="hover:text-white hover:underline transition-colors duration-200">Right Time To Buy On Sale</a></li>
         </ul>
       </div>
 
@@ -69,7 +69,7 @@
     </div>
 
     <div class="mt-8 text-center text-sm text-gray-400">
-      <p class="text-sm text-gray-400">Thanks Giving Dinner and Celebration</p>
+      <p class="text-sm text-gray-400">Welcome 2027 with intention</p>
     </div>
 
     <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">

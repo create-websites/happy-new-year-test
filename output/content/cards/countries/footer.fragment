@@ -42,19 +42,19 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/cards/countries/australia/" class="hover:text-white hover:underline transition-colors duration-200">Australia</a></li>
-          <li><a href="https://www.happy-new-year.org/cards/countries/china/" class="hover:text-white hover:underline transition-colors duration-200">China</a></li>
-          <li><a href="https://www.happy-new-year.org/cards/countries/france/" class="hover:text-white hover:underline transition-colors duration-200">France</a></li>
-          <li><a href="https://www.happy-new-year.org/cards/countries/indonesia/" class="hover:text-white hover:underline transition-colors duration-200">Indonesia</a></li>
-          <li><a href="https://www.happy-new-year.org/cards/countries/italy/" class="hover:text-white hover:underline transition-colors duration-200">Italy</a></li>
-          <li><a href="https://www.happy-new-year.org/cards/countries/japan/" class="hover:text-white hover:underline transition-colors duration-200">Japan</a></li>
-          <li><a href="https://www.happy-new-year.org/cards/countries/malaysia/" class="hover:text-white hover:underline transition-colors duration-200">Malaysia</a></li>
-          <li><a href="https://www.happy-new-year.org/cards/countries/newzealand/" class="hover:text-white hover:underline transition-colors duration-200">Newzealand</a></li>
-          <li><a href="https://www.happy-new-year.org/cards/countries/norway/" class="hover:text-white hover:underline transition-colors duration-200">Norway</a></li>
-          <li><a href="https://www.happy-new-year.org/cards/countries/singapore/" class="hover:text-white hover:underline transition-colors duration-200">Singapore</a></li>
-          <li><a href="https://www.happy-new-year.org/cards/countries/spain/" class="hover:text-white hover:underline transition-colors duration-200">Spain</a></li>
-          <li><a href="https://www.happy-new-year.org/cards/countries/uae/" class="hover:text-white hover:underline transition-colors duration-200">Uae</a></li>
-          <li><a href="https://www.happy-new-year.org/cards/countries/usa/" class="hover:text-white hover:underline transition-colors duration-200">Usa</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/australia/" class="hover:text-white hover:underline transition-colors duration-200">Australia</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/china/" class="hover:text-white hover:underline transition-colors duration-200">China</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/france/" class="hover:text-white hover:underline transition-colors duration-200">France</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/indonesia/" class="hover:text-white hover:underline transition-colors duration-200">Indonesia</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/italy/" class="hover:text-white hover:underline transition-colors duration-200">Italy</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/japan/" class="hover:text-white hover:underline transition-colors duration-200">Japan</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/malaysia/" class="hover:text-white hover:underline transition-colors duration-200">Malaysia</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/newzealand/" class="hover:text-white hover:underline transition-colors duration-200">Newzealand</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/norway/" class="hover:text-white hover:underline transition-colors duration-200">Norway</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/singapore/" class="hover:text-white hover:underline transition-colors duration-200">Singapore</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/spain/" class="hover:text-white hover:underline transition-colors duration-200">Spain</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/uae/" class="hover:text-white hover:underline transition-colors duration-200">Uae</a></li>
+          <li><a href="https://www.dataknobs.com/cards/countries/usa/" class="hover:text-white hover:underline transition-colors duration-200">Usa</a></li>
         </ul>
       </div>
 
@@ -68,7 +68,7 @@
     </div>
 
     <div class="mt-8 text-center text-sm text-gray-400">
-      <p class="text-sm text-gray-400">Thanks Giving Dinner and Celebration</p>
+      <p class="text-sm text-gray-400">Welcome 2027 with intention</p>
     </div>
 
     <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">

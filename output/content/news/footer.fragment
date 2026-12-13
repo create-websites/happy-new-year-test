@@ -42,20 +42,20 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/news/2008-news.html" class="hover:text-white hover:underline transition-colors duration-200">2008 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2009-news.html" class="hover:text-white hover:underline transition-colors duration-200">2009 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2010-news.html" class="hover:text-white hover:underline transition-colors duration-200">2010 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2011-news.html" class="hover:text-white hover:underline transition-colors duration-200">2011 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2012-news.html" class="hover:text-white hover:underline transition-colors duration-200">2012 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2013-news.html" class="hover:text-white hover:underline transition-colors duration-200">2013 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2014-news.html" class="hover:text-white hover:underline transition-colors duration-200">2014 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2015-news.html" class="hover:text-white hover:underline transition-colors duration-200">2015 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2016-news.html" class="hover:text-white hover:underline transition-colors duration-200">2016 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2017-news.html" class="hover:text-white hover:underline transition-colors duration-200">2017 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2018-news.html" class="hover:text-white hover:underline transition-colors duration-200">2018 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2019-news.html" class="hover:text-white hover:underline transition-colors duration-200">2019 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2020-news.html" class="hover:text-white hover:underline transition-colors duration-200">2020 News</a></li>
-          <li><a href="https://www.happy-new-year.org/news/2021-news.html" class="hover:text-white hover:underline transition-colors duration-200">2021 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2008-news.html" class="hover:text-white hover:underline transition-colors duration-200">2008 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2009-news.html" class="hover:text-white hover:underline transition-colors duration-200">2009 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2010-news.html" class="hover:text-white hover:underline transition-colors duration-200">2010 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2011-news.html" class="hover:text-white hover:underline transition-colors duration-200">2011 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2012-news.html" class="hover:text-white hover:underline transition-colors duration-200">2012 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2013-news.html" class="hover:text-white hover:underline transition-colors duration-200">2013 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2014-news.html" class="hover:text-white hover:underline transition-colors duration-200">2014 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2015-news.html" class="hover:text-white hover:underline transition-colors duration-200">2015 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2016-news.html" class="hover:text-white hover:underline transition-colors duration-200">2016 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2017-news.html" class="hover:text-white hover:underline transition-colors duration-200">2017 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2018-news.html" class="hover:text-white hover:underline transition-colors duration-200">2018 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2019-news.html" class="hover:text-white hover:underline transition-colors duration-200">2019 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2020-news.html" class="hover:text-white hover:underline transition-colors duration-200">2020 News</a></li>
+          <li><a href="https://www.dataknobs.com/news/2021-news.html" class="hover:text-white hover:underline transition-colors duration-200">2021 News</a></li>
         </ul>
       </div>
 
@@ -69,7 +69,7 @@
     </div>
 
     <div class="mt-8 text-center text-sm text-gray-400">
-      <p class="text-sm text-gray-400">Thanks Giving Dinner and Celebration</p>
+      <p class="text-sm text-gray-400">Welcome 2027 with intention</p>
     </div>
 
     <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">

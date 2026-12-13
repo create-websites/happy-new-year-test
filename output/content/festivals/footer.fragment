@@ -42,70 +42,70 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/festivals/buddha-purnima/" class="hover:text-white hover:underline transition-colors duration-200">Buddha Purnima</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/chhat-puja/" class="hover:text-white hover:underline transition-colors duration-200">Chhat Puja</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/choti-diwali/" class="hover:text-white hover:underline transition-colors duration-200">Choti Diwali</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/christmas/" class="hover:text-white hover:underline transition-colors duration-200">Christmas</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/diwali/" class="hover:text-white hover:underline transition-colors duration-200">Diwali</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/dusshera/" class="hover:text-white hover:underline transition-colors duration-200">Dusshera</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/easter/" class="hover:text-white hover:underline transition-colors duration-200">Easter</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/eid/" class="hover:text-white hover:underline transition-colors duration-200">Eid</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/fathers-day/" class="hover:text-white hover:underline transition-colors duration-200">Fathers Day</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/ganesh-chaturthi/" class="hover:text-white hover:underline transition-colors duration-200">Ganesh Chaturthi</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/gudi-padwa/" class="hover:text-white hover:underline transition-colors duration-200">Gudi Padwa</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/" class="hover:text-white hover:underline transition-colors duration-200">Halloween</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/hanukkah/" class="hover:text-white hover:underline transition-colors duration-200">Hanukkah</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/hindu-new-year/" class="hover:text-white hover:underline transition-colors duration-200">Hindu New Year</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/holi/" class="hover:text-white hover:underline transition-colors duration-200">Holi</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/islamic-new-year/" class="hover:text-white hover:underline transition-colors duration-200">Islamic New Year</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/janmashtami/" class="hover:text-white hover:underline transition-colors duration-200">Janmashtami</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/japanese-new-year/" class="hover:text-white hover:underline transition-colors duration-200">Japanese New Year</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/jewish-new-year/" class="hover:text-white hover:underline transition-colors duration-200">Jewish New Year</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/lohri/" class="hover:text-white hover:underline transition-colors duration-200">Lohri</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/makarSankranti/" class="hover:text-white hover:underline transition-colors duration-200">Makarsankranti</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/memorial-day/" class="hover:text-white hover:underline transition-colors duration-200">Memorial Day</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/mothers-day/" class="hover:text-white hover:underline transition-colors duration-200">Mothers Day</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/navratri/" class="hover:text-white hover:underline transition-colors duration-200">Navratri</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/noble-prize/" class="hover:text-white hover:underline transition-colors duration-200">Noble Prize</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/pongal/" class="hover:text-white hover:underline transition-colors duration-200">Pongal</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/rakhi/" class="hover:text-white hover:underline transition-colors duration-200">Rakhi</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/sankranti/" class="hover:text-white hover:underline transition-colors duration-200">Sankranti</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/shraddh/" class="hover:text-white hover:underline transition-colors duration-200">Shraddh</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/thanksgiving/" class="hover:text-white hover:underline transition-colors duration-200">Thanksgiving</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/Tulips festivals/" class="hover:text-white hover:underline transition-colors duration-200">Tulips Festivals</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/uttaryan/" class="hover:text-white hover:underline transition-colors duration-200">Uttaryan</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/valentineday/" class="hover:text-white hover:underline transition-colors duration-200">Valentineday</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/buddha-purnima/" class="hover:text-white hover:underline transition-colors duration-200">Buddha Purnima</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/chhat-puja/" class="hover:text-white hover:underline transition-colors duration-200">Chhat Puja</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/choti-diwali/" class="hover:text-white hover:underline transition-colors duration-200">Choti Diwali</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/christmas/" class="hover:text-white hover:underline transition-colors duration-200">Christmas</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/diwali/" class="hover:text-white hover:underline transition-colors duration-200">Diwali</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/dusshera/" class="hover:text-white hover:underline transition-colors duration-200">Dusshera</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/easter/" class="hover:text-white hover:underline transition-colors duration-200">Easter</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/eid/" class="hover:text-white hover:underline transition-colors duration-200">Eid</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/fathers-day/" class="hover:text-white hover:underline transition-colors duration-200">Fathers Day</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/ganesh-chaturthi/" class="hover:text-white hover:underline transition-colors duration-200">Ganesh Chaturthi</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/gudi-padwa/" class="hover:text-white hover:underline transition-colors duration-200">Gudi Padwa</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/" class="hover:text-white hover:underline transition-colors duration-200">Halloween</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/hanukkah/" class="hover:text-white hover:underline transition-colors duration-200">Hanukkah</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/hindu-new-year/" class="hover:text-white hover:underline transition-colors duration-200">Hindu New Year</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/holi/" class="hover:text-white hover:underline transition-colors duration-200">Holi</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/islamic-new-year/" class="hover:text-white hover:underline transition-colors duration-200">Islamic New Year</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/janmashtami/" class="hover:text-white hover:underline transition-colors duration-200">Janmashtami</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/japanese-new-year/" class="hover:text-white hover:underline transition-colors duration-200">Japanese New Year</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/jewish-new-year/" class="hover:text-white hover:underline transition-colors duration-200">Jewish New Year</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/lohri/" class="hover:text-white hover:underline transition-colors duration-200">Lohri</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/makarSankranti/" class="hover:text-white hover:underline transition-colors duration-200">Makarsankranti</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/memorial-day/" class="hover:text-white hover:underline transition-colors duration-200">Memorial Day</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/mothers-day/" class="hover:text-white hover:underline transition-colors duration-200">Mothers Day</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/navratri/" class="hover:text-white hover:underline transition-colors duration-200">Navratri</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/noble-prize/" class="hover:text-white hover:underline transition-colors duration-200">Noble Prize</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/pongal/" class="hover:text-white hover:underline transition-colors duration-200">Pongal</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/rakhi/" class="hover:text-white hover:underline transition-colors duration-200">Rakhi</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/sankranti/" class="hover:text-white hover:underline transition-colors duration-200">Sankranti</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/shraddh/" class="hover:text-white hover:underline transition-colors duration-200">Shraddh</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/thanksgiving/" class="hover:text-white hover:underline transition-colors duration-200">Thanksgiving</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/Tulips festivals/" class="hover:text-white hover:underline transition-colors duration-200">Tulips Festivals</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/uttaryan/" class="hover:text-white hover:underline transition-colors duration-200">Uttaryan</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/valentineday/" class="hover:text-white hover:underline transition-colors duration-200">Valentineday</a></li>
         </ul>
       </div>
 
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/festivals/1.html" class="hover:text-white hover:underline transition-colors duration-200">1</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/100-festivals-around-world.html" class="hover:text-white hover:underline transition-colors duration-200">100 Festivals Around World</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/festival-cards.html" class="hover:text-white hover:underline transition-colors duration-200">Festival Cards</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/festival-dates.html" class="hover:text-white hover:underline transition-colors duration-200">Festival Dates</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/festival-muslim.html" class="hover:text-white hover:underline transition-colors duration-200">Festival Muslim</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/festivals-and-holidays-india.html" class="hover:text-white hover:underline transition-colors duration-200">Festivals And Holidays India</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/festivals-christian.html" class="hover:text-white hover:underline transition-colors duration-200">Festivals Christian</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/festivals-list.html" class="hover:text-white hover:underline transition-colors duration-200">Festivals List</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/festivals-worldwide.html" class="hover:text-white hover:underline transition-colors duration-200">Festivals Worldwide</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-chines-new-year.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Chines New Year</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-christmas.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Christmas</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-deepawali.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Deepawali</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-dusshera.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Dusshera</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-easter.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Easter</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-eid.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Eid</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-fathers-day.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Fathers Day</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-for-new-year-and-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes For New Year And Festivals</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-guru-nanak-jyanati.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Guru Nanak Jyanati</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-hindu-new-year.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Hindu New Year</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-lohri.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Lohri</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-mothers-day.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Mothers Day</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-rakhi.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Rakhi</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-sankranti.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Sankranti</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-thanks-giving.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Thanks Giving</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/wishes-valentine-day.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Valentine Day</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/1.html" class="hover:text-white hover:underline transition-colors duration-200">1</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/100-festivals-around-world.html" class="hover:text-white hover:underline transition-colors duration-200">100 Festivals Around World</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/festival-cards.html" class="hover:text-white hover:underline transition-colors duration-200">Festival Cards</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/festival-dates.html" class="hover:text-white hover:underline transition-colors duration-200">Festival Dates</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/festival-muslim.html" class="hover:text-white hover:underline transition-colors duration-200">Festival Muslim</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/festivals-and-holidays-india.html" class="hover:text-white hover:underline transition-colors duration-200">Festivals And Holidays India</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/festivals-christian.html" class="hover:text-white hover:underline transition-colors duration-200">Festivals Christian</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/festivals-list.html" class="hover:text-white hover:underline transition-colors duration-200">Festivals List</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/festivals-worldwide.html" class="hover:text-white hover:underline transition-colors duration-200">Festivals Worldwide</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-chines-new-year.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Chines New Year</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-christmas.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Christmas</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-deepawali.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Deepawali</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-dusshera.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Dusshera</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-easter.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Easter</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-eid.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Eid</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-fathers-day.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Fathers Day</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-for-new-year-and-festivals.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes For New Year And Festivals</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-guru-nanak-jyanati.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Guru Nanak Jyanati</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-hindu-new-year.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Hindu New Year</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-lohri.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Lohri</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-mothers-day.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Mothers Day</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-rakhi.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Rakhi</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-sankranti.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Sankranti</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-thanks-giving.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Thanks Giving</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/wishes-valentine-day.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Valentine Day</a></li>
         </ul>
       </div>
 
@@ -119,7 +119,7 @@
     </div>
 
     <div class="mt-8 text-center text-sm text-gray-400">
-      <p class="text-sm text-gray-400">Thanks Giving Dinner and Celebration</p>
+      <p class="text-sm text-gray-400">Welcome 2027 with intention</p>
     </div>
 
     <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">

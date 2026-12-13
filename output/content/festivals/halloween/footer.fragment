@@ -42,85 +42,85 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/articles/" class="hover:text-white hover:underline transition-colors duration-200">Articles</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/best/" class="hover:text-white hover:underline transition-colors duration-200">Best</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/Bikes/" class="hover:text-white hover:underline transition-colors duration-200">Bikes</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/cards/" class="hover:text-white hover:underline transition-colors duration-200">Cards</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/Costumes/" class="hover:text-white hover:underline transition-colors duration-200">Costumes</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/costumes-makeup-and-dress-up-ideas/" class="hover:text-white hover:underline transition-colors duration-200">Costumes Makeup And Dress Up Ideas</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/Decorations/" class="hover:text-white hover:underline transition-colors duration-200">Decorations</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/design/" class="hover:text-white hover:underline transition-colors duration-200">Design</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/food-candy-desserts-and-recipes/" class="hover:text-white hover:underline transition-colors duration-200">Food Candy Desserts And Recipes</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/foundation-history-origins-and-symbols/" class="hover:text-white hover:underline transition-colors duration-200">Foundation History Origins And Symbols</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/Gifts/" class="hover:text-white hover:underline transition-colors duration-200">Gifts</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/global-traditions-folklore-and-cultural-comparisons/" class="hover:text-white hover:underline transition-colors duration-200">Global Traditions Folklore And Cultural Comparisons</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/guide/" class="hover:text-white hover:underline transition-colors duration-200">Guide</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-2027-city-events-and-local-search/" class="hover:text-white hover:underline transition-colors duration-200">Halloween 2027 City Events And Local Search</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-celebration-stories-inspiration/" class="hover:text-white hover:underline transition-colors duration-200">Halloween Celebration Stories Inspiration</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-wishes-in-100-languages/" class="hover:text-white hover:underline transition-colors duration-200">Halloween Wishes In 100 Languages</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/haunted-houses-ghost-stories-and-spooky-experiences/" class="hover:text-white hover:underline transition-colors duration-200">Haunted Houses Ghost Stories And Spooky Experiences</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/home-yard-porch-and-party-decor/" class="hover:text-white hover:underline transition-colors duration-200">Home Yard Porch And Party Decor</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/kids-family-school-and-classroom-content/" class="hover:text-white hover:underline transition-colors duration-200">Kids Family School And Classroom Content</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/knowledge-base/" class="hover:text-white hover:underline transition-colors duration-200">Knowledge Base</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/Masks/" class="hover:text-white hover:underline transition-colors duration-200">Masks</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/movies-books-music-and-pop-culture/" class="hover:text-white hover:underline transition-colors duration-200">Movies Books Music And Pop Culture</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/party-games-music-and-entertainment/" class="hover:text-white hover:underline transition-colors duration-200">Party Games Music And Entertainment</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/party-ideas/" class="hover:text-white hover:underline transition-colors duration-200">Party Ideas</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/photos-wallpapers/" class="hover:text-white hover:underline transition-colors duration-200">Photos Wallpapers</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/Pumpkins/" class="hover:text-white hover:underline transition-colors duration-200">Pumpkins</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/pumpkins-jack-o-lanterns-and-carving/" class="hover:text-white hover:underline transition-colors duration-200">Pumpkins Jack O Lanterns And Carving</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/Toys/" class="hover:text-white hover:underline transition-colors duration-200">Toys</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/trick-or-treating-safety-and-neighborhood-guides/" class="hover:text-white hover:underline transition-colors duration-200">Trick Or Treating Safety And Neighborhood Guides</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/Wines/" class="hover:text-white hover:underline transition-colors duration-200">Wines</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/wishes/" class="hover:text-white hover:underline transition-colors duration-200">Wishes</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/articles/" class="hover:text-white hover:underline transition-colors duration-200">Articles</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/best/" class="hover:text-white hover:underline transition-colors duration-200">Best</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/Bikes/" class="hover:text-white hover:underline transition-colors duration-200">Bikes</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/cards/" class="hover:text-white hover:underline transition-colors duration-200">Cards</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/Costumes/" class="hover:text-white hover:underline transition-colors duration-200">Costumes</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/costumes-makeup-and-dress-up-ideas/" class="hover:text-white hover:underline transition-colors duration-200">Costumes Makeup And Dress Up Ideas</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/Decorations/" class="hover:text-white hover:underline transition-colors duration-200">Decorations</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/design/" class="hover:text-white hover:underline transition-colors duration-200">Design</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/food-candy-desserts-and-recipes/" class="hover:text-white hover:underline transition-colors duration-200">Food Candy Desserts And Recipes</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/foundation-history-origins-and-symbols/" class="hover:text-white hover:underline transition-colors duration-200">Foundation History Origins And Symbols</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/Gifts/" class="hover:text-white hover:underline transition-colors duration-200">Gifts</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/global-traditions-folklore-and-cultural-comparisons/" class="hover:text-white hover:underline transition-colors duration-200">Global Traditions Folklore And Cultural Comparisons</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/guide/" class="hover:text-white hover:underline transition-colors duration-200">Guide</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-2027-city-events-and-local-search/" class="hover:text-white hover:underline transition-colors duration-200">Halloween 2027 City Events And Local Search</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-celebration-stories-inspiration/" class="hover:text-white hover:underline transition-colors duration-200">Halloween Celebration Stories Inspiration</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-wishes-in-100-languages/" class="hover:text-white hover:underline transition-colors duration-200">Halloween Wishes In 100 Languages</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/haunted-houses-ghost-stories-and-spooky-experiences/" class="hover:text-white hover:underline transition-colors duration-200">Haunted Houses Ghost Stories And Spooky Experiences</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/home-yard-porch-and-party-decor/" class="hover:text-white hover:underline transition-colors duration-200">Home Yard Porch And Party Decor</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/kids-family-school-and-classroom-content/" class="hover:text-white hover:underline transition-colors duration-200">Kids Family School And Classroom Content</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/knowledge-base/" class="hover:text-white hover:underline transition-colors duration-200">Knowledge Base</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/Masks/" class="hover:text-white hover:underline transition-colors duration-200">Masks</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/movies-books-music-and-pop-culture/" class="hover:text-white hover:underline transition-colors duration-200">Movies Books Music And Pop Culture</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/party-games-music-and-entertainment/" class="hover:text-white hover:underline transition-colors duration-200">Party Games Music And Entertainment</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/party-ideas/" class="hover:text-white hover:underline transition-colors duration-200">Party Ideas</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/photos-wallpapers/" class="hover:text-white hover:underline transition-colors duration-200">Photos Wallpapers</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/Pumpkins/" class="hover:text-white hover:underline transition-colors duration-200">Pumpkins</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/pumpkins-jack-o-lanterns-and-carving/" class="hover:text-white hover:underline transition-colors duration-200">Pumpkins Jack O Lanterns And Carving</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/Toys/" class="hover:text-white hover:underline transition-colors duration-200">Toys</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/trick-or-treating-safety-and-neighborhood-guides/" class="hover:text-white hover:underline transition-colors duration-200">Trick Or Treating Safety And Neighborhood Guides</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/Wines/" class="hover:text-white hover:underline transition-colors duration-200">Wines</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/wishes/" class="hover:text-white hover:underline transition-colors duration-200">Wishes</a></li>
         </ul>
       </div>
 
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
         <ul class="space-y-2">
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/adult-halloween-murder-mystery-party.html" class="hover:text-white hover:underline transition-colors duration-200">Adult Halloween Murder Mystery Party</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/economics-of-halloween-retail.html" class="hover:text-white hover:underline transition-colors duration-200">Economics Of Halloween Retail</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/evolution-of-slasher-cinema.html" class="hover:text-white hover:underline transition-colors duration-200">Evolution Of Slasher Cinema</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/family-friendly-halloween-watchlist.html" class="hover:text-white hover:underline transition-colors duration-200">Family Friendly Halloween Watchlist</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/gallery.html" class="hover:text-white hover:underline transition-colors duration-200">Gallery</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloweeen.html" class="hover:text-white hover:underline transition-colors duration-200">Halloweeen</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-candy-wine-pairing-guide.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Candy Wine Pairing Guide</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-celebration.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Celebration</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-cocktails-mocktails-safe-dry-ice.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Cocktails Mocktails Safe Dry Ice</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-costume-suggestion.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Costume Suggestion</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-decoration.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Decoration</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-evolution.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Evolution</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-guide-2.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Guide 2</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-guide-info.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Guide Info</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-guide.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Guide</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-in-garage.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween In Garage</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-info.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Info</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-office-decoration.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Office Decoration</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-sfx-makeup-beginners.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Sfx Makeup Beginners</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-topics.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Topics</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/halloween-wishes.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Wishes</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/hallowwn-wishes-in-european-languages.html" class="hover:text-white hover:underline transition-colors duration-200">Hallowwn Wishes In European Languages</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/haunted-porch-budget-decor-ideas.html" class="hover:text-white hover:underline transition-colors duration-200">Haunted Porch Budget Decor Ideas</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/last-minute-halloween-costumes-closet.html" class="hover:text-white hover:underline transition-colors duration-200">Last Minute Halloween Costumes Closet</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/leftover-halloween-candy-dessert-hacks.html" class="hover:text-white hover:underline transition-colors duration-200">Leftover Halloween Candy Dessert Hacks</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/most-searched-items.html" class="hover:text-white hover:underline transition-colors duration-200">Most Searched Items</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/overview.html" class="hover:text-white hover:underline transition-colors duration-200">Overview</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/photo-gallery.html" class="hover:text-white hover:underline transition-colors duration-200">Photo Gallery</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/real-life-haunted-landmarks-history-legends.html" class="hover:text-white hover:underline transition-colors duration-200">Real Life Haunted Landmarks History Legends</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/safe-stress-free-pet-halloween-costumes.html" class="hover:text-white hover:underline transition-colors duration-200">Safe Stress Free Pet Halloween Costumes</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/samhain-connection-halloween-origins.html" class="hover:text-white hover:underline transition-colors duration-200">Samhain Connection Halloween Origins</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/savory-spooky-halloween-snacks.html" class="hover:text-white hover:underline transition-colors duration-200">Savory Spooky Halloween Snacks</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/science-of-scared-fear-horror.html" class="hover:text-white hover:underline transition-colors duration-200">Science Of Scared Fear Horror</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/spooky-holidays-around-the-world.html" class="hover:text-white hover:underline transition-colors duration-200">Spooky Holidays Around The World</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/stingy-jack-jack-o-lantern-legend.html" class="hover:text-white hover:underline transition-colors duration-200">Stingy Jack Jack O Lantern Legend</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/story-moral.html" class="hover:text-white hover:underline transition-colors duration-200">Story Moral</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/sustainable-eco-friendly-halloween.html" class="hover:text-white hover:underline transition-colors duration-200">Sustainable Eco Friendly Halloween</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/trick-or-treating-history-souling-guising.html" class="hover:text-white hover:underline transition-colors duration-200">Trick Or Treating History Souling Guising</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/trick-treat.html" class="hover:text-white hover:underline transition-colors duration-200">Trick Treat</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/wallpapers-halloween.html" class="hover:text-white hover:underline transition-colors duration-200">Wallpapers Halloween</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/wishes-trick-treat.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Trick Treat</a></li>
-          <li><a href="https://www.happy-new-year.org/festivals/halloween/witches-crows-black-cats-halloween-superstitions.html" class="hover:text-white hover:underline transition-colors duration-200">Witches Crows Black Cats Halloween Superstitions</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/adult-halloween-murder-mystery-party.html" class="hover:text-white hover:underline transition-colors duration-200">Adult Halloween Murder Mystery Party</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/economics-of-halloween-retail.html" class="hover:text-white hover:underline transition-colors duration-200">Economics Of Halloween Retail</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/evolution-of-slasher-cinema.html" class="hover:text-white hover:underline transition-colors duration-200">Evolution Of Slasher Cinema</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/family-friendly-halloween-watchlist.html" class="hover:text-white hover:underline transition-colors duration-200">Family Friendly Halloween Watchlist</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/gallery.html" class="hover:text-white hover:underline transition-colors duration-200">Gallery</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloweeen.html" class="hover:text-white hover:underline transition-colors duration-200">Halloweeen</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-candy-wine-pairing-guide.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Candy Wine Pairing Guide</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-celebration.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Celebration</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-cocktails-mocktails-safe-dry-ice.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Cocktails Mocktails Safe Dry Ice</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-costume-suggestion.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Costume Suggestion</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-decoration.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Decoration</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-evolution.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Evolution</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-guide-2.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Guide 2</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-guide-info.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Guide Info</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-guide.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Guide</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-in-garage.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween In Garage</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-info.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Info</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-office-decoration.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Office Decoration</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-sfx-makeup-beginners.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Sfx Makeup Beginners</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-topics.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Topics</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/halloween-wishes.html" class="hover:text-white hover:underline transition-colors duration-200">Halloween Wishes</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/hallowwn-wishes-in-european-languages.html" class="hover:text-white hover:underline transition-colors duration-200">Hallowwn Wishes In European Languages</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/haunted-porch-budget-decor-ideas.html" class="hover:text-white hover:underline transition-colors duration-200">Haunted Porch Budget Decor Ideas</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/last-minute-halloween-costumes-closet.html" class="hover:text-white hover:underline transition-colors duration-200">Last Minute Halloween Costumes Closet</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/leftover-halloween-candy-dessert-hacks.html" class="hover:text-white hover:underline transition-colors duration-200">Leftover Halloween Candy Dessert Hacks</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/most-searched-items.html" class="hover:text-white hover:underline transition-colors duration-200">Most Searched Items</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/overview.html" class="hover:text-white hover:underline transition-colors duration-200">Overview</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/photo-gallery.html" class="hover:text-white hover:underline transition-colors duration-200">Photo Gallery</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/real-life-haunted-landmarks-history-legends.html" class="hover:text-white hover:underline transition-colors duration-200">Real Life Haunted Landmarks History Legends</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/safe-stress-free-pet-halloween-costumes.html" class="hover:text-white hover:underline transition-colors duration-200">Safe Stress Free Pet Halloween Costumes</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/samhain-connection-halloween-origins.html" class="hover:text-white hover:underline transition-colors duration-200">Samhain Connection Halloween Origins</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/savory-spooky-halloween-snacks.html" class="hover:text-white hover:underline transition-colors duration-200">Savory Spooky Halloween Snacks</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/science-of-scared-fear-horror.html" class="hover:text-white hover:underline transition-colors duration-200">Science Of Scared Fear Horror</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/spooky-holidays-around-the-world.html" class="hover:text-white hover:underline transition-colors duration-200">Spooky Holidays Around The World</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/stingy-jack-jack-o-lantern-legend.html" class="hover:text-white hover:underline transition-colors duration-200">Stingy Jack Jack O Lantern Legend</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/story-moral.html" class="hover:text-white hover:underline transition-colors duration-200">Story Moral</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/sustainable-eco-friendly-halloween.html" class="hover:text-white hover:underline transition-colors duration-200">Sustainable Eco Friendly Halloween</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/trick-or-treating-history-souling-guising.html" class="hover:text-white hover:underline transition-colors duration-200">Trick Or Treating History Souling Guising</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/trick-treat.html" class="hover:text-white hover:underline transition-colors duration-200">Trick Treat</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/wallpapers-halloween.html" class="hover:text-white hover:underline transition-colors duration-200">Wallpapers Halloween</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/wishes-trick-treat.html" class="hover:text-white hover:underline transition-colors duration-200">Wishes Trick Treat</a></li>
+          <li><a href="https://www.dataknobs.com/festivals/halloween/witches-crows-black-cats-halloween-superstitions.html" class="hover:text-white hover:underline transition-colors duration-200">Witches Crows Black Cats Halloween Superstitions</a></li>
         </ul>
       </div>
 
@@ -134,7 +134,7 @@
     </div>
 
     <div class="mt-8 text-center text-sm text-gray-400">
-      <p class="text-sm text-gray-400">Thanks Giving Dinner and Celebration</p>
+      <p class="text-sm text-gray-400">Welcome 2027 with intention</p>
     </div>
 
     <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">

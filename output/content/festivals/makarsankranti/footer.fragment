@@ -42,6 +42,10 @@
       <div>
         <h5 class="text-lg font-semibold text-white mb-4">Folders</h5>
         <ul class="space-y-2">
+          <li><a href="https://www.happy-new-year.org/festivals/makarsankranti/cards/" class="hover:text-white hover:underline transition-colors duration-200">Cards</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/makarsankranti/essay/" class="hover:text-white hover:underline transition-colors duration-200">Essay</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/makarsankranti/harvest-festivals/" class="hover:text-white hover:underline transition-colors duration-200">Harvest Festivals</a></li>
+          <li><a href="https://www.happy-new-year.org/festivals/makarsankranti/hindu-festivals/" class="hover:text-white hover:underline transition-colors duration-200">Hindu Festivals</a></li>
           <li><a href="https://www.happy-new-year.org/festivals/makarsankranti/sankranti-stories/" class="hover:text-white hover:underline transition-colors duration-200">Sankranti Stories</a></li>
           <li><a href="https://www.happy-new-year.org/festivals/makarsankranti/wishes/" class="hover:text-white hover:underline transition-colors duration-200">Wishes</a></li>
         </ul>

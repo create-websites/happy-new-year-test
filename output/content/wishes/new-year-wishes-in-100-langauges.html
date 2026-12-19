@@ -1,81 +1,288 @@
 <!DOCTYPE html>
-<html lang="en"><head>
+<html class="scroll-smooth" lang="en"><head>
   <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <title>Happy New Year in 100 Languages (A–Z)   2027</title>
-  <meta content="Say Happy New Year 2027 in 100+ languages. Browse an A–Z grid of greetings with working links for each language." name="description"/>
-  <link href="https://www.happy-new-year.org/wishes/new-year-wishes-in-100-langauges.html" rel="canonical"/>
-  <meta content="Happy New Year 2027, 100 languages, multilingual greetings, new year wishes, translations" name="keywords"/>
-  <meta content="Happy New Year in 100 Languages   2027" property="og:title"/>
-  <meta content="Browse an A–Z grid of ‘Happy New Year’ in 100+ languages with links to learn and share." property="og:description"/>
-  <meta content="website" property="og:type"/>
-  <meta content="https://example.com/og-newyear-100langs.jpg" property="og:image"/>
-  <meta content="https://example.com/hny-100-languages" property="og:url"/>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": "Happy New Year in 100 Languages",
-    "description": "A–Z list of ‘Happy New Year’ in 100+ languages with links.",
-    "about": "New Year greetings around the world",
-    "inLanguage": "en",
-    "creator": {"@type": "Person", "name": "Happy New Year 2027"}
-  }
-  </script>
-  <style>
-    :root{--blue:#0a4da6;--sky:#0bb2ff;--bg:#ffffff;--card:#f7fbff;--ink:#111;--muted:#4b5563}
-    *{box-sizing:border-box}
-    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,Helvetica,sans-serif;background:linear-gradient(135deg,#041a3a,#0a4da6 30%,#0bb2ff 100%) fixed;}
-    header{padding:56px 16px;text-align:center;color:#fff;background:rgba(0,20,60,.88);box-shadow:0 6px 24px rgba(0,0,0,.25)}
-    header h1{margin:0 0 8px;font-size:clamp(28px,4vw,44px);letter-spacing:.3px;color:#78d2ff;text-shadow:0 0 14px rgba(11,178,255,.45)}
-    header p{margin:0;color:#cfeaff;font-size:clamp(14px,2.1vw,18px)}
-    .toolbar{display:flex;gap:12px;justify-content:center;align-items:center;margin:20px 0}
-    .search{width:min(720px,92vw);display:flex;border:2px solid var(--sky);border-radius:999px;overflow:hidden;background:#fff}
-    .search input{flex:1;border:0;padding:14px 16px;font-size:16px;outline:none}
-    .search button{border:0;padding:0 16px;background:var(--sky);color:#001a3a;font-weight:700;cursor:pointer}
-    main{max-width:1200px;margin:18px auto 42px;background:var(--bg);border-radius:16px;box-shadow:0 10px 32px rgba(0,0,0,.12)}
-    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;padding:22px}
-    .card{background:var(--card);border:1px solid #e6eef8;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px;transition:.25s box-shadow,.25s transform}
-    .card:hover{transform:translateY(-4px);box-shadow:0 12px 22px rgba(0,0,0,.12)}
-    .name{font-weight:700;color:var(--blue);text-decoration:none}
-    .name:hover{text-decoration:underline}
-    .greet{color:var(--ink);font-size:14.5px}
-    .muted{color:var(--muted);font-size:13px}
-    footer{color:#e6f3ff;text-align:center;padding:28px 16px;background:rgba(0,20,60,.9)}
-    .pill{display:inline-block;background:#e7f6ff;border:1px solid #cfeaff;color:#084b99;border-radius:999px;padding:4px 10px;font-size:12px}
-  </style>
-<!-- Google tag (gtag.js) --><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JJ6LGZB34T"></script><script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>New Year Wishes in 100 Languages</title>
+  <meta content="new-year-wishes-in-100-langauges" name="description"/>
+  <meta content="index, follow" name="robots"/>
 
-  gtag('config', 'G-JJ6LGZB34T');
-</script><script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9804321536688475"></script><link href="https://storage.googleapis.com/css-designs/purple/kreatewebsites.production.css" rel="stylesheet"/><script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+
+  <style>
+    body {
+      font-family: 'Vollkorn', serif;
+      background-color: #fff1f2;
+      color: #292524;
+      background-image:
+        linear-gradient(rgba(255,241,242,.86), rgba(255,241,242,.86)),
+        url('https://storage.googleapis.com/kreatewebsite/banner_all/Happy-New-Year-Photos.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    h1, h2, h3 { font-weight: 700; }
+
+    .nav-link { color:#57534e; transition:color .2s; }
+    .nav-link:hover, .nav-link.active { color:#9f1239; }
+
+    .hero-shell,
+    .gallery-item,
+    .article-card {
+      background: rgba(255,255,255,.78);
+      border: 1px solid #ffe4e6;
+      border-radius: 1rem;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 8px 24px rgba(136,19,55,.08);
+    }
+
+    .hero-shell {
+      border-radius: 1.25rem;
+      box-shadow: 0 10px 30px rgba(136,19,55,.08);
+    }
+
+    .tag-sentence {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: .55rem 1rem;
+      border-radius: 999px;
+      border: 1px solid #fecdd3;
+      background: rgba(255,255,255,.75);
+      color: #9f1239;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .hero-desc { white-space: pre-line; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      transition: all .3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-3px);
+      border-color: #fda4af;
+      box-shadow: 0 14px 30px rgba(136,19,55,.13);
+      background: rgba(255,255,255,.92);
+    }
+
+    .gallery-item a { display:block; }
+
+    .gallery-item img {
+      width:100%;
+      height:auto;
+      display:block;
+      background:#fff;
+    }
+
+    .caption {
+      padding: 1rem 1.25rem 1.2rem;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #881337;
+      line-height: 1.5;
+    }
+
+    .article-wrap { margin-top:3rem; }
+
+    .article-card { padding:1.75rem; }
+
+    .article-content {
+      color:#44403c;
+      font-size:1.05rem;
+      line-height:1.85;
+      overflow-wrap:anywhere;
+    }
+
+    .article-content h2 {
+      color:#881337;
+      font-size:2rem;
+      line-height:1.2;
+      margin-top:1.6em;
+      margin-bottom:.7em;
+    }
+
+    .article-content h3 {
+      color:#9f1239;
+      font-size:1.5rem;
+      line-height:1.25;
+      margin-top:1.5em;
+      margin-bottom:.6em;
+    }
+
+    .article-content h4 {
+      color:#9f1239;
+      font-size:1.2rem;
+      margin-top:1.4em;
+      margin-bottom:.5em;
+    }
+
+    .article-content p,
+    .article-content ul,
+    .article-content ol,
+    .article-content table,
+    .article-content blockquote {
+      margin-top:1em;
+      margin-bottom:1em;
+    }
+
+    .article-content ul,
+    .article-content ol { padding-left:1.4rem; }
+
+    .article-content a {
+      color:#be123c;
+      text-decoration:underline;
+      text-underline-offset:2px;
+    }
+
+    .article-content blockquote {
+      border-left:4px solid #fb7185;
+      background:rgba(255,241,242,.92);
+      padding:1rem 1.2rem;
+      border-radius:.75rem;
+      color:#7f1d1d;
+    }
+
+    .article-content table {
+      width:100%;
+      border-collapse:collapse;
+      background:rgba(255,255,255,.7);
+    }
+
+    .article-content th,
+    .article-content td {
+      border:1px solid #fecdd3;
+      padding:.75rem;
+      text-align:left;
+      vertical-align:top;
+    }
+
+    .article-content th {
+      background:#fff1f2;
+      color:#881337;
+    }
+
+    @media (min-width:900px) {
+      .gallery-grid { grid-template-columns:1fr 1fr; }
+    }
+  </style>
+<link href="https://storage.googleapis.com/css-designs/purple/kreatewebsites.production.css" rel="stylesheet"/><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JJ6LGZB34T"></script><script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-7P1WS6BM5K');
-</script></head>
-<body>
-  <header>
-    <h1>🌍 Happy New Year 2027   in 100+ Languages</h1>
-    <p>Alphabetical A–Z card grid with working links. Type to filter and find any language fast.</p>
-    <div class="toolbar">
-      <div class="search">
-        <input id="q" oninput="render()" placeholder="Search by language or greeting… (e.g., Hindi, ‘Bonne Année’)" type="search"/>
-        <button onclick="document.getElementById('q').value=''; render();">Clear</button>
+</script><script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9804321536688475"></script></head>
+
+<body class="antialiased min-h-screen flex flex-col overflow-x-hidden text-stone-800">
+
+  <nav class="w-full bg-white/80 backdrop-blur-sm sticky top-0 z-50 border-b border-rose-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex-shrink-0 flex items-center gap-3">
+          <span class="text-2xl text-rose-600">✨</span>
+          <a class="text-xl font-bold tracking-wide uppercase text-rose-900" href="/">Happy New Year</a>
+        </div>
+
+        <div class="hidden md:block">
+          <div class="ml-10 flex items-baseline space-x-8">
+            <a class="nav-link px-3 py-2 rounded-md text-base font-semibold" href="/">Home</a>
+            <a class="nav-link px-3 py-2 rounded-md text-base font-semibold" href="#slides">Slides</a>
+            <a class="nav-link px-3 py-2 rounded-md text-base font-semibold" href="#article">Article</a>
+            <a class="nav-link px-3 py-2 rounded-md text-base font-semibold" href="/search/">Search</a>
+          </div>
+        </div>
+
+        <div class="md:hidden">
+          <button aria-label="Toggle menu" class="text-stone-600 hover:text-rose-800" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+            <i class="fa-solid fa-bars text-2xl"></i>
+          </button>
+        </div>
       </div>
-      <span class="pill" id="countPill">0 shown</span>
+    </div>
+
+    <div class="hidden md:hidden border-t border-rose-100 bg-white/95" id="mobile-menu">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+        <a class="block px-3 py-2 text-stone-600 hover:text-rose-800" href="/">Home</a>
+        <a class="block px-3 py-2 text-stone-600 hover:text-rose-800" href="#slides">Slides</a>
+        <a class="block px-3 py-2 text-stone-600 hover:text-rose-800" href="#article">Article</a>
+        <a class="block px-3 py-2 text-stone-600 hover:text-rose-800" href="/search/">Search</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="relative pt-20 pb-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="hero-shell px-6 py-10 md:px-10 md:py-12">
+        <div class="inline-block px-4 py-1 rounded-full border border-rose-200 bg-white/70 text-rose-800 text-xs font-bold tracking-[0.2em] uppercase mb-6 backdrop-blur-sm">
+          Celebration Guide
+        </div>
+
+        <h1 class="text-4xl md:text-6xl font-bold text-rose-900 mb-5 tracking-tight drop-shadow-sm">
+          New Year Wishes in 100 Languages
+        </h1>
+
+        
+
+        <div class="hero-desc mt-6 max-w-3xl mx-auto text-lg md:text-xl text-stone-700 leading-relaxed font-medium">
+          new-year-wishes-in-100-langauges
+        </div>
+      </div>
     </div>
   </header>
 
-  <main>
-    <div aria-live="polite" class="grid" id="grid"></div>
+  <main class="flex-grow">
+    <section class="py-12 md:py-16" id="slides">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <div class="inline-block px-3 py-1 rounded-full bg-rose-100 text-rose-700 text-xs font-bold uppercase tracking-[0.18em] mb-4">
+            Visual Guide
+          </div>
+          <h2 class="text-3xl md:text-4xl font-bold text-rose-900 mb-4">Browse the Slides</h2>
+          <p class="text-stone-700 max-w-2xl mx-auto text-lg font-medium">
+            Browse the visual story below. Select any image to open the full-size version.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          
+        </div>
+
+        
+      </div>
+    </section>
   </main>
 
-  <footer class="bg-gray-800 text-gray-300">
-<div class="container mx-auto px-6 py-12 lg:px-8">
-<div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+  <footer aria-label="Site information" class="dk-site-end">
+<style>
+.dk-site-end{background:radial-gradient(ellipse at 95% 0%,#432566,transparent 54%),#110e2d;color:#edf2fa;padding:clamp(24px,5vw,68px) 6%;font:400 15px/1.6 system-ui,sans-serif;text-align:left}
+.dk-site-end .dk-wrap{max-width:1240px;margin:auto}
+.dk-site-end .dk-word{font:700 clamp(1.8rem,4vw,3rem)/1.18 Georgia,serif;margin:8px 0}
+.dk-site-end .dk-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:32px;padding:32px 0;margin:28px 0 18px;border-block:1px solid #ffffff40}
+.dk-site-end h5,.dk-site-end .dk-label{color:#ffdc88;font:700 14px/1.5 system-ui;letter-spacing:.04em;margin:0 0 12px}
+.dk-site-end ul{list-style:none;margin:0;padding:0}
+.dk-site-end li{margin:7px 0;overflow-wrap:anywhere}
+.dk-site-end a{color:inherit;text-decoration:none}
+.dk-site-end a:hover,.dk-site-end a:focus-visible{color:#ffdc88;text-decoration:underline;text-underline-offset:4px}
+.dk-site-end p{margin:0;color:#cdd8ea}
+.dk-site-end .dk-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+.dk-site-end .dk-meta a{margin-inline-end:12px}
+</style>
+<div class="dk-wrap">
+<div class="dk-label">✦   AROUND THE WORLD   ✦</div>
+<div class="dk-word"><a href="https://www.happy-new-year.org/">Happy New Year</a></div>
+<p class="text-sm text-gray-400">New Year Festivals, events, wishes, horoscope</p>
+<nav aria-label="Footer links" class="dk-nav">
 <div>
 <h5 class="text-lg font-semibold text-white mb-4">Happy New Year Wishes</h5>
 <ul class="space-y-2">
@@ -108,6 +315,43 @@ gtag('config', 'G-7P1WS6BM5K');
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/japanese-new-year/">Japanese New Year</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/hindu-festivals-2026.html">Hindu Festival Calendar 2026</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/pitru-paksha-2026.html">Pitu Paksha 2026</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-lg font-semibold text-white mb-4">2026 News &amp; Trends t</h5>
+<ul class="space-y-2">
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-news.html">2026 News</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-festival-holidays-world.html">2026 Festival Dates</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-festival-holidays-all-countries.html">Countries Festival</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-festival-countdown.html">Countdown of Festival</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-shraddh-dates.html">2026 Shradh Dates</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-digital-outlook-trends-forecast.html">2026-digital-outlook-trends-forecast</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-festival-countdown.html">2026-festival-countdown</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026_dashboard.html">2026_dashboard</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/new_year_2026_page.html">New_year_2026_page</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/send-christmas-wishes.html">Send-christmas-wishes</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/send-sankranti-wishes-in-multiple-languages.html">Send-sankranti-wishes-in-multiple-languages</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/thanksgiving/">Thanks Giving Gratitude</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/christmas/">Christmas</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/valentineday/">Love Festival</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/mothers-day/">Mothers Day</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/fathers-day/">Fathers Day</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/halloween/">Halloween Horror</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/index-oct.html">Thanks Giving Main Page</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-lg font-semibold text-white mb-4">Contact Us</h5>
+<ul class="space-y-2">
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="mailto:contact@happy-new-year.org">contact@happy-new-year.org</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="tel:+14253411222">+1 (425) 341-1222</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-lg font-semibold text-white mb-4">Footer Links</h5>
+<ul class="space-y-2">
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/privacypolicy,html">Privacy Policy</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/sitemap.html">Sitemap</a></li>
 </ul>
 </div>
 <div>
@@ -165,6 +409,7 @@ gtag('config', 'G-7P1WS6BM5K');
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/41-korean-new-year-2027-wishes.html">41 Korean New Year 2027 Wishes</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/42-vietnamese-new-year-2027-wishes.html">42 Vietnamese New Year 2027 Wishes</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/christmas-wishes-by-audience.html">Christmas Wishes By Audience</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/different-languages.html">Different Languages</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/grand-children.html">Grand Children</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/grand-parents.html">Grand Parents</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/happy-new-year-2026-wishes-in-100-langauges-2.html">Happy New Year 2026 Wishes In 100 Langauges 2</a></li>
@@ -177,9 +422,6 @@ gtag('config', 'G-7P1WS6BM5K');
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/new-year-wishes-cards.html">New Year Wishes Cards</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/new-year-wishes-in-100-langauges-2.html">New Year Wishes In 100 Langauges 2</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/new-year-wishes-in-100-langauges.html">New Year Wishes In 100 Langauges</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/newyear-history-celebration.html">Newyear History Celebration</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/newyear-history.html">Newyear History</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/newyear-info.html">Newyear Info</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/parents.html">Parents</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/quotes.html">Quotes</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/son.html">Son</a></li>
@@ -189,151 +431,11 @@ gtag('config', 'G-7P1WS6BM5K');
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/wishes-relatives.html">Wishes Relatives</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/wishes/wishes-spouse.html">Wishes Spouse</a></li>
 </ul>
-</div>
-<div>
-<h5 class="text-lg font-semibold text-white mb-4">Footer Links</h5>
-<ul class="space-y-2">
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/privacypolicy,html">Privacy Policy</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/sitemap.html">Sitemap</a></li>
-</ul>
-</div>
-</div>
-<div class="mt-8 text-center text-sm text-gray-400">
-<p class="text-sm text-gray-400">Welcome 2027 with intention</p>
-</div>
-<div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">
-<p class="text-sm text-gray-400">© 2026 Happy New Year. All rights reserved.</p>
-<div class="flex space-x-4 mt-4 sm:mt-0"><a class="text-gray-400 hover:text-white transition-colors duration-200" href="https://www.happy-new-year.org/wishes/facebook.html">Facebook</a> <a class="text-gray-400 hover:text-white transition-colors duration-200" href="https://www.happy-new-year.org/wishes/linkedin.html">Linkedin</a></div>
-</div>
+</div></nav>
+<div class="dk-meta"><p class="text-sm text-gray-400">© 2026 Happy New Year. All rights reserved.</p><div><div class="flex space-x-4 mt-4 sm:mt-0"><a class="text-gray-400 hover:text-white transition-colors duration-200" href="https://www.happy-new-year.org/wishes/facebook.html">Facebook</a> <a class="text-gray-400 hover:text-white transition-colors duration-200" href="https://www.happy-new-year.org/wishes/linkedin.html">Linkedin</a></div></div></div>
 </div>
 </footer>
 
-  <script>
-    // Data assembled from the user's provided source; links preserved where present
-    // name, greeting, href (optional)
-    const items = [
-      {name:'Afgahani', href:'https://www.happy-new-year.org/in/afgahani.html'},
-      {name:'Afrikaans', href:'https://www.happy-new-year.org/in/afrikaans.html', greeting:'Gelukkige Nuwe Jaar'},
-      {name:'Albanian', href:'https://www.happy-new-year.org/in/albanian.html', greeting:'Gëzuar Vitin e Ri'},
-      {name:'Arabic', href:'https://www.happy-new-year.org/in/arabic.html', greeting:'سنة جديدة سعيدة (Sana Jadida Saida)'},
-      {name:'Armenian', href:'https://www.happy-new-year.org/in/armenian.html', greeting:'Շնորհավոր Նոր Տարի (Shnorhavor Nor Tari)'},
-      {name:'Assyrian', href:'https://www.happy-new-year.org/in/assyrian.html', greeting:'Sheta Brikhta'},
-      {name:'Azeri', href:'https://www.happy-new-year.org/in/azeri.html', greeting:'Yeni İlınız Mübarək'},
-      {name:'Bambara', href:'https://www.happy-new-year.org/in/bambara.html'},
-      {name:'Basaa', href:'https://www.happy-new-year.org/in/basaa.html'},
-      {name:'Basque', href:'https://www.happy-new-year.org/in/basque.html', greeting:'Urte Berri On'},
-      {name:'Bengali', href:'https://www.happy-new-year.org/in/bengali.html', greeting:'শুভ নববর্ষ (Shubho Noboborsho)'},
-      {name:'Bulgarian', href:'https://www.happy-new-year.org/in/bulgarian.html', greeting:'Честита Нова Година (Chestita Nova Godina)'},
-      {name:'Catalan', href:'https://www.happy-new-year.org/in/catalan.html'},
-      {name:'Chinese (Mandarin)', href:'https://www.happy-new-year.org/in/chinese.html', greeting:'新年快乐 (Xīnnián Kuàilè)'},
-      {name:'Chinese (Traditional)', href:'https://www.happy-new-year.org/in/chinese_t.html'},
-      {name:'Chinese (Simplified)', href:'https://www.happy-new-year.org/in/chinese_s.html'},
-      {name:'Corsican', href:'https://www.happy-new-year.org/in/corsican-language.html'},
-      {name:'Croatian', href:'https://www.happy-new-year.org/in/croatian.html', greeting:'Sretna Nova Godina'},
-      {name:'Czech', href:'https://www.happy-new-year.org/in/czech.html', greeting:'Šťastný Nový Rok'},
-      {name:'Danish', href:'https://www.happy-new-year.org/in/danish.html', greeting:'Godt Nytår'},
-      {name:'Dhivehi', href:'https://www.happy-new-year.org/in/dhivehi.html'},
-      {name:'Dutch', href:'https://www.happy-new-year.org/in/dutch.html', greeting:'Gelukkig Nieuwjaar'},
-      {name:'Eskimo', href:'https://www.happy-new-year.org/in/eskimo.html'},
-      {name:'Esperanto', href:'https://www.happy-new-year.org/in/esperanto.html', greeting:'Feliĉan Novjaron'},
-      {name:'Estonian', href:'https://www.happy-new-year.org/in/estonian.html', greeting:'Head Uut Aastat'},
-      {name:'Ethiopian (Amharic)', href:'https://www.happy-new-year.org/in/ethiopian.html', greeting:'መልካም አዲስ ዓመት (Melkam Addis Amet)'},
-      {name:'Finnish', href:'https://www.happy-new-year.org/in/finnish.html', greeting:'Hyvää Uutta Vuotta'},
-      {name:'French', href:'https://www.happy-new-year.org/in/french.html', greeting:'Bonne Année'},
-      {name:'Gaelic (Irish)', href:'https://www.happy-new-year.org/in/gaelic.html', greeting:'Athbhliain faoi mhaise duit'},
-      {name:'German', href:'https://www.happy-new-year.org/in/german.html', greeting:'Frohes Neues Jahr'},
-      {name:'Greek', href:'https://www.happy-new-year.org/in/greek.html', greeting:'Καλή Χρονιά (Kalí Chroniá)'},
-      {name:'Gujarati', href:'https://www.happy-new-year.org/in/gujarati.html', greeting:'નવું વર્ષ મુબਾਰક (Navu Varsh Mubarak)'},
-      {name:'Hawaiian', href:'https://www.happy-new-year.org/in/hawaiian.html', greeting:'Hauʻoli Makahiki Hou'},
-      {name:'Hebrew', href:'https://www.happy-new-year.org/in/hebrew.html', greeting:'שנה טובה (Shana Tova)'},
-      {name:'Hindi', href:'https://www.happy-new-year.org/in/hindi.html', greeting:'नव वर्ष की शुभकामनाएँ (Naya Saal Mubarak Ho)'},
-      {name:'Hong Kong (Cantonese)', href:'https://www.happy-new-year.org/in/chinese.html', greeting:'新年快樂 (San Nin Fai Lok)'},
-      {name:'Hungarian', href:'https://www.happy-new-year.org/in/hungarian.html', greeting:'Boldog Új Évet'},
-      {name:'Indonesian', href:'https://www.happy-new-year.org/in/indonesian.html', greeting:'Selamat Tahun Baru'},
-      {name:'Iranian (Farsi)', href:'https://www.happy-new-year.org/in/persian.html', greeting:'سال نو مبارک (Sale No Mobarak)'},
-      {name:'Iraqi (Arabic)', href:'https://www.happy-new-year.org/in/arabic.html', greeting:'سنة جديدة سعيدة (Sana Jadida Saida)'},
-      {name:'Irish', href:'https://www.happy-new-year.org/in/irish.html', greeting:'Athbhliain faoi mhaise duit'},
-      {name:'Italian', href:'https://www.happy-new-year.org/in/italian.html', greeting:'Felice Anno Nuovo'},
-      {name:'Japanese', href:'https://www.happy-new-year.org/in/japanese.html', greeting:'明けましておめでとうございます (Akemashite Omedetou Gozaimasu)'},
-      {name:'Kabyle', href:'https://www.happy-new-year.org/in/kabyle.html', greeting:'Asegwas Amegaz'},
-      {name:'Kannada', href:'https://www.happy-new-year.org/in/kannada.html', greeting:'ಹೊಸ ವರ್ಷದ ಶುಭಾಶಯಗಳು'},
-      {name:'Khmer (Cambodian)', href:'https://www.happy-new-year.org/in/cambodian-khmer.html', greeting:'សួស្តីឆ្នាំថ្មី (Soursdey Chhnam Thmei)'},
-      {name:'Kisii', href:'https://www.happy-new-year.org/in/kisii.html', greeting:'Somwaka Omoyia Omuya'},
-      {name:'Korean', href:'https://www.happy-new-year.org/in/korean.html', greeting:'새해 복 많이 받으세요 (Saehae Bok Mani Badeuseyo)'},
-      {name:'Kurdish', href:'https://www.happy-new-year.org/in/kurdish.html', greeting:'Sersala we pîroz be'},
-      {name:'Laotian', href:'https://www.happy-new-year.org/in/laotian.html', greeting:'ສະບາຍດີປີໃໝ່ (Sabaidee Pi Mai)'},
-      {name:'Lithuanian', href:'https://www.happy-new-year.org/in/lithuanian.html', greeting:'Laimingų Naujųjų Metų'},
-      {name:'Macedonian', href:'https://www.happy-new-year.org/in/macedonian.html', greeting:'Среќна Нова Година (Srekjna Nova Godina)'},
-      {name:'Malay', href:'https://www.happy-new-year.org/in/malay.html', greeting:'Selamat Tahun Baru'},
-      {name:'Malayalam', href:'https://www.happy-new-year.org/in/malayalam.html', greeting:'പുതുവത്സരാശംസകൾ'},
-      {name:'Maltese', href:'https://www.happy-new-year.org/in/maltese.html'},
-      {name:'Marathi', href:'https://www.happy-new-year.org/in/marathi.html', greeting:'नवीन वर्षाच्या हार्दिक शुभेच्छा'},
-      {name:'Nepali', href:'https://www.happy-new-year.org/in/nepali.html', greeting:'नयाँ वर्षको शुभकामना'},
-      {name:'Norwegian', href:'https://www.happy-new-year.org/in/norwegian.html', greeting:'Godt Nyttår'},
-      {name:'Papua New Guinea (Tok Pisin)', href:'https://www.happy-new-year.org/in/papua-new-guinea.html'},
-      {name:'Pashto', href:'https://www.happy-new-year.org/in/pashto.html', greeting:'نوی کال مو مبارک شه'},
-      {name:'Persian', href:'https://www.happy-new-year.org/in/persian.html', greeting:'سال نو مبارک (Sale No Mobarak)'},
-      {name:'Filipino (Tagalog)', href:'https://www.happy-new-year.org/in/filipino.html', greeting:'Manigong Bagong Taon'},
-      {name:'Polish', href:'https://www.happy-new-year.org/in/polish.html', greeting:'Szczęśliwego Nowego Roku'},
-      {name:'Portuguese', href:'https://www.happy-new-year.org/in/portuguese.html', greeting:'Feliz Ano Novo'},
-      {name:'Punjabi', href:'https://www.happy-new-year.org/in/punjabi.html', greeting:'ਨਵਾਂ ਸਾਲ ਮੁਬਾਰਕ (Nava Saal Mubarak)'},
-      {name:'Romanian', href:'https://www.happy-new-year.org/in/romanian.html', greeting:'La Mulți Ani'},
-      {name:'Russian', href:'https://www.happy-new-year.org/in/russian.html', greeting:'С Новым годом (S Novym Godom)'},
-      {name:'Samoan', href:'https://www.happy-new-year.org/in/samoan.html', greeting:'Manuia le Tausaga Fou'},
-      {name:'Serbo-Croatian', href:'https://www.happy-new-year.org/in/serbo-croatian.html'},
-      {name:'Sindhi', href:'https://www.happy-new-year.org/in/sindhi.html'},
-      {name:'Sinhala (Singhalese)', href:'https://www.happy-new-year.org/in/sinhala.html', greeting:'සුභ නව වසරක් වේවා (Subha Nawa Wasarak Weva)'},
-      {name:'Siraiki', href:'https://www.happy-new-year.org/in/siraiki.html'},
-      {name:'Slovak', href:'https://www.happy-new-year.org/in/slovak.html', greeting:'Šťastný Nový Rok'},
-      {name:'Slovenian', href:'https://www.happy-new-year.org/in/slovenian.html', greeting:'Srečno Novo Leto'},
-      {name:'Somali', href:'https://www.happy-new-year.org/in/somali.html', greeting:'Sanad Cusub oo Wanaagsan'},
-      {name:'Spanish', href:'https://www.happy-new-year.org/in/spanish.html', greeting:'Feliz Año Nuevo'},
-      {name:'Swahili', href:'https://www.happy-new-year.org/in/swahili.html', greeting:'Heri ya Mwaka Mpya'},
-      {name:'Swedish', href:'https://www.happy-new-year.org/in/swedish.html', greeting:'Gott Nytt År'},
-      {name:'Sudanese', href:'https://www.happy-new-year.org/in/sudanese.html'},
-      {name:'Tamil', href:'https://www.happy-new-year.org/in/tamil.html', greeting:'இனிய புத்தாண்டு நல்வாழ்த்துகள்'},
-      {name:'Telugu', href:'https://www.happy-new-year.org/in/telugu.html', greeting:'నూతన సంవత్సర శుభాకాంక్షలు'},
-      {name:'Thai', href:'https://www.happy-new-year.org/in/thai.html', greeting:'สวัสดีปีใหม่ (Sawasdee Pee Mai)'},
-      {name:'Turkish', href:'https://www.happy-new-year.org/in/turkish.html', greeting:'Mutlu Yıllar'},
-      {name:'Ukrainian', href:'https://www.happy-new-year.org/in/ukrainian.html', greeting:'З Новим роком (Z Novym rokom)'},
-      {name:'Urdu', href:'https://www.happy-new-year.org/in/urdu.html', greeting:'نیا سال مبارک'},
-      {name:'Uzbek', href:'https://www.happy-new-year.org/in/uzbek.html', greeting:'Yangi Yilingiz Bilan'},
-      {name:'Vietnamese', href:'https://www.happy-new-year.org/in/vietnamese.html', greeting:'Chúc Mừng Năm Mới'},
-      {name:'Welsh (Cymraeg)', href:'https://www.happy-new-year.org/in/welsh.html', greeting:'Blwyddyn Newydd Dda'},
-      {name:'Zulu', href:'https://www.happy-new-year.org/in/zulu.html', greeting:'Unyaka Omusha Ojabulisayo'}
-    ];
 
-    function alpha(a,b){return a.name.localeCompare(b.name,'en',{sensitivity:'base'})}
-
-    function render(){
-      const q = (document.getElementById('q').value||'').trim().toLowerCase();
-      const grid = document.getElementById('grid');
-      grid.innerHTML = '';
-      const list = items.slice().sort(alpha).filter(it=>{
-        if(!q) return true;
-        return (it.name||'').toLowerCase().includes(q) || (it.greeting||'').toLowerCase().includes(q);
-      });
-      document.getElementById('countPill').textContent = `${list.length} shown`;
-      for(const it of list){
-        const card = document.createElement('div');
-        card.className='card';
-        const title = document.createElement(it.href?'a':'div');
-        if(it.href){ title.href = it.href; title.target='_blank'; title.rel='noopener noreferrer'; }
-        title.className='name';
-        title.textContent = it.name;
-        const p = document.createElement('div');
-        p.className='greet';
-        p.textContent = it.greeting || ' ';
-        card.appendChild(title);
-        card.appendChild(p);
-        if(!it.greeting){
-          const m=document.createElement('div');m.className='muted';m.textContent='(Visit link for greeting)';card.appendChild(m);
-        }
-        grid.appendChild(card);
-      }
-    }
-
-    render();
-  </script>
 
 </body></html>

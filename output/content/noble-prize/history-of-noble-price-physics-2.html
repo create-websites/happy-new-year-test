@@ -1,271 +1,272 @@
 <!DOCTYPE html>
-<html class="scroll-smooth" lang="en"><head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>history-of-noble-price-physics</title>
-  <meta content="history-of-noble-price-physics description" name="description"/>
-  <meta content="index, follow" name="robots"/>
+<html lang="en"><head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>The Century of Discovery: Nobel Prize in Physics History</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .header-gradient {
+            background-image: linear-gradient(90deg, #1e40af, #075985);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .section-header {
+            border-bottom: 2px solid #e5e7eb; /* Light gray border */
+        }
+        .table-header {
+            background-color: #e0f2f1; /* Light cyan background for tables */
+        }
+    </style>
+<!-- Google tag (gtag.js) --><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JJ6LGZB34T"></script><script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
-  <link href="https://fonts.googleapis.com" rel="preconnect"/>
-  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-  <link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
-
-  <style>
-    body {
-      font-family: 'Vollkorn', serif;
-      background-color: #fff1f2;
-      color: #292524;
-      background-image:
-        linear-gradient(rgba(255,241,242,.86), rgba(255,241,242,.86)),
-        url('https://storage.googleapis.com/kreatewebsite/banner_all/Happy-New-Year-Photos.jpg');
-      background-size: cover;
-      background-position: center;
-      background-attachment: fixed;
-    }
-
-    h1, h2, h3 { font-weight: 700; }
-
-    .nav-link { color:#57534e; transition:color .2s; }
-    .nav-link:hover, .nav-link.active { color:#9f1239; }
-
-    .hero-shell,
-    .gallery-item,
-    .article-card {
-      background: rgba(255,255,255,.78);
-      border: 1px solid #ffe4e6;
-      border-radius: 1rem;
-      backdrop-filter: blur(8px);
-      box-shadow: 0 8px 24px rgba(136,19,55,.08);
-    }
-
-    .hero-shell {
-      border-radius: 1.25rem;
-      box-shadow: 0 10px 30px rgba(136,19,55,.08);
-    }
-
-    .tag-sentence {
-      display: inline-block;
-      margin-top: 1rem;
-      padding: .55rem 1rem;
-      border-radius: 999px;
-      border: 1px solid #fecdd3;
-      background: rgba(255,255,255,.75);
-      color: #9f1239;
-      font-size: 1rem;
-      font-weight: 700;
-    }
-
-    .hero-desc { white-space: pre-line; }
-
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.5rem;
-    }
-
-    .gallery-item {
-      overflow: hidden;
-      transition: all .3s ease;
-    }
-
-    .gallery-item:hover {
-      transform: translateY(-3px);
-      border-color: #fda4af;
-      box-shadow: 0 14px 30px rgba(136,19,55,.13);
-      background: rgba(255,255,255,.92);
-    }
-
-    .gallery-item a { display:block; }
-
-    .gallery-item img {
-      width:100%;
-      height:auto;
-      display:block;
-      background:#fff;
-    }
-
-    .caption {
-      padding: 1rem 1.25rem 1.2rem;
-      font-size: 1rem;
-      font-weight: 700;
-      color: #881337;
-      line-height: 1.5;
-    }
-
-    .article-wrap { margin-top:3rem; }
-
-    .article-card { padding:1.75rem; }
-
-    .article-content {
-      color:#44403c;
-      font-size:1.05rem;
-      line-height:1.85;
-      overflow-wrap:anywhere;
-    }
-
-    .article-content h2 {
-      color:#881337;
-      font-size:2rem;
-      line-height:1.2;
-      margin-top:1.6em;
-      margin-bottom:.7em;
-    }
-
-    .article-content h3 {
-      color:#9f1239;
-      font-size:1.5rem;
-      line-height:1.25;
-      margin-top:1.5em;
-      margin-bottom:.6em;
-    }
-
-    .article-content h4 {
-      color:#9f1239;
-      font-size:1.2rem;
-      margin-top:1.4em;
-      margin-bottom:.5em;
-    }
-
-    .article-content p,
-    .article-content ul,
-    .article-content ol,
-    .article-content table,
-    .article-content blockquote {
-      margin-top:1em;
-      margin-bottom:1em;
-    }
-
-    .article-content ul,
-    .article-content ol { padding-left:1.4rem; }
-
-    .article-content a {
-      color:#be123c;
-      text-decoration:underline;
-      text-underline-offset:2px;
-    }
-
-    .article-content blockquote {
-      border-left:4px solid #fb7185;
-      background:rgba(255,241,242,.92);
-      padding:1rem 1.2rem;
-      border-radius:.75rem;
-      color:#7f1d1d;
-    }
-
-    .article-content table {
-      width:100%;
-      border-collapse:collapse;
-      background:rgba(255,255,255,.7);
-    }
-
-    .article-content th,
-    .article-content td {
-      border:1px solid #fecdd3;
-      padding:.75rem;
-      text-align:left;
-      vertical-align:top;
-    }
-
-    .article-content th {
-      background:#fff1f2;
-      color:#881337;
-    }
-
-    @media (min-width:900px) {
-      .gallery-grid { grid-template-columns:1fr 1fr; }
-    }
-  </style>
-<link href="https://storage.googleapis.com/css-designs/purple/kreatewebsites.production.css" rel="stylesheet"/><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JJ6LGZB34T"></script><script>
+  gtag('config', 'G-JJ6LGZB34T');
+</script><script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9804321536688475"></script><link href="https://storage.googleapis.com/css-designs/purple/kreatewebsites.production.css" rel="stylesheet"/><script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-7P1WS6BM5K');
-</script><script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9804321536688475"></script></head>
+</script></head>
+<body class="bg-gray-50 text-gray-900 min-h-screen p-4 md:p-10">
 
-<body class="antialiased min-h-screen flex flex-col overflow-x-hidden text-stone-800">
+    <div class="max-w-7xl mx-auto">
+        <!-- Header Section -->
+        <header class="text-center mb-12 p-6 md:p-8 bg-white rounded-xl shadow-2xl border-b-4 border-amber-500">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-sky-900 mb-2">
+                The Century of Discovery
+            </h1>
+            <h2 class="text-xl md:text-2xl font-light text-gray-600">
+                A Comprehensive Analysis of the Nobel Prize in Physics (1901–2025)
+            </h2>
+        </header>
 
-  <nav class="w-full bg-white/80 backdrop-blur-sm sticky top-0 z-50 border-b border-rose-100">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16">
-        <div class="flex-shrink-0 flex items-center gap-3">
-          <span class="text-2xl text-rose-600">✨</span>
-          <a class="text-xl font-bold tracking-wide uppercase text-rose-900" href="/">Happy New Year</a>
-        </div>
+        <!-- Main Content Grid -->
+        <main class="grid grid-cols-1 lg:grid-cols-3 gap-8">
 
-        <div class="hidden md:block">
-          <div class="ml-10 flex items-baseline space-x-8">
-            <a class="nav-link px-3 py-2 rounded-md text-base font-semibold" href="/">Home</a>
-            <a class="nav-link px-3 py-2 rounded-md text-base font-semibold" href="#slides">Slides</a>
-            <a class="nav-link px-3 py-2 rounded-md text-base font-semibold" href="#article">Article</a>
-            <a class="nav-link px-3 py-2 rounded-md text-base font-semibold" href="/search/">Search</a>
-          </div>
-        </div>
+            <!-- Column 1: Foundational Mandate and Governance (I.) -->
+            <section class="lg:col-span-1 p-6 bg-white rounded-xl shadow-lg border-t-4 border-sky-600 h-full">
+                <h3 class="text-2xl font-bold section-header pb-3 mb-4 text-sky-800">I. Foundational Mandate</h3>
 
-        <div class="md:hidden">
-          <button aria-label="Toggle menu" class="text-stone-600 hover:text-rose-800" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
-            <i class="fa-solid fa-bars text-2xl"></i>
-          </button>
-        </div>
-      </div>
-    </div>
+                <article class="mb-6">
+                    <h4 class="text-xl font-semibold text-amber-600 mb-2">The Will of Alfred Nobel: Defining the Criteria</h4>
+                    <p class="text-gray-700 leading-relaxed">The prize mandates an award for "the person who shall have made the most important <span class="font-bold">discovery or invention</span> within the field of physics." This pragmatic focus has historically favored accomplishments that quickly demonstrate concrete benefits and utility to humankind, such as the discovery of X-rays or the invention of the transistor, satisfying the requirement of having "conferred the greatest benefit on mankind."</p>
+                </article>
 
-    <div class="hidden md:hidden border-t border-rose-100 bg-white/95" id="mobile-menu">
-      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-        <a class="block px-3 py-2 text-stone-600 hover:text-rose-800" href="/">Home</a>
-        <a class="block px-3 py-2 text-stone-600 hover:text-rose-800" href="#slides">Slides</a>
-        <a class="block px-3 py-2 text-stone-600 hover:text-rose-800" href="#article">Article</a>
-        <a class="block px-3 py-2 text-stone-600 hover:text-rose-800" href="/search/">Search</a>
-      </div>
-    </div>
-  </nav>
+                <article class="mb-6">
+                    <h4 class="text-xl font-semibold text-amber-600 mb-2">Governance and Procedural Mechanics</h4>
+                    <p class="text-gray-700 leading-relaxed mb-4">The award is administered by the Nobel Foundation and conferred by the Royal Swedish Academy of Sciences (KVA). All nominations and committee reports are held strictly **confidential for fifty years**. A critical statutory constraint limits the prize to a maximum of **three persons**, which often necessitates the exclusion of essential contributors in the modern era of large collaborations.</p>
+                </article>
 
-  <header class="relative pt-20 pb-12">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <div class="hero-shell px-6 py-10 md:px-10 md:py-12">
-        <div class="inline-block px-4 py-1 rounded-full border border-rose-200 bg-white/70 text-rose-800 text-xs font-bold tracking-[0.2em] uppercase mb-6 backdrop-blur-sm">
-          Celebration Guide
-        </div>
+                <!-- Table I: Governance and Statutory Facts -->
+                <div class="mt-6">
+                    <h4 class="text-lg font-bold text-sky-800 mb-3">Table I: Governance Facts</h4>
+                    <div class="overflow-x-auto rounded-lg border border-gray-200">
+                        <table class="min-w-full text-sm text-left text-gray-700">
+                            <thead class="text-xs uppercase bg-gray-100 text-gray-600">
+                                <tr>
+                                    <th class="py-3 px-4" scope="col">Metric</th>
+                                    <th class="py-3 px-4" scope="col">Value</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="bg-white border-b hover:bg-gray-50">
+                                    <td class="py-2 px-4 font-medium whitespace-nowrap">Total Prizes (1901–2025)</td>
+                                    <td class="py-2 px-4">119</td>
+                                </tr>
+                                <tr class="bg-gray-50 border-b hover:bg-gray-100">
+                                    <td class="py-2 px-4 font-medium whitespace-nowrap">Total Unique Laureates</td>
+                                    <td class="py-2 px-4">229</td>
+                                </tr>
+                                <tr class="bg-white border-b hover:bg-gray-50">
+                                    <td class="py-2 px-4 font-medium whitespace-nowrap">Maximum Laureates per Prize</td>
+                                    <td class="py-2 px-4">Three</td>
+                                </tr>
+                                <tr class="bg-gray-50 hover:bg-gray-100">
+                                    <td class="py-2 px-4 font-medium whitespace-nowrap">Confidentiality Period</td>
+                                    <td class="py-2 px-4">50 Years</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
 
-        <h1 class="text-4xl md:text-6xl font-bold text-rose-900 mb-5 tracking-tight drop-shadow-sm">
-          history-of-noble-price-physics
-        </h1>
+            <!-- Column 2 & 3: Historical Eras and Recent Frontiers (II. & III.) -->
+            <section class="lg:col-span-2 p-6 bg-white rounded-xl shadow-lg border-t-4 border-sky-600">
+                <h3 class="text-2xl font-bold section-header pb-3 mb-4 text-sky-800">II. The Great Transitions (1901–1945)</h3>
 
-        
+                <article class="mb-8 p-4 bg-gray-100 rounded-lg border-l-4 border-amber-300">
+                    <h4 class="text-xl font-semibold text-sky-700 mb-2">The Quantum Genesis and the Birth of the New Physics</h4>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 ml-4">
+                        <li>**1901: Wilhelm Röntgen** for **X-rays**, setting the precedent for immediate societal benefit.</li>
+                        <li>**1918: Max Planck** for the "discovery of the elemental quanta," establishing the conceptual bedrock of quantum theory.</li>
+                        <li>**1921: Albert Einstein** received the prize for the **Photoelectric Effect**, a result with definitive experimental validation, rather than the more purely theoretical General Relativity (at the time).</li>
+                        <li>**1932-1933:** Awards recognized the formal quantum framework: **Heisenberg**, **Dirac**, and **Schrödinger** for the creation of quantum mechanics and wave equations.</li>
+                    </ul>
+                </article>
 
-        <div class="hero-desc mt-6 max-w-3xl mx-auto text-lg md:text-xl text-stone-700 leading-relaxed font-medium">
-          history-of-noble-price-physics description
-        </div>
-      </div>
-    </div>
-  </header>
+                <!-- Table II: Foundational Awards -->
+                <h4 class="text-lg font-bold text-sky-800 mb-3">Table II: Foundational Awards (Selected 1901–1935)</h4>
+                <div class="overflow-x-auto rounded-lg border border-gray-200 mb-8">
+                    <table class="min-w-full text-sm text-left text-gray-700">
+                        <thead class="text-xs uppercase bg-gray-100 text-gray-600">
+                            <tr>
+                                <th class="py-3 px-3" scope="col">Year</th>
+                                <th class="py-3 px-3" scope="col">Laureate(s)</th>
+                                <th class="py-3 px-3" scope="col">Key Accomplishment</th>
+                                <th class="py-3 px-3" scope="col">Impact/Relevance</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="bg-white border-b hover:bg-gray-50">
+                                <td class="py-2 px-3 font-medium">1901</td>
+                                <td class="py-2 px-3">W. C. Röntgen</td>
+                                <td class="py-2 px-3">Discovery of X-rays</td>
+                                <td class="py-2 px-3">Immediate medical and diagnostic utility.</td>
+                            </tr>
+                            <tr class="bg-gray-50 border-b hover:bg-gray-100">
+                                <td class="py-2 px-3 font-medium">1921</td>
+                                <td class="py-2 px-3">Albert Einstein</td>
+                                <td class="py-2 px-3">Law of the Photoelectric Effect</td>
+                                <td class="py-2 px-3">Demonstrated the particle nature of light.</td>
+                            </tr>
+                            <tr class="bg-white hover:bg-gray-50">
+                                <td class="py-2 px-3 font-medium">1935</td>
+                                <td class="py-2 px-3">Sir James Chadwick</td>
+                                <td class="py-2 px-3">Discovery of the neutron</td>
+                                <td class="py-2 px-3">Crucial step toward understanding nuclear structure.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
 
-  <main class="flex-grow">
-    <section class="py-12 md:py-16" id="slides">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-10">
-          <div class="inline-block px-3 py-1 rounded-full bg-rose-100 text-rose-700 text-xs font-bold uppercase tracking-[0.18em] mb-4">
-            Visual Guide
-          </div>
-          <h2 class="text-3xl md:text-4xl font-bold text-rose-900 mb-4">Browse the Slides</h2>
-          <p class="text-stone-700 max-w-2xl mx-auto text-lg font-medium">
-            Browse the visual story below. Select any image to open the full-size version.
-          </p>
-        </div>
+                <h3 class="text-2xl font-bold section-header pb-3 mb-4 text-sky-800">III. The 21st Century Frontier (1991–2025)</h3>
 
-        <div class="gallery-grid">
-          
-        </div>
+                <article class="mb-8 p-4 bg-gray-100 rounded-lg border-l-4 border-amber-300">
+                    <h4 class="text-xl font-semibold text-sky-700 mb-2">Information, Gravity, and Computation</h4>
+                    <p class="text-gray-700 leading-relaxed mb-4">Contemporary selections prioritize discoveries linking fundamental principles to immediate technological frontiers. **John Bardeen** is the only person to win the Physics Nobel twice (1956 for the **transistor** and 1972 for the **BCS theory** of superconductivity), confirming the high esteem for work that forms the foundation of modern digital life.</p>
+                    <p class="text-gray-700 leading-relaxed mb-4">The **2024 prize** recognized **Hopfield and Hinton** for Artificial Neural Networks, a decision that controversially expanded the prize's boundaries by rewarding the application of statistical mechanics to computation, which benefits physics itself by enabling massive data processing.</p>
+                </article>
 
-        
-      </div>
-    </section>
-  </main>
+                <!-- Table III: Recent Physics Nobel Awards -->
+                <h4 class="text-lg font-bold text-sky-800 mb-3">Table III: Recent Awards and Technological Spin-offs (2022–2025)</h4>
+                <div class="overflow-x-auto rounded-lg border border-gray-200">
+                    <table class="min-w-full text-sm text-left text-gray-700">
+                        <thead class="text-xs uppercase bg-gray-100 text-gray-600">
+                            <tr>
+                                <th class="py-3 px-3" scope="col">Year</th>
+                                <th class="py-3 px-3" scope="col">Discovery Area</th>
+                                <th class="py-3 px-3" scope="col">Immediate Technological Spin-off</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="bg-white border-b hover:bg-gray-50">
+                                <td class="py-2 px-3 font-medium">2022</td>
+                                <td class="py-2 px-3">Entangled Photons/Bell Inequalities</td>
+                                <td class="py-2 px-3">Foundation for Quantum Cryptography and Computing</td>
+                            </tr>
+                            <tr class="bg-gray-50 border-b hover:bg-gray-100">
+                                <td class="py-2 px-3 font-medium">2023</td>
+                                <td class="py-2 px-3">Attosecond Pulses of Light</td>
+                                <td class="py-2 px-3">Ultra-high speed electronics, observing electron dynamics.</td>
+                            </tr>
+                            <tr class="bg-white hover:bg-gray-50">
+                                <td class="py-2 px-3 font-medium">2025</td>
+                                <td class="py-2 px-3">Macroscopic Quantum Tunnelling</td>
+                                <td class="py-2 px-3">Blueprint for Superconducting Qubits and Quantum Sensors</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
 
-  <footer class="bg-gray-800 text-gray-300">
-<div class="container mx-auto px-6 py-12 lg:px-8">
-<div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+            <!-- Section V: Structural Biases and Omissions (Full Width) -->
+            <section class="lg:col-span-3 p-6 bg-white rounded-xl shadow-lg border-t-4 border-sky-600 mt-8">
+                <h3 class="text-2xl font-bold section-header pb-3 mb-4 text-sky-800">IV. The Structure of Recognition: Statistics, Bias, and Critical Omissions</h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    
+                    <!-- Demographic Statistics -->
+                    <div>
+                        <h4 class="text-xl font-semibold text-amber-600 mb-3">Quantitative Analysis and Structural Biases</h4>
+                        <p class="text-gray-700 mb-4">As of 2025, only **five women** have been awarded the prize, constituting approximately 2.2% of all laureates. A critical and persistent finding is the complete **absence of any Black individual** receiving a Nobel Prize in Physics, Chemistry, or Physiology or Medicine. The median age of recognition is approximately 60, reflecting the necessary time lag for validation.</p>
+
+                        <!-- Table IV: Demographic Statistics -->
+                        <h4 class="text-lg font-bold text-sky-800 mb-3 mt-6">Table IV: Demographic Statistics</h4>
+                        <div class="overflow-x-auto rounded-lg border border-gray-200">
+                            <table class="min-w-full text-sm text-left text-gray-700">
+                                <thead class="text-xs uppercase bg-gray-100 text-gray-600">
+                                    <tr>
+                                        <th class="py-3 px-3" scope="col">Metric</th>
+                                        <th class="py-3 px-3" scope="col">Value</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="bg-white border-b hover:bg-gray-50">
+                                        <td class="py-2 px-3 font-medium">Total Female Laureates</td>
+                                        <td class="py-2 px-3">5 (Approx. 2.2%)</td>
+                                    </tr>
+                                    <tr class="bg-gray-50 border-b hover:bg-gray-100">
+                                        <td class="py-2 px-3 font-medium">Multiple Winners</td>
+                                        <td class="py-2 px-3">1 (John Bardeen)</td>
+                                    </tr>
+                                    <tr class="bg-white hover:bg-gray-50">
+                                        <td class="py-2 px-3 font-medium">Representation of Black Laureates (STEM)</td>
+                                        <td class="py-2 px-3">0</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Case Studies of Omission -->
+                    <div>
+                        <h4 class="text-xl font-semibold text-amber-600 mb-3">Case Studies of Systemic Omission</h4>
+                        <ul class="list-disc list-inside space-y-3 text-gray-700 ml-4">
+                            <li>**Lise Meitner:** Excluded from the 1944 Chemistry Prize for her essential theoretical work on **nuclear fission**.</li>
+                            <li>**Chien-Shiung Wu:** Omitted from the 1957 prize for **parity violation**, awarded only to the theorists (Lee &amp; Yang), despite her definitive experimental work.</li>
+                            <li>**Jocelyn Bell Burnell:** Omitted from the 1974 prize for the discovery of **pulsars**, highlighting gender and academic hierarchical bias.</li>
+                        </ul>
+                        <p class="text-sm italic text-red-600 mt-4">The statutory limit of three laureates and the 50-year confidentiality period compound these issues, preventing immediate scrutiny and perpetuating the exclusion of vital collaborators in the modern "big science" era.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Conclusion (V.) -->
+            <section class="lg:col-span-3 p-6 bg-white rounded-xl shadow-lg border-t-4 border-sky-600 mt-8">
+                <h3 class="text-2xl font-bold section-header pb-3 mb-4 text-sky-800">V. Conclusion &amp; Future Challenges</h3>
+                <p class="text-gray-700 leading-relaxed space-y-4">
+                    The Nobel Prize maintains its status by adapting to recognize information, quantum control, and technology. To ensure its continued relevance, the KVA faces major challenges: urgently rethinking how to **acknowledge large collaborations** given the three-person limit, actively **mitigating systemic bias** to ensure equitable recognition (especially concerning women and underrepresented groups), and clarifying the **domain boundaries** as physics methodologies increasingly converge with fields like computer science. 
+                </p>
+            </section>
+        <footer aria-label="Site information" class="dk-site-end">
+<style>
+.dk-site-end{background:radial-gradient(ellipse at 95% 0%,#432566,transparent 54%),#110e2d;color:#edf2fa;padding:clamp(24px,5vw,68px) 6%;font:400 15px/1.6 system-ui,sans-serif;text-align:left}
+.dk-site-end .dk-wrap{max-width:1240px;margin:auto}
+.dk-site-end .dk-word{font:700 clamp(1.8rem,4vw,3rem)/1.18 Georgia,serif;margin:8px 0}
+.dk-site-end .dk-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:32px;padding:32px 0;margin:28px 0 18px;border-block:1px solid #ffffff40}
+.dk-site-end h5,.dk-site-end .dk-label{color:#ffdc88;font:700 14px/1.5 system-ui;letter-spacing:.04em;margin:0 0 12px}
+.dk-site-end ul{list-style:none;margin:0;padding:0}
+.dk-site-end li{margin:7px 0;overflow-wrap:anywhere}
+.dk-site-end a{color:inherit;text-decoration:none}
+.dk-site-end a:hover,.dk-site-end a:focus-visible{color:#ffdc88;text-decoration:underline;text-underline-offset:4px}
+.dk-site-end p{margin:0;color:#cdd8ea}
+.dk-site-end .dk-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+.dk-site-end .dk-meta a{margin-inline-end:12px}
+</style>
+<div class="dk-wrap">
+<div class="dk-label">✦   AROUND THE WORLD   ✦</div>
+<div class="dk-word"><a href="https://www.happy-new-year.org/">Happy New Year</a></div>
+<p class="text-sm text-gray-400">New Year Festivals, events, wishes, horoscope</p>
+<nav aria-label="Footer links" class="dk-nav">
 <div>
 <h5 class="text-lg font-semibold text-white mb-4">Happy New Year Wishes</h5>
 <ul class="space-y-2">
@@ -301,12 +302,49 @@ gtag('config', 'G-7P1WS6BM5K');
 </ul>
 </div>
 <div>
+<h5 class="text-lg font-semibold text-white mb-4">2026 News &amp; Trends t</h5>
+<ul class="space-y-2">
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-news.html">2026 News</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-festival-holidays-world.html">2026 Festival Dates</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-festival-holidays-all-countries.html">Countries Festival</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-festival-countdown.html">Countdown of Festival</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-shraddh-dates.html">2026 Shradh Dates</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-digital-outlook-trends-forecast.html">2026-digital-outlook-trends-forecast</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-festival-countdown.html">2026-festival-countdown</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026_dashboard.html">2026_dashboard</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/new_year_2026_page.html">New_year_2026_page</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/send-christmas-wishes.html">Send-christmas-wishes</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/send-sankranti-wishes-in-multiple-languages.html">Send-sankranti-wishes-in-multiple-languages</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/thanksgiving/">Thanks Giving Gratitude</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/christmas/">Christmas</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/valentineday/">Love Festival</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/mothers-day/">Mothers Day</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/fathers-day/">Fathers Day</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/halloween/">Halloween Horror</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/index-oct.html">Thanks Giving Main Page</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-lg font-semibold text-white mb-4">Contact Us</h5>
+<ul class="space-y-2">
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="mailto:contact@happy-new-year.org">contact@happy-new-year.org</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="tel:+14253411222">+1 (425) 341-1222</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-lg font-semibold text-white mb-4">Footer Links</h5>
+<ul class="space-y-2">
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/privacypolicy,html">Privacy Policy</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/sitemap.html">Sitemap</a></li>
+</ul>
+</div>
+<div>
 <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
 <ul class="space-y-2">
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/hisoty-of-noble-peace-prize.html">Hisoty Of Noble Peace Prize</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-economic-noble-prize-2-2.html">History Of Economic Noble Prize 2 2</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-economic-noble-prize-2.html">History Of Economic Noble Prize 2</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-economic-noble-prize-3.html">History Of Economic Noble Prize 3</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-economic-noble-prize-4.html">History Of Economic Noble Prize 4</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-economic-noble-prize.html">History Of Economic Noble Prize</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-nobile-prize-chemistry-2.html">History Of Nobile Prize Chemistry 2</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-nobile-prize-chemistry.html">History Of Nobile Prize Chemistry</a></li>
@@ -320,25 +358,14 @@ gtag('config', 'G-7P1WS6BM5K');
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-noble-prize-in-physics.html">History Of Noble Prize In Physics</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/historyof-noble-prize-in-physics.html">Historyof Noble Prize In Physics</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/index-2.html">Index 2</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/noble-prizes-history-index.html">Noble Prizes History Index</a></li>
 </ul>
+</div></nav>
+<div class="dk-meta"><p class="text-sm text-gray-400">© 2026 Happy New Year. All rights reserved.</p><div></div></div>
 </div>
-<div>
-<h5 class="text-lg font-semibold text-white mb-4">Footer Links</h5>
-<ul class="space-y-2">
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/privacypolicy,html">Privacy Policy</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/sitemap.html">Sitemap</a></li>
-</ul>
-</div>
-</div>
-<div class="mt-8 text-center text-sm text-gray-400">
-<p class="text-sm text-gray-400">Thanks Giving Dinner and Celebration</p>
-</div>
-<div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">
-<p class="text-sm text-gray-400">© 2026 Happy New Year. All rights reserved.</p>
-</div>
-</div>
-</footer>
+</footer></main>
+
+ 
+    </div>
 
 
 

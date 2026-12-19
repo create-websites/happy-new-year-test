@@ -1,184 +1,288 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-    <meta charset="utf-8"/>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>The Prize and the Power: A History of the Nobel in Economic Sciences</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #f8fafc;
-            color: #1e293b;
-        }
-        .section-title {
-            @apply text-3xl font-bold text-slate-800 mb-6 border-b-2 border-slate-300 pb-3;
-        }
-        .card {
-            @apply bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow duration-300;
-        }
-        .laureate-profile {
-            @apply bg-white rounded-lg shadow-md p-6 mb-8;
-        }
-        .laureate-name {
-            @apply text-2xl font-bold text-sky-700 mb-2;
-        }
-        .laureate-year {
-            @apply text-sm font-semibold text-slate-500 mb-4;
-        }
-        .table-header {
-            @apply sticky top-0 bg-slate-100;
-        }
-    </style>
-<!-- Google tag (gtag.js) --><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JJ6LGZB34T"></script><script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+<html class="scroll-smooth" lang="en"><head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>history-of-economic-noble-prize-3</title>
+  <meta content="history-of-economic-noble-prize-3 description" name="description"/>
+  <meta content="index, follow" name="robots"/>
 
-  gtag('config', 'G-JJ6LGZB34T');
-</script><script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9804321536688475"></script><link href="https://storage.googleapis.com/css-designs/purple/kreatewebsites.production.css" rel="stylesheet"/><script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+
+  <style>
+    body {
+      font-family: 'Vollkorn', serif;
+      background-color: #fff1f2;
+      color: #292524;
+      background-image:
+        linear-gradient(rgba(255,241,242,.86), rgba(255,241,242,.86)),
+        url('https://storage.googleapis.com/kreatewebsite/banner_all/Happy-New-Year-Photos.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    h1, h2, h3 { font-weight: 700; }
+
+    .nav-link { color:#57534e; transition:color .2s; }
+    .nav-link:hover, .nav-link.active { color:#9f1239; }
+
+    .hero-shell,
+    .gallery-item,
+    .article-card {
+      background: rgba(255,255,255,.78);
+      border: 1px solid #ffe4e6;
+      border-radius: 1rem;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 8px 24px rgba(136,19,55,.08);
+    }
+
+    .hero-shell {
+      border-radius: 1.25rem;
+      box-shadow: 0 10px 30px rgba(136,19,55,.08);
+    }
+
+    .tag-sentence {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: .55rem 1rem;
+      border-radius: 999px;
+      border: 1px solid #fecdd3;
+      background: rgba(255,255,255,.75);
+      color: #9f1239;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .hero-desc { white-space: pre-line; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      transition: all .3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-3px);
+      border-color: #fda4af;
+      box-shadow: 0 14px 30px rgba(136,19,55,.13);
+      background: rgba(255,255,255,.92);
+    }
+
+    .gallery-item a { display:block; }
+
+    .gallery-item img {
+      width:100%;
+      height:auto;
+      display:block;
+      background:#fff;
+    }
+
+    .caption {
+      padding: 1rem 1.25rem 1.2rem;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #881337;
+      line-height: 1.5;
+    }
+
+    .article-wrap { margin-top:3rem; }
+
+    .article-card { padding:1.75rem; }
+
+    .article-content {
+      color:#44403c;
+      font-size:1.05rem;
+      line-height:1.85;
+      overflow-wrap:anywhere;
+    }
+
+    .article-content h2 {
+      color:#881337;
+      font-size:2rem;
+      line-height:1.2;
+      margin-top:1.6em;
+      margin-bottom:.7em;
+    }
+
+    .article-content h3 {
+      color:#9f1239;
+      font-size:1.5rem;
+      line-height:1.25;
+      margin-top:1.5em;
+      margin-bottom:.6em;
+    }
+
+    .article-content h4 {
+      color:#9f1239;
+      font-size:1.2rem;
+      margin-top:1.4em;
+      margin-bottom:.5em;
+    }
+
+    .article-content p,
+    .article-content ul,
+    .article-content ol,
+    .article-content table,
+    .article-content blockquote {
+      margin-top:1em;
+      margin-bottom:1em;
+    }
+
+    .article-content ul,
+    .article-content ol { padding-left:1.4rem; }
+
+    .article-content a {
+      color:#be123c;
+      text-decoration:underline;
+      text-underline-offset:2px;
+    }
+
+    .article-content blockquote {
+      border-left:4px solid #fb7185;
+      background:rgba(255,241,242,.92);
+      padding:1rem 1.2rem;
+      border-radius:.75rem;
+      color:#7f1d1d;
+    }
+
+    .article-content table {
+      width:100%;
+      border-collapse:collapse;
+      background:rgba(255,255,255,.7);
+    }
+
+    .article-content th,
+    .article-content td {
+      border:1px solid #fecdd3;
+      padding:.75rem;
+      text-align:left;
+      vertical-align:top;
+    }
+
+    .article-content th {
+      background:#fff1f2;
+      color:#881337;
+    }
+
+    @media (min-width:900px) {
+      .gallery-grid { grid-template-columns:1fr 1fr; }
+    }
+  </style>
+<link href="https://storage.googleapis.com/css-designs/purple/kreatewebsites.production.css" rel="stylesheet"/><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JJ6LGZB34T"></script><script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-7P1WS6BM5K');
-</script></head>
-<body class="bg-slate-50">
+</script><script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9804321536688475"></script></head>
 
-    <header class="bg-sky-800 text-white py-10 px-4 text-center">
-        <div class="container mx-auto">
-            <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">The Prize and the Power</h1>
-            <p class="mt-4 text-lg md:text-xl text-sky-200">A Comprehensive History of the Nobel Memorial Prize in Economic Sciences</p>
+<body class="antialiased min-h-screen flex flex-col overflow-x-hidden text-stone-800">
+
+  <nav class="w-full bg-white/80 backdrop-blur-sm sticky top-0 z-50 border-b border-rose-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex-shrink-0 flex items-center gap-3">
+          <span class="text-2xl text-rose-600">✨</span>
+          <a class="text-xl font-bold tracking-wide uppercase text-rose-900" href="/">Happy New Year</a>
         </div>
-    </header>
 
-    <main class="container mx-auto p-4 md:p-8">
-        <!-- Introduction -->
-        <section class="mb-12" id="introduction">
-            <div class="card">
-                <h2 class="section-title">More Than a Medal</h2>
-                <p class="text-lg leading-relaxed mb-4">Each October, the global academic community turns its attention to Stockholm for the announcement of the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel. More than any other accolade, this prize represents the apex of achievement in its field. Since its inception in 1969, it has chronicled the evolution of modern economic thought, celebrating breakthroughs that have reshaped our understanding of everything from individual decision-making to the wealth of nations.</p>
-                <p class="leading-relaxed">This webpage explores the dual legacy of the prize: as a mechanism for recognizing transformative research and as a powerful, controversial force that shapes the discipline itself. It is not merely a passive reflector of economic genius but an active participant in the discipline's internal and external power struggles.</p>
-            </div>
-        </section>
+        <div class="hidden md:block">
+          <div class="ml-10 flex items-baseline space-x-8">
+            <a class="nav-link px-3 py-2 rounded-md text-base font-semibold" href="/">Home</a>
+            <a class="nav-link px-3 py-2 rounded-md text-base font-semibold" href="#slides">Slides</a>
+            <a class="nav-link px-3 py-2 rounded-md text-base font-semibold" href="#article">Article</a>
+            <a class="nav-link px-3 py-2 rounded-md text-base font-semibold" href="/search/">Search</a>
+          </div>
+        </div>
+
+        <div class="md:hidden">
+          <button aria-label="Toggle menu" class="text-stone-600 hover:text-rose-800" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+            <i class="fa-solid fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="hidden md:hidden border-t border-rose-100 bg-white/95" id="mobile-menu">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+        <a class="block px-3 py-2 text-stone-600 hover:text-rose-800" href="/">Home</a>
+        <a class="block px-3 py-2 text-stone-600 hover:text-rose-800" href="#slides">Slides</a>
+        <a class="block px-3 py-2 text-stone-600 hover:text-rose-800" href="#article">Article</a>
+        <a class="block px-3 py-2 text-stone-600 hover:text-rose-800" href="/search/">Search</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="relative pt-20 pb-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="hero-shell px-6 py-10 md:px-10 md:py-12">
+        <div class="inline-block px-4 py-1 rounded-full border border-rose-200 bg-white/70 text-rose-800 text-xs font-bold tracking-[0.2em] uppercase mb-6 backdrop-blur-sm">
+          Celebration Guide
+        </div>
+
+        <h1 class="text-4xl md:text-6xl font-bold text-rose-900 mb-5 tracking-tight drop-shadow-sm">
+          history-of-economic-noble-prize-3
+        </h1>
+
         
-        <!-- Key Facts -->
-        <section class="mb-12" id="key-facts">
-            <h2 class="section-title">Prize at a Glance (1969-2025)</h2>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-                <div class="card">
-                    <h3 class="text-3xl font-bold text-sky-600">57</h3>
-                    <p class="text-slate-600">Prizes Awarded</p>
-                </div>
-                <div class="card">
-                    <h3 class="text-3xl font-bold text-sky-600">99</h3>
-                    <p class="text-slate-600">Total Laureates</p>
-                </div>
-                <div class="card">
-                    <h3 class="text-3xl font-bold text-sky-600">3</h3>
-                    <p class="text-slate-600">Female Laureates</p>
-                </div>
-                <div class="card">
-                    <h3 class="text-3xl font-bold text-sky-600">11M</h3>
-                    <p class="text-slate-600">SEK Prize (2025)</p>
-                </div>
-            </div>
-        </section>
 
-        <!-- Origins -->
-        <section class="mb-12" id="origins">
-            <div class="card">
-                <h2 class="section-title">The Making of a "Nobel"</h2>
-                <h3 class="text-xl font-semibold mb-2">A Prize in Memory, Not by Bequest</h3>
-                <p class="mb-4">Unlike the original Nobel Prizes established by Alfred Nobel's 1895 will, the Prize in Economic Sciences was created in 1968 by Sweden's central bank, Sveriges Riksbank, to mark its 300th anniversary. Though funded separately, it was designed to mirror the original Nobels in procedure and prestige, with the Royal Swedish Academy of Sciences selecting the laureates.</p>
-                <h3 class="text-xl font-semibold mb-2">The "Pseudo-Nobel" Debate</h3>
-                <p>From its inception, the prize faced controversy. Alfred Nobel's own family objected, with his great-grandnephew calling it a "PR coup by economists." The Nobel Foundation itself clarifies that "The prize in economic sciences is not a Nobel Prize." However, its integration into the Nobel ceremony has given it a functionally identical level of global prestige, an authority that was meticulously engineered rather than inherited.</p>
-            </div>
-        </section>
+        <div class="hero-desc mt-6 max-w-3xl mx-auto text-lg md:text-xl text-stone-700 leading-relaxed font-medium">
+          history-of-economic-noble-prize-3 description
+        </div>
+      </div>
+    </div>
+  </header>
 
-        <!-- Key Laureates -->
-        <section class="mb-12" id="key-laureates">
-            <h2 class="section-title">A Pantheon of Economic Thought</h2>
-            <div class="space-y-8">
-                <!-- Milton Friedman -->
-                <div class="card">
-                    <h3 class="laureate-name">Milton Friedman</h3>
-                    <p class="laureate-year">1976 - The Monetarist Revolution</p>
-                    <p>Friedman's prize was a watershed moment, symbolizing the ascendancy of the free-market Chicago School. He challenged the post-war Keynesian consensus, arguing that inflation is "always and everywhere a monetary phenomenon." His work, particularly "A Monetary History of the United States," controversially blamed the Great Depression on government failure, not capitalist failure. His theories provided the intellectual foundation for the "Volcker Shock" in the US and Thatcherism in the UK, policies that aggressively targeted inflation at the cost of deep recessions.</p>
-                </div>
-                <!-- Daniel Kahneman -->
-                <div class="card">
-                    <h3 class="laureate-name">Daniel Kahneman</h3>
-                    <p class="laureate-year">2002 - The Behavioral Turn</p>
-                    <p>The prize to Kahneman, a psychologist, was revolutionary. He integrated psychological insights into economics, challenging the core assumption of human rationality. His work with Amos Tversky on Prospect Theory showed that people evaluate outcomes as gains and losses relative to a reference point and exhibit "loss aversion." This legitimized the field of behavioral economics and led to the policy concept of "nudging," famously implemented by the UK's Behavioural Insights Team to improve public services through subtle changes in "choice architecture."</p>
-                </div>
-                 <!-- Elinor Ostrom -->
-                <div class="card">
-                    <h3 class="laureate-name">Elinor Ostrom</h3>
-                    <p class="laureate-year">2009 - Governing the Commons</p>
-                    <p>Ostrom was the first woman to receive the award. A political scientist, she challenged the "Tragedy of the Commons" theory. Through global fieldwork, she proved that communities could successfully manage shared resources without privatization or top-down government control. Her work identified key "design principles" for sustainable, self-governing institutions. A prime example of her principles in action is Nepal's Community Forestry program, which devolved forest management to local user groups, leading to ecological restoration and improved livelihoods.</p>
-                </div>
-                <!-- 2025 Laureates -->
-                <div class="card">
-                    <h3 class="laureate-name">Joel Mokyr, Philippe Aghion &amp; Peter Howitt</h3>
-                    <p class="laureate-year">2025 - The Frontier of Growth</p>
-                    <p>This prize highlighted the modern consensus on the source of long-term prosperity: innovation-driven growth. Mokyr's historical work showed that sustained technological progress requires the right social and intellectual conditions. Aghion and Howitt formalized Joseph Schumpeter's concept of "creative destruction," modeling growth as an inherently disruptive process where new innovations render old technologies obsolete. Together, their work provides a powerful synthesis of history and theory, explaining growth as a dynamic interplay between knowledge, culture, and economic competition.</p>
-                </div>
-            </div>
-        </section>
+  <main class="flex-grow">
+    <section class="py-12 md:py-16" id="slides">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <div class="inline-block px-3 py-1 rounded-full bg-rose-100 text-rose-700 text-xs font-bold uppercase tracking-[0.18em] mb-4">
+            Visual Guide
+          </div>
+          <h2 class="text-3xl md:text-4xl font-bold text-rose-900 mb-4">Browse the Slides</h2>
+          <p class="text-stone-700 max-w-2xl mx-auto text-lg font-medium">
+            Browse the visual story below. Select any image to open the full-size version.
+          </p>
+        </div>
 
-        <!-- Controversies -->
-        <section class="mb-12" id="controversies">
-            <div class="card bg-rose-50 border border-rose-200">
-                <h2 class="section-title text-rose-800 border-rose-300">The "Nobel Illusion"? Controversy and Bias</h2>
-                <div class="grid md:grid-cols-2 gap-8">
-                    <div>
-                        <h3 class="text-xl font-semibold mb-2 text-rose-700">Ideological Bias</h3>
-                        <p>A central criticism is that the prize systematically favors neoclassical, free-market economists while excluding those from critical traditions like the Marxian or Post-Keynesian schools. The exclusion of figures like Joan Robinson and the strong representation of members from the free-market-promoting Mont Pelerin Society fuel accusations that the prize is an instrument in an ideological project.</p>
-                    </div>
-                    <div>
-                        <h3 class="text-xl font-semibold mb-2 text-rose-700">An Exclusive Club</h3>
-                        <p>The demographics reveal a stark concentration. Nearly half of all recipients have been affiliated with just four US universities (Chicago, MIT, Harvard, Princeton). Only three women have won the prize. This institutional and gender imbalance raises questions about the fairness and diversity of the selection process, which appears to be a self-reinforcing system where past winners nominate colleagues and former students from the same elite networks.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <div class="gallery-grid">
+          
+        </div>
 
-        <!-- All Laureates Table -->
-        <section id="all-laureates">
-            <h2 class="section-title">Complete List of Laureates (1969-2025)</h2>
-            <div class="card">
-                <div class="mb-4">
-                    <input class="w-full p-2 border border-slate-300 rounded-md" id="searchInput" onkeyup="filterTable()" placeholder="Search by name, year, or contribution..." type="text"/>
-                </div>
-                <div class="overflow-x-auto max-h-[600px]">
-                    <table class="w-full text-sm text-left text-slate-500" id="laureatesTable">
-                        <thead class="text-xs text-slate-700 uppercase bg-slate-100 table-header">
-                            <tr>
-                                <th class="py-3 px-6" scope="col">Year</th>
-                                <th class="py-3 px-6" scope="col">Laureate(s)</th>
-                                <th class="py-3 px-6" scope="col">Contribution</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <!-- Rows will be injected by JavaScript -->
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </section>
+        
+      </div>
+    </section>
+  </main>
 
-        <!-- Conclusion -->
-        <section class="mt-12" id="conclusion">
-            <div class="card">
-                <h2 class="section-title">The Dual Legacy</h2>
-                <p class="text-lg leading-relaxed mb-4">The history of the Prize in Economic Sciences is the history of modern economics itself a story of brilliant insights, powerful paradigms, and fierce ideological contests. It has undeniably celebrated research that has transformed global policy. However, its legacy is complicated by its controversial creation, ideological leanings, and the creation of an exclusive, self-reinforcing hierarchy.</p>
-                <p class="leading-relaxed">Whether the prize can adapt to address its inherent biases and broaden its intellectual and demographic horizons will be a crucial indicator of the direction of economic thought in the 21st century.</p>
-            </div>
-        </section>
-
-    <footer class="bg-gray-800 text-gray-300">
-<div class="container mx-auto px-6 py-12 lg:px-8">
-<div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+  <footer aria-label="Site information" class="dk-site-end">
+<style>
+.dk-site-end{background:radial-gradient(ellipse at 95% 0%,#432566,transparent 54%),#110e2d;color:#edf2fa;padding:clamp(24px,5vw,68px) 6%;font:400 15px/1.6 system-ui,sans-serif;text-align:left}
+.dk-site-end .dk-wrap{max-width:1240px;margin:auto}
+.dk-site-end .dk-word{font:700 clamp(1.8rem,4vw,3rem)/1.18 Georgia,serif;margin:8px 0}
+.dk-site-end .dk-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:32px;padding:32px 0;margin:28px 0 18px;border-block:1px solid #ffffff40}
+.dk-site-end h5,.dk-site-end .dk-label{color:#ffdc88;font:700 14px/1.5 system-ui;letter-spacing:.04em;margin:0 0 12px}
+.dk-site-end ul{list-style:none;margin:0;padding:0}
+.dk-site-end li{margin:7px 0;overflow-wrap:anywhere}
+.dk-site-end a{color:inherit;text-decoration:none}
+.dk-site-end a:hover,.dk-site-end a:focus-visible{color:#ffdc88;text-decoration:underline;text-underline-offset:4px}
+.dk-site-end p{margin:0;color:#cdd8ea}
+.dk-site-end .dk-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+.dk-site-end .dk-meta a{margin-inline-end:12px}
+</style>
+<div class="dk-wrap">
+<div class="dk-label">✦   AROUND THE WORLD   ✦</div>
+<div class="dk-word"><a href="https://www.happy-new-year.org/">Happy New Year</a></div>
+<p class="text-sm text-gray-400">New Year Festivals, events, wishes, horoscope</p>
+<nav aria-label="Footer links" class="dk-nav">
 <div>
 <h5 class="text-lg font-semibold text-white mb-4">Happy New Year Wishes</h5>
 <ul class="space-y-2">
@@ -214,12 +318,49 @@ gtag('config', 'G-7P1WS6BM5K');
 </ul>
 </div>
 <div>
+<h5 class="text-lg font-semibold text-white mb-4">2026 News &amp; Trends t</h5>
+<ul class="space-y-2">
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-news.html">2026 News</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-festival-holidays-world.html">2026 Festival Dates</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-festival-holidays-all-countries.html">Countries Festival</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-festival-countdown.html">Countdown of Festival</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-shraddh-dates.html">2026 Shradh Dates</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-digital-outlook-trends-forecast.html">2026-digital-outlook-trends-forecast</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026-festival-countdown.html">2026-festival-countdown</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/2026_dashboard.html">2026_dashboard</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/new_year_2026_page.html">New_year_2026_page</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/send-christmas-wishes.html">Send-christmas-wishes</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/2026/send-sankranti-wishes-in-multiple-languages.html">Send-sankranti-wishes-in-multiple-languages</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/thanksgiving/">Thanks Giving Gratitude</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/christmas/">Christmas</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/valentineday/">Love Festival</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/mothers-day/">Mothers Day</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/fathers-day/">Fathers Day</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/festivals/halloween/">Halloween Horror</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/index-oct.html">Thanks Giving Main Page</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-lg font-semibold text-white mb-4">Contact Us</h5>
+<ul class="space-y-2">
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="mailto:contact@happy-new-year.org">contact@happy-new-year.org</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="tel:+14253411222">+1 (425) 341-1222</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-lg font-semibold text-white mb-4">Footer Links</h5>
+<ul class="space-y-2">
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/privacypolicy,html">Privacy Policy</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/sitemap.html">Sitemap</a></li>
+</ul>
+</div>
+<div>
 <h5 class="text-lg font-semibold text-white mb-4">Pages</h5>
 <ul class="space-y-2">
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/hisoty-of-noble-peace-prize.html">Hisoty Of Noble Peace Prize</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-economic-noble-prize-2-2.html">History Of Economic Noble Prize 2 2</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-economic-noble-prize-2.html">History Of Economic Noble Prize 2</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-economic-noble-prize-3.html">History Of Economic Noble Prize 3</a></li>
+<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-economic-noble-prize-4.html">History Of Economic Noble Prize 4</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-economic-noble-prize.html">History Of Economic Noble Prize</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-nobile-prize-chemistry-2.html">History Of Nobile Prize Chemistry 2</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-nobile-prize-chemistry.html">History Of Nobile Prize Chemistry</a></li>
@@ -233,118 +374,12 @@ gtag('config', 'G-7P1WS6BM5K');
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/history-of-noble-prize-in-physics.html">History Of Noble Prize In Physics</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/historyof-noble-prize-in-physics.html">Historyof Noble Prize In Physics</a></li>
 <li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/index-2.html">Index 2</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/noble-prize/noble-prizes-history-index.html">Noble Prizes History Index</a></li>
 </ul>
+</div></nav>
+<div class="dk-meta"><p class="text-sm text-gray-400">© 2026 Happy New Year. All rights reserved.</p><div></div></div>
 </div>
-<div>
-<h5 class="text-lg font-semibold text-white mb-4">Footer Links</h5>
-<ul class="space-y-2">
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/privacypolicy,html">Privacy Policy</a></li>
-<li><a class="hover:text-white hover:underline transition-colors duration-200" href="https://www.happy-new-year.org/sitemap.html">Sitemap</a></li>
-</ul>
-</div>
-</div>
-<div class="mt-8 text-center text-sm text-gray-400">
-<p class="text-sm text-gray-400">Welcome 2027 with intention</p>
-</div>
-<div class="mt-12 border-t border-gray-700 pt-8 flex flex-col items-center justify-between sm:flex-row">
-<p class="text-sm text-gray-400">© 2026 Happy New Year. All rights reserved.</p>
-</div>
-</div>
-</footer></main>
+</footer>
 
-
-
-    <script>
-        const laureatesData = [
-            { year: 1969, names: "Ragnar Frisch & Jan Tinbergen", contribution: "for having developed and applied dynamic models for the analysis of economic processes" },
-            { year: 1970, names: "Paul Samuelson", contribution: "for the scientific work through which he has developed static and dynamic economic theory and actively contributed to raising the level of analysis in economic science" },
-            { year: 1971, names: "Simon Kuznets", contribution: "for his empirically founded interpretation of economic growth which has led to new and deepened insight into the economic and social structure and process of development" },
-            { year: 1972, names: "John R. Hicks & Kenneth J. Arrow", contribution: "for their pioneering contributions to general economic equilibrium theory and welfare theory" },
-            { year: 1973, names: "Wassily Leontief", contribution: "for the development of the input-output method and for its application to important economic problems" },
-            { year: 1974, names: "Gunnar Myrdal & Friedrich Hayek", contribution: "for their pioneering work in the theory of money and economic fluctuations and for their penetrating analysis of the interdependence of economic, social and institutional phenomena" },
-            { year: 1975, names: "Leonid Kantorovich & Tjalling Koopmans", contribution: "for their contributions to the theory of optimum allocation of resources" },
-            { year: 1976, names: "Milton Friedman", contribution: "for his achievements in the fields of consumption analysis, monetary history and theory and for his demonstration of the complexity of stabilization policy" },
-            { year: 1977, names: "Bertil Ohlin & James Meade", contribution: "for their pathbreaking contribution to the theory of international trade and international capital movements" },
-            { year: 1978, names: "Herbert A. Simon", contribution: "for his pioneering research into the decision-making process within economic organizations" },
-            { year: 1979, names: "Theodore Schultz & Sir Arthur Lewis", contribution: "for their pioneering research into economic development research with particular consideration of the problems of developing countries" },
-            { year: 1980, names: "Lawrence Klein", contribution: "for the creation of econometric models and their application to the analysis of economic fluctuations and economic policies" },
-            { year: 1981, names: "James Tobin", contribution: "for his analysis of financial markets and their relations to expenditure decisions, employment, production and prices" },
-            { year: 1982, names: "George Stigler", contribution: "for his seminal studies of industrial structures, functioning of markets and causes and effects of public regulation" },
-            { year: 1983, names: "Gérard Debreu", contribution: "for having incorporated new analytical methods into economic theory and for his rigorous reformulation of the theory of general equilibrium" },
-            { year: 1984, names: "Richard Stone", contribution: "for having made fundamental contributions to the development of systems of national accounts and hence greatly improved the basis for empirical economic analysis" },
-            { year: 1985, names: "Franco Modigliani", contribution: "for his pioneering analyses of saving and of financial markets" },
-            { year: 1986, names: "James M. Buchanan Jr.", contribution: "for his development of the contractual and constitutional bases for the theory of economic and political decision-making" },
-            { year: 1987, names: "Robert Solow", contribution: "for his contributions to the theory of economic growth" },
-            { year: 1988, names: "Maurice Allais", contribution: "for his pioneering contributions to the theory of markets and efficient utilization of resources" },
-            { year: 1989, names: "Trygve Haavelmo", contribution: "for his clarification of the probability theory foundations of econometrics and his analysis of simultaneous economic structures" },
-            { year: 1990, names: "Harry Markowitz, Merton Miller & William Sharpe", contribution: "for their pioneering work in the theory of financial economics" },
-            { year: 1991, names: "Ronald Coase", contribution: "for his discovery and clarification of the significance of transaction costs and property rights for the institutional structure and functioning of the economy" },
-            { year: 1992, names: "Gary Becker", contribution: "for having extended the domain of microeconomic analysis to a wide range of human behaviour and interaction, including nonmarket behaviour" },
-            { year: 1993, names: "Robert Fogel & Douglass North", contribution: "for having renewed research in economic history by applying economic theory and quantitative methods in order to explain economic and institutional change" },
-            { year: 1994, names: "John Harsanyi, John Nash & Reinhard Selten", contribution: "for their pioneering analysis of equilibria in the theory of non-cooperative games" },
-            { year: 1995, names: "Robert Lucas Jr.", contribution: "for having developed and applied the hypothesis of rational expectations, and thereby having transformed macroeconomic analysis and deepened our understanding of economic policy" },
-            { year: 1996, names: "James Mirrlees & William Vickrey", contribution: "for their fundamental contributions to the economic theory of incentives under asymmetric information" },
-            { year: 1997, names: "Robert Merton & Myron Scholes", contribution: "for a new method to determine the value of derivatives" },
-            { year: 1998, names: "Amartya Sen", contribution: "for his contributions to welfare economics" },
-            { year: 1999, names: "Robert Mundell", contribution: "for his analysis of monetary and fiscal policy under different exchange rate regimes and his analysis of optimum currency areas" },
-            { year: 2000, names: "James Heckman & Daniel McFadden", contribution: "for their development of theory and methods for analyzing selective samples (Heckman) and discrete choice (McFadden)" },
-            { year: 2001, names: "George Akerlof, Michael Spence & Joseph Stiglitz", contribution: "for their analyses of markets with asymmetric information" },
-            { year: 2002, names: "Daniel Kahneman & Vernon Smith", contribution: "for having integrated insights from psychological research into economic science (Kahneman) and for having established laboratory experiments as a tool in empirical economic analysis (Smith)" },
-            { year: 2003, names: "Robert Engle & Clive Granger", contribution: "for methods of analyzing economic time series with time-varying volatility (ARCH) (Engle) and common trends (cointegration) (Granger)" },
-            { year: 2004, names: "Finn Kydland & Edward Prescott", contribution: "for their contributions to dynamic macroeconomics: the time consistency of economic policy and the driving forces behind business cycles" },
-            { year: 2005, names: "Robert J. Aumann & Thomas C. Schelling", contribution: "for having enhanced our understanding of conflict and cooperation through game-theory analysis" },
-            { year: 2006, names: "Edmund Phelps", contribution: "for his analysis of intertemporal tradeoffs in macroeconomic policy" },
-            { year: 2007, names: "Leonid Hurwicz, Eric Maskin & Roger Myerson", contribution: "for having laid the foundations of mechanism design theory" },
-            { year: 2008, names: "Paul Krugman", contribution: "for his analysis of trade patterns and location of economic activity" },
-            { year: 2009, names: "Elinor Ostrom & Oliver Williamson", contribution: "for her analysis of economic governance, especially the commons (Ostrom) and for his analysis of economic governance, especially the boundaries of the firm (Williamson)" },
-            { year: 2010, names: "Peter Diamond, Dale Mortensen & Christopher Pissarides", contribution: "for their analysis of markets with search frictions" },
-            { year: 2011, names: "Thomas Sargent & Christopher Sims", contribution: "for their empirical research on cause and effect in the macroeconomy" },
-            { year: 2012, names: "Alvin Roth & Lloyd Shapley", contribution: "for the theory of stable allocations and the practice of market design" },
-            { year: 2013, names: "Eugene Fama, Lars Hansen & Robert Shiller", contribution: "for their empirical analysis of asset prices" },
-            { year: 2014, names: "Jean Tirole", contribution: "for his analysis of market power and regulation" },
-            { year: 2015, names: "Angus Deaton", contribution: "for his analysis of consumption, poverty, and welfare" },
-            { year: 2016, names: "Oliver Hart & Bengt Holmström", contribution: "for their contributions to contract theory" },
-            { year: 2017, names: "Richard Thaler", contribution: "for his contributions to behavioural economics" },
-            { year: 2018, names: "William Nordhaus & Paul Romer", contribution: "for integrating climate change (Nordhaus) and technological innovations (Romer) into long-run macroeconomic analysis" },
-            { year: 2019, names: "Abhijit Banerjee, Esther Duflo & Michael Kremer", contribution: "for their experimental approach to alleviating global poverty" },
-            { year: 2020, names: "Paul Milgrom & Robert Wilson", contribution: "for improvements to auction theory and inventions of new auction formats" },
-            { year: 2021, names: "David Card, Joshua Angrist & Guido Imbens", contribution: "for his empirical contributions to labour economics (Card) and for their methodological contributions to the analysis of causal relationships (Angrist & Imbens)" },
-            { year: 2022, names: "Ben Bernanke, Douglas Diamond & Philip Dybvig", contribution: "for research on banks and financial crises" },
-            { year: 2023, names: "Claudia Goldin", contribution: "for having advanced our understanding of women's labour market outcomes" },
-            { year: 2024, names: "Daron Acemoglu, Simon Johnson & James A. Robinson", contribution: "for studies of how institutions are formed and affect prosperity" },
-            { year: 2025, names: "Joel Mokyr, Philippe Aghion & Peter Howitt", contribution: "for having explained innovation-driven economic growth" }
-        ];
-
-        const tableBody = document.querySelector('#laureatesTable tbody');
-
-        function populateTable(data) {
-            tableBody.innerHTML = '';
-            data.forEach(laureate => {
-                const row = `
-                    <tr class="bg-white border-b hover:bg-slate-50">
-                        <td class="py-4 px-6 font-medium text-slate-900">${laureate.year}</td>
-                        <td class="py-4 px-6">${laureate.names}</td>
-                        <td class="py-4 px-6">${laureate.contribution}</td>
-                    </tr>
-                `;
-                tableBody.innerHTML += row;
-            });
-        }
-        
-        function filterTable() {
-            const filter = document.getElementById('searchInput').value.toLowerCase();
-            const filteredData = laureatesData.filter(item => {
-                return item.year.toString().includes(filter) ||
-                       item.names.toLowerCase().includes(filter) ||
-                       item.contribution.toLowerCase().includes(filter);
-            });
-            populateTable(filteredData);
-        }
-
-        // Initial population
-        populateTable(laureatesData);
-    </script>
 
 
 </body></html>
